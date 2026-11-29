@@ -1,6 +1,6 @@
 {
-  "versao": 19,
-  "gerado_em": "2026-11-27",
+  "versao": 20,
+  "gerado_em": "2026-11-29",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -648,11 +648,11 @@
       "blocos": 888
     },
     "custas_justica_federal": {
-      "versao": 1,
-      "sha256": "3cd45b2f25a13ca27bd0dd86a92d8d958d3f2f45c9cf9b96398095aba8b4f5d8",
-      "sha256_arquivo": "2e3e12c4545d30d1d0be985fc37f4b12557ce5797a7e3b7decf9e775f0db1cd4",
-      "bytes": 30676,
-      "blocos": 76
+      "versao": 2,
+      "sha256": "ef428d58d1f3db02ac168bf6fee8de5728962a02c35770422efe6960a52f23e9",
+      "sha256_arquivo": "1419c548edc9e3de170fd9b6ccad3a26af120f6ef46ac154d113f260269070e4",
+      "bytes": 35805,
+      "blocos": 84
     },
     "custas_stj": {
       "versao": 3,

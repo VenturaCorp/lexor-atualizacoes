@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27",
+ "gerado_em": "2026-11-29",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -2778,6 +2778,495 @@
    "urn": "urn:lex:br:federal:lei.complementar:2000-05-04;101",
    "detectado_em": "2026-11-24",
    "eventos": []
+  },
+  "custas_justica_federal": {
+   "urn": "urn:lex:br:federal:lei:1996-07-04;9289",
+   "detectado_em": "2026-11-29",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art1",
+     "rotulo": "Art. 1º",
+     "texto_antigo": "Art. 1° As custas devidas à União, na Justiça Federal de primeiro e segundo graus, são cobradas de acordo com as normas estabelecidas nesta Lei.",
+     "texto_novo": "Art. 1º As custas devidas à União, na Justiça Federal de primeiro e segundo graus, são cobradas de acordo com as normas estabelecidas nesta Lei."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art11_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1° Os depósitos efetuados em dinheiro observarão as mesmas regras das cadernetas de poupança, no que se refere à remuneração básica e ao prazo.",
+     "texto_novo": "§ 1º Os depósitos efetuados em dinheiro observarão as mesmas regras das cadernetas de poupança, no que se refere à remuneração básica e ao prazo."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art11_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2° O levantamento dos depósitos a que se refere este artigo dependerá de alvará ou de ofício do Juiz.",
+     "texto_novo": "§ 2º O levantamento dos depósitos a que se refere este artigo dependerá de alvará ou de ofício do Juiz."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14",
+     "rotulo": "Art. 14",
+     "texto_antigo": "Art. 14. O pagamento das custas e contribuições devidas e nos feitos e nos recursos que se processam nos próprios autos efetua-se da forma seguinte:",
+     "texto_novo": "Art. 14. O pagamento das custas e contribuições devidas nos feitos e nos recursos que se processam nos próprios autos efetua-se da forma seguinte:"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A",
+     "rotulo": "Art. 14-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 14-A. Para financiar a modernização e o aparelhamento da Justiça Federal de 1º e 2º graus e para fortalecer sua atuação institucional, é criado o Fundo Especial da Justiça Federal (Fejufe), que integrará a estrutura administrativa da Justiça Federal, subordinando-se ao CJF."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º Compete ao CJF estabelecer normas de organização, funcionamento, composição, receitas, destinação dos recursos e demais aspectos relacionados ao Fejufe."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º São vedados o redirecionamento, o compartilhamento, a vinculação ou qualquer forma de utilização, direta ou indireta, dos recursos e valores que integram o presente fundo para finalidades alheias ao Poder Judiciário, autorizada a destinação de recursos e valores para o Fundo de Modernização do Conselho Nacional de Justiça, o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União e o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º Compete à Presidência do CJF designar magistrado para exercer a função de Diretor do Fejufe, com o apoio da Secretaria-Geral, incumbindo-lhe dirigir e supervisionar os trabalhos relativos à implementação, à execução e ao controle das atividades do Fundo."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º O CJF definirá critérios objetivos para a distribuição dos recursos do Fejufe entre os Tribunais Regionais Federais, observados, cumulativamente, indicadores relacionados:"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - à arrecadação das receitas que compõem o Fundo;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - à demanda jurisdicional, considerados a quantidade de processos em tramitação, os casos novos, os processos distribuídos e os processos baixados;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - ao desempenho institucional, incluídos indicadores de produtividade e eficiência administrativa;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - às características estruturais da jurisdição, especialmente a extensão territorial, a população atendida, a dispersão geográfica das unidades judiciárias e os custos necessários à garantia do acesso à justiça;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par4_incV",
+     "rotulo": "V",
+     "texto_antigo": null,
+     "texto_novo": "V - às peculiaridades decorrentes da atuação em regiões de difícil acesso, em áreas de fronteira, na Amazônia Legal e em comunidades indígenas e povos e comunidades tradicionais, bem como nas demais situações que demandem atuação jurisdicional diferenciada."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-A_par5",
+     "rotulo": "§ 5º",
+     "texto_antigo": null,
+     "texto_novo": "§ 5º A regulamentação de que trata o § 4º deste artigo deverá observar critérios que promovam a redução das desigualdades regionais, a ampliação do acesso à justiça e o fortalecimento da capacidade operacional da Justiça Federal em todo o território nacional. (Artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-B",
+     "rotulo": "Art. 14-B",
+     "texto_antigo": null,
+     "texto_novo": "Art. 14-B. Os recursos do Fejufe serão destinados à expansão e ao aperfeiçoamento da atividade jurisdicional, inclusive com vistas a ampliar o acesso à justiça por meio dos programas e ações da Justiça Federal, tais como a promoção de justiça itinerante e a realização de mutirões, destinados a prestar jurisdição à população em vulnerabilidade social e localizada em regiões de difícil acesso do interior do País."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-B_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. É vedada a aplicação da receita do Fejufe na execução de despesas com pessoal, inclusive seus encargos, exceto aquelas relacionadas às ações de capacitação de magistrados e servidores da Justiça Federal, e os recursos destinados a essas ações devem observar critérios de equilíbrio e isonomia entre magistrados e servidores, considerados as necessidades institucionais e o planejamento estratégico de cada tribunal. (Artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C",
+     "rotulo": "Art. 14-C",
+     "texto_antigo": null,
+     "texto_novo": "Art. 14-C. Constituem receitas do Fejufe as provenientes de: (“Caput” do artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - dotações orçamentárias próprias; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - custas recolhidas no âmbito da Justiça Federal de 1º e 2º graus; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incIX",
+     "rotulo": "IX",
+     "texto_antigo": null,
+     "texto_novo": "IX - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incV",
+     "rotulo": "V",
+     "texto_antigo": null,
+     "texto_novo": "V - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incVI",
+     "rotulo": "VI",
+     "texto_antigo": null,
+     "texto_novo": "VI - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incVII",
+     "rotulo": "VII",
+     "texto_antigo": null,
+     "texto_novo": "VII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incVIII",
+     "rotulo": "VIII",
+     "texto_antigo": null,
+     "texto_novo": "VIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incX",
+     "rotulo": "X",
+     "texto_antigo": null,
+     "texto_novo": "X - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXI",
+     "rotulo": "XI",
+     "texto_antigo": null,
+     "texto_novo": "XI - emendas parlamentares destinadas a atender às finalidades previstas no art. 14-B desta Lei; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXII",
+     "rotulo": "XII",
+     "texto_antigo": null,
+     "texto_novo": "XII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXIII",
+     "rotulo": "XIII",
+     "texto_antigo": null,
+     "texto_novo": "XIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXIV",
+     "rotulo": "XIV",
+     "texto_antigo": null,
+     "texto_novo": "XIV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXIX",
+     "rotulo": "XIX",
+     "texto_antigo": null,
+     "texto_novo": "XIX - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação); e"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXV",
+     "rotulo": "XV",
+     "texto_antigo": null,
+     "texto_novo": "XV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXVI",
+     "rotulo": "XVI",
+     "texto_antigo": null,
+     "texto_novo": "XVI - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXVII",
+     "rotulo": "XVII",
+     "texto_antigo": null,
+     "texto_novo": "XVII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXVIII",
+     "rotulo": "XVIII",
+     "texto_antigo": null,
+     "texto_novo": "XVIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_incXX",
+     "rotulo": "XX",
+     "texto_antigo": null,
+     "texto_novo": "XX - outras receitas. (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º O saldo financeiro positivo apurado em balanço anual será transferido anualmente para o exercício seguinte, a crédito do próprio Fejufe. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Das receitas previstas nos incisos II e III do caput deste artigo, ficam destinadas:"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - 9% (nove por cento) para o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - 6% (seis por cento) para o Fundo de Modernização do Conselho Nacional de Justiça, instituído por regulação própria daquele órgão;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art14-C_par2_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - 5% (cinco por cento) para o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_incII",
+     "rotulo": "II",
+     "texto_antigo": "II - aquele que recorrer da sentença pagará a outra metade das custas, dentro do prazo de cinco dias, sob pena de deserção;",
+     "texto_novo": "II - aquele que recorrer da sentença adiantará a outra metade das custas, comprovando o adiantamento no ato de interposição do recurso, sob pena de deserção, observado o disposto nos §§ 1º a 7º do art. 1.007 do Código de Processo Civil; (Inciso com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor após 1 ano da publicação)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1° O abandono ou desistência de feito, ou a existência de transação que lhe ponha termo, em qualquer fase do processo, não dispensa o pagamento das custas e contribuições já exigíveis, nem dá direito a restituição.",
+     "texto_novo": "§ 1º O abandono ou desistência de feito, ou a existência de transação que lhe ponha termo, em qualquer fase do processo, não dispensa o pagamento das custas e contribuições já exigíveis, nem dá direito a restituição."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2° Somente com o pagamento de importância igual à paga até o momento pelo autor serão admitidos o assistente, o litisconsorte ativo voluntário e o oponente.",
+     "texto_novo": "§ 2º Somente com o pagamento de importância igual à paga até o momento pelo autor serão admitidos o assistente, o litisconsorte ativo voluntário e o oponente."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": "§ 3° Nas ações em que o valor estimado for inferior ao da liquidação, a parte não pode prosseguir na execução sem efetuar o pagamento da diferença de custas e contribuições, recalculadas de acordo com a importância a final apurada ou resultante da condenação definitiva.",
+     "texto_novo": "§ 3º Nas ações em que o valor estimado for inferior ao da liquidação, a parte não pode prosseguir na execução sem efetuar o pagamento da diferença de custas e contribuições, recalculadas de acordo com a importância a final apurada ou resultante da condenação definitiva."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": "§ 4° As custas e contribuições serão reembolsadas a final pelo vencido, ainda que seja uma das entidades referidas no inciso I do art. 4°, nos termos da decisão que o condenar, ou pelas partes, na proporção de seus quinhões, nos processos divisórios e demarcatórios, ou suportadas por quem tiver dado causa ao procedimento judicial.",
+     "texto_novo": "§ 4º As custas e contribuições serão reembolsadas a final pelo vencido, ainda que seja uma das entidades referidas no inciso I do art. 4º, nos termos da decisão que o condenar, ou pelas partes, na proporção de seus quinhões, nos processos divisórios e demarcatórios, ou suportadas por quem tiver dado causa ao procedimento judicial."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14_par5",
+     "rotulo": "§ 5º",
+     "texto_antigo": "§ 5° Nos recursos a que se refere este artigo o pagamento efetuado por um recorrente não aproveita aos demais, salvo se representados pelo mesmo advogado.",
+     "texto_novo": "§ 5º Nos recursos a que se refere este artigo o pagamento efetuado por um recorrente não aproveita aos demais, salvo se representados pelo mesmo advogado."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art15",
+     "rotulo": "Art. 15",
+     "texto_antigo": "Art. 15. A indenização de transporte, de que trata o art. 60 da Lei n° 8.112, de 11 de dezembro de 1990, destinada ao ressarcimento de despesas realizadas com a utilização do meio próprio de locomoção para a execução de serviços externos, será paga aos Oficiais de Justiça Avaliadores da Justiça Federal de primeiro e segundo graus, de acordo com critérios estabelecidos pelo Conselho da Justiça Federal, que fixará também o percentual correspondente.",
+     "texto_novo": "Art. 15. A indenização de transporte de que trata o art. 60 da Lei nº 8.112, de 11 de dezembro de 1990 (Estatuto do Servidor Público Federal), destinada a ressarcir as despesas realizadas com a utilização do meio próprio de locomoção para a execução de serviços externos, será paga aos Oficiais de Justiça Avaliadores da Justiça Federal de 1º e 2º graus de acordo com critérios fixados pelo CJF. (“Caput” do artigo com redação dada pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art18",
+     "rotulo": "Art. 18",
+     "texto_antigo": "Art. 18. Revogam-se as disposições em contrário, em especial a Lei n° 6.032, de 30 de abril de 1974, alterada pelas Leis n°s 6.789, de 28 de maio de 1980, e 7.400, de 6 de novembro de 1985. FERNANDO HENRIQUE CARDOSO Nelson A. Jobim <<Anexos>> REP01+++ LEI Nº 9.289, DE 4 DE JULHO DE 1996. Dispõe sobre as custas devidas a União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+     "texto_novo": "Art. 18. Revogam-se as disposições em contrário, em especial a Lei nº 6.032, de 30 de abril de 1974, alterada pelas Leis nºs 6.789, de 28 de maio de 1980, e 7.400, de 6 de novembro de 1985."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art1_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1° Rege-se pela legislação estadual respectiva a cobrança de custas nas causas ajuizadas perante a Justiça Estadual, no exercício da jurisdição federal.",
+     "texto_novo": "§ 1º Rege-se pela legislação estadual respectiva a cobrança de custas nas causas ajuizadas perante a Justiça Estadual, no exercício da jurisdição federal."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art1_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2° As custas previstas nas tabelas anexas não excluem as despesas estabelecidas na legislação processual não disciplinadas por esta Lei.",
+     "texto_novo": "§ 2º As custas previstas nas tabelas anexas não excluem as despesas estabelecidas na legislação processual não disciplinadas por esta Lei."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º As custas previstas nas tabelas de custas anexas serão corrigidas anualmente, a partir da entrada em vigor desta Lei, pela variação no período da taxa referencial do Índice Nacional de Preços ao Consumidor Amplo (IPCA) ou de outro índice que vier a substituí-lo. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º É vedado o uso dos recursos previstos nas tabelas I, II, III e IV desta Lei na execução de despesas com pessoal, e sua destinação deve permanecer integralmente vinculada a ações de modernização e aparelhamento do Poder Judiciário no exercício de sua independência e autonomia. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par5",
+     "rotulo": "§ 5º",
+     "texto_antigo": null,
+     "texto_novo": "§ 5º Compete ao Conselho da Justiça Federal (CJF) regulamentar os aspectos relacionados à disciplina das custas judiciais, no âmbito da Justiça Federal, respeitada a gratuidade de justiça prevista em lei. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par6",
+     "rotulo": "§ 6º",
+     "texto_antigo": null,
+     "texto_novo": "§ 6º Para fins do disposto no art. 98 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), presume-se a insuficiência de recursos em favor da pessoa natural que, comprovadamente, possua rendimentos tributáveis dentro da faixa sujeita à redução máxima do imposto de renda, na forma do art. 3º-A da Lei nº 9.250, de 26 de dezembro de 1995, incluído pela Lei nº 15.270, de 26 de novembro de 2025, observado que, no caso de a pessoa ter rendimento em faixa superior, o juiz poderá conceder a gratuidade de justiça em vista das particularidades do caso concreto. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par7",
+     "rotulo": "§ 7º",
+     "texto_antigo": null,
+     "texto_novo": "§ 7º A pessoa natural que possua rendimentos acima da faixa referida no § 6º deste artigo, para obter o benefício da gratuidade de justiça, deverá demonstrar a efetiva insuficiência de recursos para pagamento das custas, despesas processuais e honorários advocatícios. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art1_par8",
+     "rotulo": "§ 8º",
+     "texto_antigo": null,
+     "texto_novo": "§ 8º A presunção de que trata o § 6º deste artigo é relativa, admitida prova em contrário, a ser produzida pela parte adversa. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art2",
+     "rotulo": "Art. 2º",
+     "texto_antigo": "Art. 2° O pagamento das custas é feito mediante documento de arrecadação das receitas federais, na Caixa Econômica Federal - CEF, ou, não existindo agência desta instituição no local, em outro banco oficial.",
+     "texto_novo": "Art. 2º O pagamento das custas é feito mediante documento de arrecadação das receitas federais, na Caixa Econômica Federal - CEF, ou, não existindo agência desta instituição no local, em outro banco oficial."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art3",
+     "rotulo": "Art. 3º",
+     "texto_antigo": "Art. 3° Incumbe ao Diretor de Secretaria fiscalizar o exato recolhimento das custas.",
+     "texto_novo": "Art. 3º Incumbe ao Diretor de Secretaria fiscalizar o exato recolhimento das custas."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art4",
+     "rotulo": "Art. 4º",
+     "texto_antigo": "Art. 4° São isentos de pagamento de custas:",
+     "texto_novo": "Art. 4º São isentos de pagamento de custas:"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art5",
+     "rotulo": "Art. 5º",
+     "texto_antigo": "Art. 5° Não são devidas custas nos processos de habeas corpus e habeas data.",
+     "texto_novo": "Art. 5º Não são devidas custas nos processos de habeas corpus e habeas data."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art6",
+     "rotulo": "Art. 6º",
+     "texto_antigo": "Art. 6° Nas ações penais subdivididas, as custas são pagas a final pelo réu, se condenado.",
+     "texto_novo": "Art. 6º Nas ações penais subdivididas, as custas são pagas a final pelo réu, se condenado."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art7",
+     "rotulo": "Art. 7º",
+     "texto_antigo": "Art. 7° A reconvenção e os embargos à execução não se sujeitam ao pagamento de custas.",
+     "texto_novo": "Art. 7º A reconvenção e os embargos à execução não se sujeitam ao pagamento de custas."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8",
+     "rotulo": "Art. 8º",
+     "texto_antigo": "Art. 8° Os recursos dependentes de instrumento sujeitam-se ao pagamento das despesas de traslado.",
+     "texto_novo": "Art. 8º Os recursos dependentes de instrumento sujeitam-se ao pagamento das despesas de traslado."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": "Parágrafo único. Se o recurso for unicamente de qualquer das pessoas jurídicas referidas no inciso I do art. 4°, o pagamento das custas e dos traslados será efetuado a final pelo vencido, salvo se este também for isento.",
+     "texto_novo": "Parágrafo único. Se o recurso for unicamente de qualquer das pessoas jurídicas referidas no inciso I do art. 4º, o pagamento das custas e dos traslados será efetuado a final pelo vencido, salvo se este também for isento."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art9",
+     "rotulo": "Art. 9º",
+     "texto_antigo": "Art. 9° Em caso de incompetência, redistribuído o feito a outro juiz federal, não haverá novo pagamento de custas, nem haverá restituição quando se declinar da competência para outros órgãos jurisdicionais.",
+     "texto_novo": "Art. 9º Em caso de incompetência, redistribuído o feito a outro juiz federal, não haverá novo pagamento de custas, nem haverá restituição quando se declinar da competência para outros órgãos jurisdicionais."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "preambulo",
+     "rotulo": "Preâmbulo",
+     "texto_antigo": "[Detalhes da Norma] ﻿ 1 LEI N° 9.289, DE 4 DE JULHO DE 1996. Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+     "texto_novo": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 9.289, DE 4 DE JULHO DE 1996 (Republicada no DOU de 8/7/1996) Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:"
+    }
+   ]
   }
  }
 }

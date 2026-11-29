@@ -1,0 +1,682 @@
+{
+  "urn": "urn:lex:br:federal:lei:1996-07-04;9289",
+  "nome": "Custas na Justiça Federal",
+  "ementa": "(Republicada no DOU de 8/7/1996) Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências.",
+  "sigla": "custas_justica_federal",
+  "fonte": "planalto.gov.br",
+  "gerado_em": "2026-11-29",
+  "blocos": [
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!preambulo",
+      "caminho": "preambulo",
+      "tipo": "preambulo",
+      "rotulo": "Preâmbulo",
+      "texto": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 9.289, DE 4 DE JULHO DE 1996 (Republicada no DOU de 8/7/1996) Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1",
+      "caminho": "art1",
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "texto": "Art. 1º As custas devidas à União, na Justiça Federal de primeiro e segundo graus, são cobradas de acordo com as normas estabelecidas nesta Lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par1",
+      "caminho": "art1_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Rege-se pela legislação estadual respectiva a cobrança de custas nas causas ajuizadas perante a Justiça Estadual, no exercício da jurisdição federal.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par2",
+      "caminho": "art1_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º As custas previstas nas tabelas anexas não excluem as despesas estabelecidas na legislação processual não disciplinadas por esta Lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par3",
+      "caminho": "art1_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º As custas previstas nas tabelas de custas anexas serão corrigidas anualmente, a partir da entrada em vigor desta Lei, pela variação no período da taxa referencial do Índice Nacional de Preços ao Consumidor Amplo (IPCA) ou de outro índice que vier a substituí-lo. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par4",
+      "caminho": "art1_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º É vedado o uso dos recursos previstos nas tabelas I, II, III e IV desta Lei na execução de despesas com pessoal, e sua destinação deve permanecer integralmente vinculada a ações de modernização e aparelhamento do Poder Judiciário no exercício de sua independência e autonomia. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par5",
+      "caminho": "art1_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º Compete ao Conselho da Justiça Federal (CJF) regulamentar os aspectos relacionados à disciplina das custas judiciais, no âmbito da Justiça Federal, respeitada a gratuidade de justiça prevista em lei. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par6",
+      "caminho": "art1_par6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "texto": "§ 6º Para fins do disposto no art. 98 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), presume-se a insuficiência de recursos em favor da pessoa natural que, comprovadamente, possua rendimentos tributáveis dentro da faixa sujeita à redução máxima do imposto de renda, na forma do art. 3º-A da Lei nº 9.250, de 26 de dezembro de 1995, incluído pela Lei nº 15.270, de 26 de novembro de 2025, observado que, no caso de a pessoa ter rendimento em faixa superior, o juiz poderá conceder a gratuidade de justiça em vista das particularidades do caso concreto. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par7",
+      "caminho": "art1_par7",
+      "tipo": "paragrafo",
+      "rotulo": "§ 7º",
+      "texto": "§ 7º A pessoa natural que possua rendimentos acima da faixa referida no § 6º deste artigo, para obter o benefício da gratuidade de justiça, deverá demonstrar a efetiva insuficiência de recursos para pagamento das custas, despesas processuais e honorários advocatícios. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art1_par8",
+      "caminho": "art1_par8",
+      "tipo": "paragrafo",
+      "rotulo": "§ 8º",
+      "texto": "§ 8º A presunção de que trata o § 6º deste artigo é relativa, admitida prova em contrário, a ser produzida pela parte adversa. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art2",
+      "caminho": "art2",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "texto": "Art. 2º O pagamento das custas é feito mediante documento de arrecadação das receitas federais, na Caixa Econômica Federal - CEF, ou, não existindo agência desta instituição no local, em outro banco oficial.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art3",
+      "caminho": "art3",
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "texto": "Art. 3º Incumbe ao Diretor de Secretaria fiscalizar o exato recolhimento das custas.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4",
+      "caminho": "art4",
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "texto": "Art. 4º São isentos de pagamento de custas:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4_incI",
+      "caminho": "art4_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - a União, os Estados, os Municípios, os Territórios Federais, o Distrito Federal e as respectivas autarquias e fundações;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4_incII",
+      "caminho": "art4_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - os que provarem insuficiência de recursos e os beneficiários da assistência judiciária gratuita;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4_incIII",
+      "caminho": "art4_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - o Ministério Público;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4_incIV",
+      "caminho": "art4_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - os autores nas ações populares, nas ações civis públicas e nas ações coletivas de que trata o Código de Defesa do Consumidor, ressalvada a hipótese de litigância de má-fé.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art4_parunico",
+      "caminho": "art4_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. A isenção prevista neste artigo não alcança as entidades fiscalizadoras do exercício profissional, nem exime as pessoas jurídicas referidas no inciso I da obrigação de reembolsar as despesas judiciais feitas pela parte vencedora.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art5",
+      "caminho": "art5",
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "texto": "Art. 5º Não são devidas custas nos processos de habeas corpus e habeas data.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art6",
+      "caminho": "art6",
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "texto": "Art. 6º Nas ações penais subdivididas, as custas são pagas a final pelo réu, se condenado.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art7",
+      "caminho": "art7",
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "texto": "Art. 7º A reconvenção e os embargos à execução não se sujeitam ao pagamento de custas.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art8",
+      "caminho": "art8",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "texto": "Art. 8º Os recursos dependentes de instrumento sujeitam-se ao pagamento das despesas de traslado.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art8_parunico",
+      "caminho": "art8_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. Se o recurso for unicamente de qualquer das pessoas jurídicas referidas no inciso I do art. 4º, o pagamento das custas e dos traslados será efetuado a final pelo vencido, salvo se este também for isento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art9",
+      "caminho": "art9",
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "texto": "Art. 9º Em caso de incompetência, redistribuído o feito a outro juiz federal, não haverá novo pagamento de custas, nem haverá restituição quando se declinar da competência para outros órgãos jurisdicionais.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art10",
+      "caminho": "art10",
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "texto": "Art. 10. A remuneração do perito, do intérprete e do tradutor será fixada pelo Juiz em despacho fundamentado, ouvidas as partes e à vista da proposta de honorários apresentada, considerados o local da prestação do serviço, a natureza, a complexidade e o tempo estimado do trabalho a realizar, aplicando-se, no que couber, o disposto no art. 33 do Código de Processo Civil.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art11",
+      "caminho": "art11",
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "texto": "Art. 11. Os depósitos de pedras e metais preciosos e de quantias em dinheiro e a amortização ou liquidação de dívida ativa serão recolhidos, sob responsabilidade da parte, diretamente na Caixa Econômica Federal, ou, na sua inexistência no local, em outro banco oficial, os quais manterão guias próprias para tal finalidade.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art11_par1",
+      "caminho": "art11_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Os depósitos efetuados em dinheiro observarão as mesmas regras das cadernetas de poupança, no que se refere à remuneração básica e ao prazo.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art11_par2",
+      "caminho": "art11_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O levantamento dos depósitos a que se refere este artigo dependerá de alvará ou de ofício do Juiz.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art12",
+      "caminho": "art12",
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "texto": "Art. 12. A unidade utilizada para o cálculo das custas previstas nesta Lei é a mesma utilizada para os débitos de natureza fiscal, considerando-se o valor fixado no primeiro dia do mês.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art13",
+      "caminho": "art13",
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "texto": "Art. 13. Não se fará levantamento de caução ou de fiança sem o pagamento das custas.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14",
+      "caminho": "art14",
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "texto": "Art. 14. O pagamento das custas e contribuições devidas nos feitos e nos recursos que se processam nos próprios autos efetua-se da forma seguinte:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_incI",
+      "caminho": "art14_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - o autor ou requerente pagará metade das custas e contribuições tabeladas, por ocasião da distribuição do feito, ou, não havendo distribuição, logo após o despacho da inicial;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_incII",
+      "caminho": "art14_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - aquele que recorrer da sentença adiantará a outra metade das custas, comprovando o adiantamento no ato de interposição do recurso, sob pena de deserção, observado o disposto nos §§ 1º a 7º do art. 1.007 do Código de Processo Civil; (Inciso com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor após 1 ano da publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_incIII",
+      "caminho": "art14_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - não havendo recurso, e cumprindo o vencido desde logo a sentença, reembolsará ao vencedor as custas e contribuições por este adiantadas, ficando obrigado ao pagamento previsto no inciso II;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_incIV",
+      "caminho": "art14_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - se o vencido, embora não recorrendo da sentença, oferecer defesa à sua execução, ou embaraçar seu cumprimento, deverá pagar a outra metade, no prazo marcado pelo juiz, não excedente de três dias, sob pena de não ter apreciada sua defesa ou impugnação.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_par1",
+      "caminho": "art14_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O abandono ou desistência de feito, ou a existência de transação que lhe ponha termo, em qualquer fase do processo, não dispensa o pagamento das custas e contribuições já exigíveis, nem dá direito a restituição.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_par2",
+      "caminho": "art14_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Somente com o pagamento de importância igual à paga até o momento pelo autor serão admitidos o assistente, o litisconsorte ativo voluntário e o oponente.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_par3",
+      "caminho": "art14_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Nas ações em que o valor estimado for inferior ao da liquidação, a parte não pode prosseguir na execução sem efetuar o pagamento da diferença de custas e contribuições, recalculadas de acordo com a importância a final apurada ou resultante da condenação definitiva.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_par4",
+      "caminho": "art14_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º As custas e contribuições serão reembolsadas a final pelo vencido, ainda que seja uma das entidades referidas no inciso I do art. 4º, nos termos da decisão que o condenar, ou pelas partes, na proporção de seus quinhões, nos processos divisórios e demarcatórios, ou suportadas por quem tiver dado causa ao procedimento judicial.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14_par5",
+      "caminho": "art14_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º Nos recursos a que se refere este artigo o pagamento efetuado por um recorrente não aproveita aos demais, salvo se representados pelo mesmo advogado.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A",
+      "caminho": "art14-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 14-A",
+      "texto": "Art. 14-A. Para financiar a modernização e o aparelhamento da Justiça Federal de 1º e 2º graus e para fortalecer sua atuação institucional, é criado o Fundo Especial da Justiça Federal (Fejufe), que integrará a estrutura administrativa da Justiça Federal, subordinando-se ao CJF.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par1",
+      "caminho": "art14-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Compete ao CJF estabelecer normas de organização, funcionamento, composição, receitas, destinação dos recursos e demais aspectos relacionados ao Fejufe.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par2",
+      "caminho": "art14-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º São vedados o redirecionamento, o compartilhamento, a vinculação ou qualquer forma de utilização, direta ou indireta, dos recursos e valores que integram o presente fundo para finalidades alheias ao Poder Judiciário, autorizada a destinação de recursos e valores para o Fundo de Modernização do Conselho Nacional de Justiça, o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União e o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par3",
+      "caminho": "art14-A_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Compete à Presidência do CJF designar magistrado para exercer a função de Diretor do Fejufe, com o apoio da Secretaria-Geral, incumbindo-lhe dirigir e supervisionar os trabalhos relativos à implementação, à execução e ao controle das atividades do Fundo.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4",
+      "caminho": "art14-A_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º O CJF definirá critérios objetivos para a distribuição dos recursos do Fejufe entre os Tribunais Regionais Federais, observados, cumulativamente, indicadores relacionados:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4_incI",
+      "caminho": "art14-A_par4_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - à arrecadação das receitas que compõem o Fundo;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4_incII",
+      "caminho": "art14-A_par4_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - à demanda jurisdicional, considerados a quantidade de processos em tramitação, os casos novos, os processos distribuídos e os processos baixados;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4_incIII",
+      "caminho": "art14-A_par4_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - ao desempenho institucional, incluídos indicadores de produtividade e eficiência administrativa;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4_incIV",
+      "caminho": "art14-A_par4_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - às características estruturais da jurisdição, especialmente a extensão territorial, a população atendida, a dispersão geográfica das unidades judiciárias e os custos necessários à garantia do acesso à justiça;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par4_incV",
+      "caminho": "art14-A_par4_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - às peculiaridades decorrentes da atuação em regiões de difícil acesso, em áreas de fronteira, na Amazônia Legal e em comunidades indígenas e povos e comunidades tradicionais, bem como nas demais situações que demandem atuação jurisdicional diferenciada.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-A_par5",
+      "caminho": "art14-A_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º A regulamentação de que trata o § 4º deste artigo deverá observar critérios que promovam a redução das desigualdades regionais, a ampliação do acesso à justiça e o fortalecimento da capacidade operacional da Justiça Federal em todo o território nacional. (Artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-B",
+      "caminho": "art14-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 14-B",
+      "texto": "Art. 14-B. Os recursos do Fejufe serão destinados à expansão e ao aperfeiçoamento da atividade jurisdicional, inclusive com vistas a ampliar o acesso à justiça por meio dos programas e ações da Justiça Federal, tais como a promoção de justiça itinerante e a realização de mutirões, destinados a prestar jurisdição à população em vulnerabilidade social e localizada em regiões de difícil acesso do interior do País.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-B_parunico",
+      "caminho": "art14-B_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. É vedada a aplicação da receita do Fejufe na execução de despesas com pessoal, inclusive seus encargos, exceto aquelas relacionadas às ações de capacitação de magistrados e servidores da Justiça Federal, e os recursos destinados a essas ações devem observar critérios de equilíbrio e isonomia entre magistrados e servidores, considerados as necessidades institucionais e o planejamento estratégico de cada tribunal. (Artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C",
+      "caminho": "art14-C",
+      "tipo": "artigo",
+      "rotulo": "Art. 14-C",
+      "texto": "Art. 14-C. Constituem receitas do Fejufe as provenientes de: (“Caput” do artigo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incI",
+      "caminho": "art14-C_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - dotações orçamentárias próprias; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incII",
+      "caminho": "art14-C_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - custas recolhidas no âmbito da Justiça Federal de 1º e 2º graus; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incIII",
+      "caminho": "art14-C_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incIV",
+      "caminho": "art14-C_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incV",
+      "caminho": "art14-C_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incVI",
+      "caminho": "art14-C_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incVII",
+      "caminho": "art14-C_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incVIII",
+      "caminho": "art14-C_incVIII",
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "texto": "VIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incIX",
+      "caminho": "art14-C_incIX",
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "texto": "IX - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incX",
+      "caminho": "art14-C_incX",
+      "tipo": "inciso",
+      "rotulo": "X",
+      "texto": "X - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXI",
+      "caminho": "art14-C_incXI",
+      "tipo": "inciso",
+      "rotulo": "XI",
+      "texto": "XI - emendas parlamentares destinadas a atender às finalidades previstas no art. 14-B desta Lei; (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXII",
+      "caminho": "art14-C_incXII",
+      "tipo": "inciso",
+      "rotulo": "XII",
+      "texto": "XII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXIII",
+      "caminho": "art14-C_incXIII",
+      "tipo": "inciso",
+      "rotulo": "XIII",
+      "texto": "XIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXIV",
+      "caminho": "art14-C_incXIV",
+      "tipo": "inciso",
+      "rotulo": "XIV",
+      "texto": "XIV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXV",
+      "caminho": "art14-C_incXV",
+      "tipo": "inciso",
+      "rotulo": "XV",
+      "texto": "XV - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXVI",
+      "caminho": "art14-C_incXVI",
+      "tipo": "inciso",
+      "rotulo": "XVI",
+      "texto": "XVI - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXVII",
+      "caminho": "art14-C_incXVII",
+      "tipo": "inciso",
+      "rotulo": "XVII",
+      "texto": "XVII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXVIII",
+      "caminho": "art14-C_incXVIII",
+      "tipo": "inciso",
+      "rotulo": "XVIII",
+      "texto": "XVIII - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXIX",
+      "caminho": "art14-C_incXIX",
+      "tipo": "inciso",
+      "rotulo": "XIX",
+      "texto": "XIX - (VETADO na Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação); e",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_incXX",
+      "caminho": "art14-C_incXX",
+      "tipo": "inciso",
+      "rotulo": "XX",
+      "texto": "XX - outras receitas. (Inciso acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_par1",
+      "caminho": "art14-C_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O saldo financeiro positivo apurado em balanço anual será transferido anualmente para o exercício seguinte, a crédito do próprio Fejufe. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_par2",
+      "caminho": "art14-C_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Das receitas previstas nos incisos II e III do caput deste artigo, ficam destinadas:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_par2_incI",
+      "caminho": "art14-C_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - 9% (nove por cento) para o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_par2_incII",
+      "caminho": "art14-C_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - 6% (seis por cento) para o Fundo de Modernização do Conselho Nacional de Justiça, instituído por regulação própria daquele órgão;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art14-C_par2_incIII",
+      "caminho": "art14-C_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - 5% (cinco por cento) para o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União. (Parágrafo acrescido pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art15",
+      "caminho": "art15",
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "texto": "Art. 15. A indenização de transporte de que trata o art. 60 da Lei nº 8.112, de 11 de dezembro de 1990 (Estatuto do Servidor Público Federal), destinada a ressarcir as despesas realizadas com a utilização do meio próprio de locomoção para a execução de serviços externos, será paga aos Oficiais de Justiça Avaliadores da Justiça Federal de 1º e 2º graus de acordo com critérios fixados pelo CJF. (“Caput” do artigo com redação dada pela Lei nº 15.498, de 4/9/2026, publicada no DOU de 4/9/2026 - Edição Extra B, em vigor 45 dias após a publicação)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art15_parunico",
+      "caminho": "art15_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. Para efeito do disposto neste artigo, consideram-se como serviço externo as atividades exercidas no cumprimento das diligências fora das dependências dos Tribunais Regionais Federais ou das Seções Judiciárias em que os Oficiais de Justiça estejam lotados.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art16",
+      "caminho": "art16",
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "texto": "Art. 16. Extinto o processo, se a parte responsável pelas custas, devidamente intimada, não as pagar dentro de quinze dias, o Diretor da Secretaria encaminhará os elementos necessários à Procuradoria da Fazenda Nacional, para sua inscrição como dívida ativa da União.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art17",
+      "caminho": "art17",
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "texto": "Art. 17. Esta Lei entra em vigor na data de sua publicação.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1996-07-04;9289!art18",
+      "caminho": "art18",
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "texto": "Art. 18. Revogam-se as disposições em contrário, em especial a Lei nº 6.032, de 30 de abril de 1974, alterada pelas Leis nºs 6.789, de 28 de maio de 1980, e 7.400, de 6 de novembro de 1985.",
+      "status": "vigente"
+    }
+  ]
+}
