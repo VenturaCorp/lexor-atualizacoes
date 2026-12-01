@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29",
+ "gerado_em": "2026-12-01",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -2330,7 +2330,7 @@
   },
   "eca": {
    "urn": "urn:lex:br:federal:lei:1990-07-13;8069",
-   "detectado_em": "2026-11-27",
+   "detectado_em": "2026-12-01",
    "eventos": [
     {
      "evento": "texto_alterado",
@@ -2380,6 +2380,13 @@
      "rotulo": "Art. 57",
      "texto_antigo": "Art. 57. O poder público estimulará pesquisas, experiências e novas propostas relativas a calendário, seriação, currículo, metodologia, didática e avaliação, com vistas à inserção de crianças e adolescentes excluídos do ensino fundamental obrigatório.",
      "texto_novo": "Art. 57. O poder público estimulará pesquisas, experiências e novas propostas relativas a calendário, seriação, currículo, metodologia, didática e avaliação, com vistas à inserção de crianças e adolescentes excluídos da educação básica obrigatória. (Redação dada pela Lei nº 15.555, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "preambulo",
+     "rotulo": "Preâmbulo",
+     "texto_antigo": "L8069compiladoa Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI Nº 8.069, DE 13 DE JULHO DE 1990. Vigência Vigência Vigência Vigência Vigência Dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências. O PRESIDENTE DA REPÚBLICA: Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+     "texto_novo": "L8069compiladoa Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI Nº 8.069, DE 13 DE JULHO DE 1990. Vigência Vigência Vigência Vigência Vigência Vigência Dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências. O PRESIDENTE DA REPÚBLICA: Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:"
     }
    ]
   },

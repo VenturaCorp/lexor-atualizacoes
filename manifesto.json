@@ -1,6 +1,6 @@
 {
-  "versao": 20,
-  "gerado_em": "2026-11-29",
+  "versao": 21,
+  "gerado_em": "2026-12-01",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -781,10 +781,10 @@
       "blocos": 96
     },
     "eca": {
-      "versao": 3,
-      "sha256": "6e383b8a69a5ed72734d9e1a50ed176a0e6afadc7af30344aea33d6874e55869",
-      "sha256_arquivo": "59acb3da1ec59f5dcf352aa91c9bb04a6daf3252ba2c249b87f5e9ecddcf0f59",
-      "bytes": 541181,
+      "versao": 4,
+      "sha256": "8e7d4686aa2218e331225ad024e69d23c9786323f7ad35afb120dd21f0798cff",
+      "sha256_arquivo": "93a50068962200a5691bfd931d3d27caf2f71867d07793945e58c7b9a39ddba9",
+      "bytes": 541191,
       "blocos": 1367
     },
     "economia_popular": {
