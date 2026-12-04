@@ -1,6 +1,6 @@
 {
-  "versao": 21,
-  "gerado_em": "2026-12-01",
+  "versao": 22,
+  "gerado_em": "2026-12-04",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -340,11 +340,11 @@
       "blocos": 6
     },
     "cf": {
-      "versao": 2,
-      "sha256": "4ef409d3aa05364bcc194e043557a8b7c436a9556f68fb09604daea5d663fdfe",
-      "sha256_arquivo": "dfa3f5c7bc496da35705a68512a6441a15ffe97e625818215b821e5b7fc24d42",
-      "bytes": 1091124,
-      "blocos": 2674
+      "versao": 3,
+      "sha256": "e0f7c57979255967fae025f302841395a1ec1a5b56cc6a15e820b276181d76fd",
+      "sha256_arquivo": "9fa48a2db92239e263f10f3a29204abf5ff3240c5484fca29e5c13255dd4310d",
+      "bytes": 1123223,
+      "blocos": 2746
     },
     "cheque": {
       "versao": 1,

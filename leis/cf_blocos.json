@@ -4,7 +4,7 @@
   "ementa": null,
   "sigla": "cf",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-10-17",
+  "gerado_em": "2026-12-04",
   "blocos": [
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!preambulo",
@@ -731,7 +731,63 @@
       "caminho": "art5_alie",
       "tipo": "alinea",
       "rotulo": "e)",
-      "texto": "e) suspensão ou interdição de direitos;",
+      "texto": "e) suspensão ou interdição de direitos; XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo4",
+      "caminho": "art5_alia~antigo4",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo4",
+      "caminho": "art5_alib~antigo4",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alic~antigo2",
+      "caminho": "art5_alic~antigo2",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alid~antigo2",
+      "caminho": "art5_alid~antigo2",
+      "tipo": "alinea",
+      "rotulo": "d)",
+      "texto": "d) a imposição de medidas cautelares de natureza patrimonial; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alie~antigo1",
+      "caminho": "art5_alie~antigo1",
+      "tipo": "alinea",
+      "rotulo": "e)",
+      "texto": "e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alif",
+      "caminho": "art5_alif",
+      "tipo": "alinea",
+      "rotulo": "f)",
+      "texto": "f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alig",
+      "caminho": "art5_alig",
+      "tipo": "alinea",
+      "rotulo": "g)",
+      "texto": "g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -743,40 +799,40 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo4",
-      "caminho": "art5_alia~antigo4",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo5",
+      "caminho": "art5_alia~antigo5",
       "tipo": "alinea",
       "rotulo": "a)",
       "texto": "a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo4",
-      "caminho": "art5_alib~antigo4",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo5",
+      "caminho": "art5_alib~antigo5",
       "tipo": "alinea",
       "rotulo": "b)",
       "texto": "b) de caráter perpétuo;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alic~antigo2",
-      "caminho": "art5_alic~antigo2",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alic~antigo3",
+      "caminho": "art5_alic~antigo3",
       "tipo": "alinea",
       "rotulo": "c)",
       "texto": "c) de trabalhos forçados;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alid~antigo2",
-      "caminho": "art5_alid~antigo2",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alid~antigo3",
+      "caminho": "art5_alid~antigo3",
       "tipo": "alinea",
       "rotulo": "d)",
       "texto": "d) de banimento;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alie~antigo1",
-      "caminho": "art5_alie~antigo1",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alie~antigo2",
+      "caminho": "art5_alie~antigo2",
       "tipo": "alinea",
       "rotulo": "e)",
       "texto": "e) cruéis;",
@@ -967,16 +1023,16 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo5",
-      "caminho": "art5_alia~antigo5",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo6",
+      "caminho": "art5_alia~antigo6",
       "tipo": "alinea",
       "rotulo": "a)",
       "texto": "a) partido político com representação no Congresso Nacional;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo5",
-      "caminho": "art5_alib~antigo5",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo6",
+      "caminho": "art5_alib~antigo6",
       "tipo": "alinea",
       "rotulo": "b)",
       "texto": "b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;",
@@ -999,16 +1055,16 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo6",
-      "caminho": "art5_alia~antigo6",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo7",
+      "caminho": "art5_alia~antigo7",
       "tipo": "alinea",
       "rotulo": "a)",
       "texto": "a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo6",
-      "caminho": "art5_alib~antigo6",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo7",
+      "caminho": "art5_alib~antigo7",
       "tipo": "alinea",
       "rotulo": "b)",
       "texto": "b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;",
@@ -1047,16 +1103,16 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo7",
-      "caminho": "art5_alia~antigo7",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alia~antigo8",
+      "caminho": "art5_alia~antigo8",
       "tipo": "alinea",
       "rotulo": "a)",
       "texto": "a) o registro civil de nascimento;",
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo7",
-      "caminho": "art5_alib~antigo7",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_alib~antigo8",
+      "caminho": "art5_alib~antigo8",
       "tipo": "alinea",
       "rotulo": "b)",
       "texto": "b) a certidão de óbito;",
@@ -1084,6 +1140,22 @@
       "tipo": "inciso",
       "rotulo": "LXXIX",
       "texto": "LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_incLXXX",
+      "caminho": "art5_incLXXX",
+      "tipo": "inciso",
+      "rotulo": "LXXX",
+      "texto": "LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art5_incLXXXI",
+      "caminho": "art5_incLXXXI",
+      "tipo": "inciso",
+      "rotulo": "LXXXI",
+      "texto": "LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -2117,7 +2189,7 @@
       "caminho": "art15_incIII",
       "tipo": "inciso",
       "rotulo": "III",
-      "texto": "III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;",
+      "texto": "III - condenação criminal transitada em julgado, enquanto durarem seus efeitos; III-A - prisão provisória, durante o período de recolhimento; (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -2957,7 +3029,7 @@
       "caminho": "art22_incXXII",
       "tipo": "inciso",
       "rotulo": "XXII",
-      "texto": "XXII - competência da polícia federal e das polícias rodoviária e ferroviária federais;",
+      "texto": "XXII - competência da polícia federal e da polícia rodoviária federal; (Redação dada pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -3022,6 +3094,14 @@
       "tipo": "inciso",
       "rotulo": "XXX",
       "texto": "XXX - proteção e tratamento de dados pessoais. (Incluído pela Emenda Constitucional nº 115, de 2022)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art22_incXXXI",
+      "caminho": "art22_incXXXI",
+      "tipo": "inciso",
+      "rotulo": "XXXI",
+      "texto": "XXXI - normas gerais da atividade de inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -3134,6 +3214,30 @@
       "tipo": "inciso",
       "rotulo": "XII",
       "texto": "XII - estabelecer e implantar política de educação para a segurança do trânsito.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art23_incXIII",
+      "caminho": "art23_incXIII",
+      "tipo": "inciso",
+      "rotulo": "XIII",
+      "texto": "XIII - prover os meios necessários à manutenção da segurança pública e da defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art23_incXIV",
+      "caminho": "art23_incXIV",
+      "tipo": "inciso",
+      "rotulo": "XIV",
+      "texto": "XIV - instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados de caráter permanente e consultivo; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art23_incXV",
+      "caminho": "art23_incXV",
+      "tipo": "inciso",
+      "rotulo": "XV",
+      "texto": "XV - estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos de segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -3278,6 +3382,38 @@
       "tipo": "inciso",
       "rotulo": "XVI",
       "texto": "XVI - organização, garantias, direitos e deveres das polícias civis.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art24_incXVII",
+      "caminho": "art24_incXVII",
+      "tipo": "inciso",
+      "rotulo": "XVII",
+      "texto": "XVII - segurança pública e defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art24_incXVIII",
+      "caminho": "art24_incXVIII",
+      "tipo": "inciso",
+      "rotulo": "XVIII",
+      "texto": "XVIII - forças-tarefa intergovernamentais e interinstitucionais; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art24_incXIX",
+      "caminho": "art24_incXIX",
+      "tipo": "inciso",
+      "rotulo": "XIX",
+      "texto": "XIX - organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art24_incXX",
+      "caminho": "art24_incXX",
+      "tipo": "inciso",
+      "rotulo": "XX",
+      "texto": "XX - organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -5070,7 +5206,7 @@
       "caminho": "art40_par7",
       "tipo": "paragrafo",
       "rotulo": "§ 7º",
-      "texto": "§ 7º Observado o disposto no § 2º do art. 201, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei do respectivo ente federativo, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função. (Redação dada pela Emenda Constitucional nº 103, de 2019)",
+      "texto": "§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela. (Redação dada pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -5759,7 +5895,7 @@
       "caminho": "art49_incV",
       "tipo": "inciso",
       "rotulo": "V",
-      "texto": "V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;",
+      "texto": "V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa; V-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário; (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -5799,7 +5935,7 @@
       "caminho": "art49_incX",
       "tipo": "inciso",
       "rotulo": "X",
-      "texto": "X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;",
+      "texto": "X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta; X-A - fiscalizar e controlar a atividade de inteligência; (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -8067,6 +8203,14 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art84_incXXIX",
+      "caminho": "art84_incXXIX",
+      "tipo": "inciso",
+      "rotulo": "XXIX",
+      "texto": "XXIX - fixar a Política Nacional de Inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art84_parunico",
       "caminho": "art84_parunico",
       "tipo": "paragrafo",
@@ -9953,7 +10097,7 @@
       "caminho": "art103-B_par4_incI",
       "tipo": "inciso",
       "rotulo": "I",
-      "texto": "I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+      "texto": "I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -11564,7 +11708,15 @@
       "caminho": "art130-A_par2",
       "tipo": "paragrafo",
       "rotulo": "§ 2º",
-      "texto": "§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: (Incluído pela Emenda Constitucional nº 45, de 2004) I zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004) II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+      "texto": "§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: (Incluído pela Emenda Constitucional nº 45, de 2004)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art130-A_par2_incI",
+      "caminho": "art130-A_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026) II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; (Incluído pela Emenda Constitucional nº 45, de 2004)",
       "status": "vigente"
     },
     {
@@ -12225,12 +12377,21 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secI",
+      "caminho": "dispGERAI_capIII_secI",
+      "tipo": "divisao",
+      "rotulo": "Seção I",
+      "texto": "Seção I (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144",
       "caminho": "art144",
       "tipo": "artigo",
       "rotulo": "Art. 144",
-      "texto": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:",
-      "status": "vigente"
+      "texto": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: (Redação dada pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente",
+      "rubrica": "Disposições Gerais"
     },
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_incI",
@@ -12253,8 +12414,9 @@
       "caminho": "art144_incIII",
       "tipo": "inciso",
       "rotulo": "III",
-      "texto": "III - polícia ferroviária federal;",
-      "status": "vigente"
+      "texto": "III (Revogado).",
+      "status": "revogado",
+      "texto_integral": "III - (revogado); (Redação dada pela Emenda Constitucional nº 142, de 2026)"
     },
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_incIV",
@@ -12281,6 +12443,14 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_incVII",
+      "caminho": "art144_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII - polícias municipais. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par1",
       "caminho": "art144_par1",
       "tipo": "paragrafo",
@@ -12293,7 +12463,23 @@
       "caminho": "art144_par1_incI",
       "tipo": "inciso",
       "rotulo": "I",
-      "texto": "I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;",
+      "texto": "I - apurar infrações penais: (Redação dada pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par1_alia",
+      "caminho": "art144_par1_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par1_alib",
+      "caminho": "art144_par1_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -12325,7 +12511,39 @@
       "caminho": "art144_par2",
       "tipo": "paragrafo",
       "rotulo": "§ 2º",
-      "texto": "§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)",
+      "texto": "§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. (Redação dada pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par2~antigo1",
+      "caminho": "art144_par2~antigo1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par2_incI",
+      "caminho": "art144_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par2_incII",
+      "caminho": "art144_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par2_incIII",
+      "caminho": "art144_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -12333,8 +12551,9 @@
       "caminho": "art144_par3",
       "tipo": "paragrafo",
       "rotulo": "§ 3º",
-      "texto": "§ 3º A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)",
-      "status": "vigente"
+      "texto": "§ 3º (Revogado).",
+      "status": "revogado",
+      "texto_integral": "§ 3º (Revogado). (Redação dada pela Emenda Constitucional nº 142, de 2026)"
     },
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par4",
@@ -12357,7 +12576,15 @@
       "caminho": "art144_par5~antigo1",
       "tipo": "paragrafo",
       "rotulo": "§ 5º",
-      "texto": "§ 5º-A. Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. (Redação dada pela Emenda Constitucional nº 104, de 2019)",
+      "texto": "§ 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. (Redação dada pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par5~antigo2",
+      "caminho": "art144_par5~antigo2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -12365,7 +12592,7 @@
       "caminho": "art144_par6",
       "tipo": "paragrafo",
       "rotulo": "§ 6º",
-      "texto": "§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 104, de 2019)",
+      "texto": "§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -12382,6 +12609,78 @@
       "tipo": "paragrafo",
       "rotulo": "§ 8º",
       "texto": "§ 8º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8~antigo1",
+      "caminho": "art144_par8~antigo1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 8º",
+      "texto": "§ 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_incI",
+      "caminho": "art144_par8_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_incII",
+      "caminho": "art144_par8_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - para a criação da polícia municipal, são elegíveis os Municípios que: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_alia",
+      "caminho": "art144_par8_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_alib",
+      "caminho": "art144_par8_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_alic",
+      "caminho": "art144_par8_alic",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) realizem a formação de acordo com os parâmetros nacionais básicos; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_alid",
+      "caminho": "art144_par8_alid",
+      "tipo": "alinea",
+      "rotulo": "d)",
+      "texto": "d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8_incIII",
+      "caminho": "art144_par8_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par8~antigo2",
+      "caminho": "art144_par8~antigo2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 8º",
+      "texto": "§ 8º-B. As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -12414,6 +12713,288 @@
       "tipo": "inciso",
       "rotulo": "II",
       "texto": "II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei. (Incluído pela Emenda Constitucional nº 82, de 2014)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par11",
+      "caminho": "art144_par11",
+      "tipo": "paragrafo",
+      "rotulo": "§ 11",
+      "texto": "§ 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par12",
+      "caminho": "art144_par12",
+      "tipo": "paragrafo",
+      "rotulo": "§ 12",
+      "texto": "§ 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par12_incI",
+      "caminho": "art144_par12_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par12_incII",
+      "caminho": "art144_par12_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par13",
+      "caminho": "art144_par13",
+      "tipo": "paragrafo",
+      "rotulo": "§ 13",
+      "texto": "§ 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par14",
+      "caminho": "art144_par14",
+      "tipo": "paragrafo",
+      "rotulo": "§ 14",
+      "texto": "§ 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par15",
+      "caminho": "art144_par15",
+      "tipo": "paragrafo",
+      "rotulo": "§ 15",
+      "texto": "§ 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par15_incI",
+      "caminho": "art144_par15_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par15_incII",
+      "caminho": "art144_par15_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144_par15_incIII",
+      "caminho": "art144_par15_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secII",
+      "caminho": "dispGERAI_capIII_secII",
+      "tipo": "divisao",
+      "rotulo": "Seção II",
+      "texto": "Seção II (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A",
+      "caminho": "art144-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 144-A",
+      "texto": "Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente",
+      "rubrica": "Do Sistema Único de Segurança Pública"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_incI",
+      "caminho": "art144-A_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_incII",
+      "caminho": "art144-A_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - interoperabilidade de sistemas; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_incIII",
+      "caminho": "art144-A_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - compartilhamento de informações; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_incIV",
+      "caminho": "art144-A_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par1",
+      "caminho": "art144-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2",
+      "caminho": "art144-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_incI",
+      "caminho": "art144-A_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - as diretrizes de planejamento pactuado e de atuação descentralizada; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_incII",
+      "caminho": "art144-A_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - o registro simplificado de infrações de menor potencial ofensivo; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_incIII",
+      "caminho": "art144-A_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - as regras para aquisição de material de natureza militar; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_incIV",
+      "caminho": "art144-A_par2_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - o regime jurídico especial para: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_alia",
+      "caminho": "art144-A_par2_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_alib",
+      "caminho": "art144-A_par2_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par2_alic",
+      "caminho": "art144-A_par2_alic",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par3",
+      "caminho": "art144-A_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par4",
+      "caminho": "art144-A_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-A_par5",
+      "caminho": "art144-A_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secIII",
+      "caminho": "dispGERAI_capIII_secIII",
+      "tipo": "divisao",
+      "rotulo": "Seção III",
+      "texto": "Seção III (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B",
+      "caminho": "art144-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 144-B",
+      "texto": "Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição: (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente",
+      "rubrica": "Do Sistema de Políticas Penais"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B_incI",
+      "caminho": "art144-B_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - alocar e transferir presos por critérios técnicos e legais; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B_incII",
+      "caminho": "art144-B_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B_incIII",
+      "caminho": "art144-B_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - executar o regime disciplinar interno e aplicar sanções administrativas; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B_incIV",
+      "caminho": "art144-B_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - organizar visitas e o atendimento jurídico e escolar; (Incluído pela Emenda Constitucional nº 142, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art144-B_incV",
+      "caminho": "art144-B_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - operar tecnologias de segurança. (Incluído pela Emenda Constitucional nº 142, de 2026)",
       "status": "vigente"
     },
     {
@@ -19026,8 +19607,8 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secI",
-      "caminho": "dispGERAI_capIII_secI",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secI~antigo1",
+      "caminho": "dispGERAI_capIII_secI~antigo1",
       "tipo": "divisao",
       "rotulo": "Seção I",
       "texto": "Seção I DA EDUCAÇÃO",
@@ -19794,8 +20375,8 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secII",
-      "caminho": "dispGERAI_capIII_secII",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secII~antigo1",
+      "caminho": "dispGERAI_capIII_secII~antigo1",
       "tipo": "divisao",
       "rotulo": "Seção II",
       "texto": "Seção II DA CULTURA",
@@ -20146,8 +20727,8 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secIII",
-      "caminho": "dispGERAI_capIII_secIII",
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!dispGERAI_capIII_secIII~antigo1",
+      "caminho": "dispGERAI_capIII_secIII~antigo1",
       "tipo": "divisao",
       "rotulo": "Seção III",
       "texto": "Seção III DO DESPORTO",

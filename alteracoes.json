@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01",
+ "gerado_em": "2026-12-04",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -2688,8 +2688,400 @@
   },
   "cf": {
    "urn": "urn:lex:br:federal:constituicao:1988-10-05;1988",
-   "detectado_em": "2026-10-17",
+   "detectado_em": "2026-12-04",
    "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art103-B_par4_incI",
+     "rotulo": "I",
+     "texto_antigo": "I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+     "texto_novo": "I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art130-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: (Incluído pela Emenda Constitucional nº 45, de 2004) I zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências; (Incluído pela Emenda Constitucional nº 45, de 2004) II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; (Incluído pela Emenda Constitucional nº 45, de 2004)",
+     "texto_novo": "§ 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: (Incluído pela Emenda Constitucional nº 45, de 2004)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art130-A_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; (Redação dada pela Emenda Constitucional nº 142, de 2026) II zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; (Incluído pela Emenda Constitucional nº 45, de 2004)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144",
+     "rotulo": "Art. 144",
+     "texto_antigo": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:",
+     "texto_novo": "Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A",
+     "rotulo": "Art. 144-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - interoperabilidade de sistemas; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - compartilhamento de informações; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_alia",
+     "rotulo": "a)",
+     "texto_antigo": null,
+     "texto_novo": "a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_alib",
+     "rotulo": "b)",
+     "texto_antigo": null,
+     "texto_novo": "b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_alic",
+     "rotulo": "c)",
+     "texto_antigo": null,
+     "texto_novo": "c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - as diretrizes de planejamento pactuado e de atuação descentralizada; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - o registro simplificado de infrações de menor potencial ofensivo; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - as regras para aquisição de material de natureza militar; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par2_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - o regime jurídico especial para: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-A_par5",
+     "rotulo": "§ 5º",
+     "texto_antigo": null,
+     "texto_novo": "§ 5º Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição, devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B",
+     "rotulo": "Art. 144-B",
+     "texto_antigo": null,
+     "texto_novo": "Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - alocar e transferir presos por critérios técnicos e legais; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - executar o regime disciplinar interno e aplicar sanções administrativas; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - organizar visitas e o atendimento jurídico e escolar; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144-B_incV",
+     "rotulo": "V",
+     "texto_antigo": null,
+     "texto_novo": "V - operar tecnologias de segurança. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144_incIII",
+     "rotulo": "III",
+     "texto_antigo": "III - polícia ferroviária federal;",
+     "texto_novo": "III (Revogado)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_incVII",
+     "rotulo": "VII",
+     "texto_antigo": null,
+     "texto_novo": "VII - polícias municipais. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par11",
+     "rotulo": "§ 11",
+     "texto_antigo": null,
+     "texto_novo": "§ 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par12",
+     "rotulo": "§ 12",
+     "texto_antigo": null,
+     "texto_novo": "§ 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par12_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par12_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par13",
+     "rotulo": "§ 13",
+     "texto_antigo": null,
+     "texto_novo": "§ 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par14",
+     "rotulo": "§ 14",
+     "texto_antigo": null,
+     "texto_novo": "§ 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par15",
+     "rotulo": "§ 15",
+     "texto_antigo": null,
+     "texto_novo": "§ 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par15_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par15_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par15_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par1_alia",
+     "rotulo": "a)",
+     "texto_antigo": null,
+     "texto_novo": "a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par1_alib",
+     "rotulo": "b)",
+     "texto_antigo": null,
+     "texto_novo": "b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144_par1_incI",
+     "rotulo": "I",
+     "texto_antigo": "I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;",
+     "texto_novo": "I - apurar infrações penais: (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)",
+     "texto_novo": "§ 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par2_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": "§ 3º A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais. (Redação dada pela Emenda Constitucional nº 19, de 1998)",
+     "texto_novo": "§ 3º (Revogado)."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art144_par6",
+     "rotulo": "§ 6º",
+     "texto_antigo": "§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 104, de 2019)",
+     "texto_novo": "§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_alia",
+     "rotulo": "a)",
+     "texto_antigo": null,
+     "texto_novo": "a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_alib",
+     "rotulo": "b)",
+     "texto_antigo": null,
+     "texto_novo": "b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_alic",
+     "rotulo": "c)",
+     "texto_antigo": null,
+     "texto_novo": "c) realizem a formação de acordo com os parâmetros nacionais básicos; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_alid",
+     "rotulo": "d)",
+     "texto_antigo": null,
+     "texto_novo": "d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - para a criação da polícia municipal, são elegíveis os Municípios que: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art144_par8_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art15_incIII",
+     "rotulo": "III",
+     "texto_antigo": "III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;",
+     "texto_novo": "III - condenação criminal transitada em julgado, enquanto durarem seus efeitos; III-A - prisão provisória, durante o período de recolhimento; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
     {
      "evento": "bloco_novo",
      "caminho": "art198_incIV",
@@ -2713,10 +3105,129 @@
     },
     {
      "evento": "texto_alterado",
+     "caminho": "art22_incXXII",
+     "rotulo": "XXII",
+     "texto_antigo": "XXII - competência da polícia federal e das polícias rodoviária e ferroviária federais;",
+     "texto_novo": "XXII - competência da polícia federal e da polícia rodoviária federal; (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art22_incXXXI",
+     "rotulo": "XXXI",
+     "texto_antigo": null,
+     "texto_novo": "XXXI - normas gerais da atividade de inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art23_incXIII",
+     "rotulo": "XIII",
+     "texto_antigo": null,
+     "texto_novo": "XIII - prover os meios necessários à manutenção da segurança pública e da defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art23_incXIV",
+     "rotulo": "XIV",
+     "texto_antigo": null,
+     "texto_novo": "XIV - instituir os respectivos conselhos de segurança pública e defesa social, órgãos colegiados de caráter permanente e consultivo; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art23_incXV",
+     "rotulo": "XV",
+     "texto_antigo": null,
+     "texto_novo": "XV - estabelecer as respectivas políticas e planos de segurança pública e defesa social, ouvidos os conselhos de segurança pública. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art24_incXIX",
+     "rotulo": "XIX",
+     "texto_antigo": null,
+     "texto_novo": "XIX - organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art24_incXVII",
+     "rotulo": "XVII",
+     "texto_antigo": null,
+     "texto_novo": "XVII - segurança pública e defesa social; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art24_incXVIII",
+     "rotulo": "XVIII",
+     "texto_antigo": null,
+     "texto_novo": "XVIII - forças-tarefa intergovernamentais e interinstitucionais; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art24_incXX",
+     "rotulo": "XX",
+     "texto_antigo": null,
+     "texto_novo": "XX - organização, garantias, direitos e deveres dos órgãos do sistema socioeducativo. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
      "caminho": "art40_par4",
      "rotulo": "§ 4º",
      "texto_antigo": "§ 4º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C e 5º. (Redação dada pela Emenda Constitucional nº 103, de 2019)",
      "texto_novo": "§ 4º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C, 5º e 5º-A deste artigo. (Redação dada pela Emenda Constitucional nº 140, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art40_par7",
+     "rotulo": "§ 7º",
+     "texto_antigo": "§ 7º Observado o disposto no § 2º do art. 201, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei do respectivo ente federativo, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função. (Redação dada pela Emenda Constitucional nº 103, de 2019)",
+     "texto_novo": "§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela. (Redação dada pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art49_incV",
+     "rotulo": "V",
+     "texto_antigo": "V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;",
+     "texto_novo": "V - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa; V-A - sustar os atos normativos do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público que exorbitem do poder regulamentar em matéria de segurança pública, de direito penal, de direito processual penal e de direito penitenciário; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art49_incX",
+     "rotulo": "X",
+     "texto_antigo": "X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;",
+     "texto_novo": "X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta; X-A - fiscalizar e controlar a atividade de inteligência; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art5_alie",
+     "rotulo": "e)",
+     "texto_antigo": "e) suspensão ou interdição de direitos;",
+     "texto_novo": "e) suspensão ou interdição de direitos; XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art5_alif",
+     "rotulo": "f)",
+     "texto_antigo": null,
+     "texto_novo": "f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art5_alig",
+     "rotulo": "g)",
+     "texto_antigo": null,
+     "texto_novo": "g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art5_incLXXX",
+     "rotulo": "LXXX",
+     "texto_antigo": null,
+     "texto_novo": "LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art5_incLXXXI",
+     "rotulo": "LXXXI",
+     "texto_antigo": null,
+     "texto_novo": "LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)"
     },
     {
      "evento": "texto_alterado",
@@ -2745,6 +3256,34 @@
      "rotulo": "§ 3º",
      "texto_antigo": null,
      "texto_novo": "§ 3º Lei poderá dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado poderão observar regimes diferenciados, respeitados os limites previstos nos incisos XIII, XIV e XV do caput deste artigo. (Incluído pela Emenda Constitucional nº 141, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art84_incXXIX",
+     "rotulo": "XXIX",
+     "texto_antigo": null,
+     "texto_novo": "XXIX - fixar a Política Nacional de Inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "dispGERAI_capIII_secI",
+     "rotulo": "Seção I",
+     "texto_antigo": "Seção I DA EDUCAÇÃO",
+     "texto_novo": "Seção I (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "dispGERAI_capIII_secII",
+     "rotulo": "Seção II",
+     "texto_antigo": "Seção II DA CULTURA",
+     "texto_novo": "Seção II (Incluído pela Emenda Constitucional nº 142, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "dispGERAI_capIII_secIII",
+     "rotulo": "Seção III",
+     "texto_antigo": "Seção III DO DESPORTO",
+     "texto_novo": "Seção III (Incluído pela Emenda Constitucional nº 142, de 2026)"
     }
    ]
   },
