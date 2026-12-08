@@ -1,6 +1,6 @@
 {
-  "versao": 22,
-  "gerado_em": "2026-12-04",
+  "versao": 23,
+  "gerado_em": "2026-12-08",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -760,10 +760,10 @@
       "blocos": 43
     },
     "drogas": {
-      "versao": 1,
-      "sha256": "5c32f31fe46d9023228d3c7d6cef7915a192813005bde93a18c422991316ccde",
-      "sha256_arquivo": "0b5dd1e377c89cdde105a07072412c4fb98fe4f185a5333f360b783ec92a4422",
-      "bytes": 173928,
+      "versao": 2,
+      "sha256": "ec8bad2c0bb1b633af86618a242dc5300759aaa5470036481c4d2f9bd54a55ab",
+      "sha256_arquivo": "2c32a660637f84e5b73f0cea039f24c071e9e2847a6d84d74bb925455b9f0075",
+      "bytes": 175726,
       "blocos": 443
     },
     "dudh": {
@@ -1446,11 +1446,11 @@
       "blocos": 168
     },
     "mcmv": {
-      "versao": 1,
-      "sha256": "cdf83ef07d6af401d0325f0fed0d16bfd2886767151f994af174eba28baa44af",
-      "sha256_arquivo": "5d008efd37a641b9d65b27d4ec954e513a0ee836b5389c4a2a01c6aad72cf134",
-      "bytes": 174268,
-      "blocos": 371
+      "versao": 2,
+      "sha256": "976b1f21447b1f2b45678321e20b6d261ec23a851fe14e7a795d868ba84204c4",
+      "sha256_arquivo": "701121a201d0e17e96f76096e26717267042cc61c556328723443033d97e50cf",
+      "bytes": 181919,
+      "blocos": 379
     },
     "menor_potencial_ofensivo": {
       "versao": 1,
@@ -2076,10 +2076,10 @@
       "blocos": 15
     },
     "sisbin": {
-      "versao": 1,
-      "sha256": "0b2a505f0a987744c90d03e506b82031a57944ea4d3a4718a40645649874109d",
-      "sha256_arquivo": "4f17141b78e0b8b19a71fa1af5e4657c95f626f0518c134b9e3e81b291466709",
-      "bytes": 18787,
+      "versao": 2,
+      "sha256": "395227c43b7c35fd4645aff27afae8e272e1e9113ac1c317d7ff18133120c5b4",
+      "sha256_arquivo": "5c62b3b4ab5053df6c6e4ae696db70090329e33245deacb9edab91f1862ceca9",
+      "bytes": 19543,
       "blocos": 42
     },
     "snuc": {

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04",
+ "gerado_em": "2026-12-08",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -3811,6 +3811,339 @@
      "rotulo": "Preâmbulo",
      "texto_antigo": "[Detalhes da Norma] ﻿ 1 LEI N° 9.289, DE 4 DE JULHO DE 1996. Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
      "texto_novo": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 9.289, DE 4 DE JULHO DE 1996 (Republicada no DOU de 8/7/1996) Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus e dá outras providências. O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:"
+    }
+   ]
+  },
+  "drogas": {
+   "urn": "urn:lex:br:federal:lei:2006-08-23;11343",
+   "detectado_em": "2026-12-08",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C",
+     "rotulo": "Art. 63-C",
+     "texto_antigo": "Art. 63-C. Compete à Senad, do Ministério da Justiça e Segurança Pública, proceder à destinação dos bens apreendidos e não leiloados em caráter cautelar, cujo perdimento seja decretado em favor da União, por meio das seguintes modalidades:",
+     "texto_novo": "Art. 63-C. Compete ao Ministério da Justiça proceder à destinação dos bens apreendidos e não leiloados em caráter cautelar, cujo perdimento seja decretado em favor da União, por meio das seguintes modalidades: (“Caput” do artigo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_alic",
+     "rotulo": "c)",
+     "texto_antigo": "c) venda direta, observado o disposto no inciso II do caput do art. 24 da Lei nº 8.666, de 21 de junho de 1993;",
+     "texto_novo": "c) venda direta, observado o disposto no inciso II do caput do art. 24 da Lei nº 8.666, de 21 de junho de 1993; (Inciso acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_incII",
+     "rotulo": "II",
+     "texto_antigo": "II - incorporação ao patrimônio de órgão da administração pública, observadas as finalidades do Funad;",
+     "texto_novo": "II - incorporação ao patrimônio de órgão da administração pública, observadas as finalidades do Funad; (Inciso acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_incIII",
+     "rotulo": "III",
+     "texto_antigo": "III - destruição; ou",
+     "texto_novo": "III - destruição; ou (Inciso acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_incIV",
+     "rotulo": "IV",
+     "texto_antigo": "IV - inutilização.",
+     "texto_novo": "IV - inutilização. (Inciso acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1º A alienação por meio de licitação deve ser realizada na modalidade leilão, para bens móveis e imóveis, independentemente do valor de avaliação, isolado ou global, de bem ou de lotes, assegurada a venda pelo maior lance, por preço não inferior a 50% (cinquenta por cento) do valor da avaliação.",
+     "texto_novo": "§ 1º A alienação por meio de licitação deve ser realizada na modalidade leilão, para bens móveis e imóveis, independentemente do valor de avaliação, isolado ou global, de bem ou de lotes, assegurada a venda pelo maior lance, por preço não inferior a 50% (cinquenta por cento) do valor da avaliação. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º O edital do leilão a que se refere o § 1º deste artigo será amplamente divulgado em jornais de grande circulação e em sítios eletrônicos oficiais, principalmente no Município em que será realizado, dispensada a publicação em diário oficial.",
+     "texto_novo": "§ 2º O edital do leilão a que se refere o § 1º deste artigo será amplamente divulgado em jornais de grande circulação e em sítios eletrônicos oficiais, principalmente no Município em que será realizado, dispensada a publicação em diário oficial. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": "§ 3º Nas alienações realizadas por meio de sistema eletrônico da administração pública, a publicidade dada pelo sistema substituirá a publicação em diário oficial e em jornais de grande circulação.",
+     "texto_novo": "§ 3º Nas alienações realizadas por meio de sistema eletrônico da administração pública, a publicidade dada pelo sistema substituirá a publicação em diário oficial e em jornais de grande circulação. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": "§ 4º Na alienação de imóveis, o arrematante fica livre do pagamento de encargos e tributos anteriores, sem prejuízo de execução fiscal em relação ao antigo proprietário.",
+     "texto_novo": "§ 4º Na alienação de imóveis, o arrematante fica livre do pagamento de encargos e tributos anteriores, sem prejuízo de execução fiscal em relação ao antigo proprietário. (Parágrafo acrescido pela Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par5",
+     "rotulo": "§ 5º",
+     "texto_antigo": "§ 5º Na alienação de veículos, embarcações ou aeronaves deverão ser observadas as disposições dos §§ 13 e 15 do art. 61 desta Lei.",
+     "texto_novo": "§ 5º Na alienação de veículos, embarcações ou aeronaves deverão ser observadas as disposições dos §§ 13 e 15 do art. 61 desta Lei. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par6",
+     "rotulo": "§ 6º",
+     "texto_antigo": "§ 6º Aplica-se às alienações de que trata este artigo a proibição relativa à cobrança de multas, encargos ou tributos prevista no § 14 do art. 61 desta Lei.",
+     "texto_novo": "§ 6º Aplica-se às alienações de que trata este artigo a proibição relativa à cobrança de multas, encargos ou tributos prevista no § 14 do art. 61 desta Lei. (Parágrafo acrescido pela Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par7",
+     "rotulo": "§ 7º",
+     "texto_antigo": "§ 7º A Senad, do Ministério da Justiça e Segurança Pública, pode celebrar convênios ou instrumentos congêneres com órgãos e entidades da União, dos Estados, do Distrito Federal ou dos Municípios, bem como com comunidades terapêuticas acolhedoras, a fim de dar imediato cumprimento ao estabelecido neste artigo.",
+     "texto_novo": "§ 7º O Ministério da Justiça pode celebrar convênios ou instrumentos congêneres com órgãos e entidades da União, dos Estados, do Distrito Federal ou dos Municípios, bem como com comunidades terapêuticas acolhedoras, a fim de dar imediato cumprimento ao estabelecido neste artigo. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63-C_par8",
+     "rotulo": "§ 8º",
+     "texto_antigo": "§ 8º Observados os procedimentos licitatórios previstos em lei, fica autorizada a contratação da iniciativa privada para a execução das ações de avaliação, de administração e de alienação dos bens a que se refere esta Lei. (Artigo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida e com redação dada pela Lei nº 13.886, de 17/10/2019)",
+     "texto_novo": "§ 8º Observados os procedimentos licitatórios previstos em lei, fica autorizada a contratação da iniciativa privada para a execução das ações de avaliação, de administração e de alienação dos bens a que se refere esta Lei. (Parágrafo acrescido pela Medida Provisória nº 885, de 17/6/2019, convertida na Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": "§ 4º Transitada em julgado a sentença condenatória, o juiz do processo, de ofício ou a requerimento do Ministério Público, remeterá à Senad relação dos bens, direitos e valores declarados perdidos em favor da União, indicando, quanto aos bens, o local em que se encontram e a entidade ou o órgão em cujo poder estejam, para os fins de sua destinação nos termos da legislação vigente.",
+     "texto_novo": "§ 4º Transitada em julgado a sentença condenatória, o juiz do processo, de ofício ou a requerimento do Ministério Público, remeterá ao Ministério da Justiça relação dos bens, direitos e valores declarados perdidos em favor da União, indicando, quanto aos bens, o local em que se encontram e a entidade ou o órgão em cujo poder estejam, para os fins de sua destinação nos termos da legislação vigente. (Parágrafo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63_par4_incI",
+     "rotulo": "I",
+     "texto_antigo": "I - ordenar às secretarias de fazenda e aos órgãos de registro e controle que efetuem as averbações necessárias, caso não tenham sido realizadas quando da apreensão; e",
+     "texto_novo": "I - ordenar às secretarias de fazenda e aos órgãos de registro e controle que efetuem as averbações necessárias, caso não tenham sido realizadas quando da apreensão; e (Inciso acrescido pela Lei nº 13.886, de 17/10/2019)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art63_par4_incII",
+     "rotulo": "II",
+     "texto_antigo": "II - determinar, no caso de imóveis, o registro de propriedade em favor da União no cartório de registro de imóveis competente, nos termos do caput e do parágrafo único do art. 243 da Constituição Federal, afastada a responsabilidade de terceiros prevista no inciso VI do caput do art. 134 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), bem como determinar à Secretaria de Coordenação e Governança do Patrimônio da União a incorporação e entrega do imóvel, tornando-o livre e desembaraçado de quaisquer ônus para sua destinação. (Parágrafo acrescido pela Lei nº 13.886, de 17/10/2019)",
+     "texto_novo": "II - determinar, no caso de imóveis, o registro de propriedade em favor da União no cartório de registro de imóveis competente, nos termos do art. 243 da Constituição, afastada a responsabilidade de terceiros prevista no art. 134, caput, inciso VI, da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, bem como determinar à Secretaria do Patrimônio da União do Ministério da Gestão e da Inovação em Serviços Públicos, quando não for o caso de alienação, a incorporação e entrega do imóvel, tornando-o livre e desembaraçado de quaisquer ônus para sua destinação. (Inciso acrescido pela Lei nº 13.886, de 17/10/2019, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art64",
+     "rotulo": "Art. 64",
+     "texto_antigo": "Art. 64. A União, por intermédio da Senad, poderá firmar convênio com os Estados, com o Distrito Federal e com organismos orientados para a prevenção do uso indevido de drogas, a atenção e a reinserção social de usuários ou dependentes e a atuação na repressão à produção não autorizada e ao tráfico ilícito de drogas, com vistas na liberação de equipamentos e de recursos por ela arrecadados, para a implantação e execução de programas relacionados à questão das drogas.",
+     "texto_novo": "Art. 64. A União, por intermédio do Ministério da Justiça e do Ministério da Segurança Pública, no âmbito de suas competências, poderá firmar convênio com os Estados, com o Distrito Federal e com organismos orientados para a prevenção do uso indevido de drogas, a atenção e a reinserção social de usuários ou dependentes e a atuação na repressão à produção não autorizada e ao tráfico ilícito de drogas, com vistas à liberação de equipamentos e de recursos do Fundo Nacional Antidrogas - Funad, para a implantação e execução de programas relacionados à questão das drogas. (Artigo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    }
+   ]
+  },
+  "sisbin": {
+   "urn": "urn:lex:br:federal:lei:1999-12-07;9883",
+   "detectado_em": "2026-12-08",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art14",
+     "rotulo": "Art. 14",
+     "texto_antigo": "Art. 14. As atividades de controle interno da ABIN, inclusive as de contabilidade analítica, serão exercidas pela Secretaria de Controle Interno da Presidência da República.",
+     "texto_novo": "Art. 14. As atividades de controle interno da ABIN, inclusive as de contabilidade analítica, serão exercidas pelo órgão central do Sistema de Controle Interno do Poder Executivo Federal, com o apoio da unidade de controle interno do Ministério da Justiça. (Artigo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art3",
+     "rotulo": "Art. 3º",
+     "texto_antigo": "Art. 3º Fica criada a Agência Brasileira de Inteligência - ABIN, órgão da Presidência da República, que, na posição de órgão central do Sistema Brasileiro de Inteligência, terá a seu cargo planejar, executar, coordenar, supervisionar e controlar as atividades de inteligência do País, obedecidas à política e às diretrizes superiormente traçadas nos termos desta Lei. (\"Caput\" do artigo com redação dada pela Medida Provisória nº 2.216-37, de 31/8/2001)",
+     "texto_novo": "Art. 3º Fica criada a Agência Brasileira de Inteligência - ABIN, órgão integrante da estrutura do Ministério da Justiça, diretamente subordinado ao Ministro de Estado da Justiça, que, na posição de órgão central do Sistema Brasileiro de Inteligência e sem prejuízo da função de assessoramento ao Presidente da República, terá a seu cargo planejar, executar, coordenar, supervisionar e controlar as atividades de inteligência do País, obedecidas a política e as diretrizes superiormente traçadas nos termos desta Lei. (“Caput” do artigo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art5",
+     "rotulo": "Art. 5º",
+     "texto_antigo": "Art. 5º A execução da Política Nacional de Inteligência fixada pelo Presidente da República, será levada a efeito pela ABIN, sob a supervisão da Câmara de Relações Exteriores e Defesa Nacional do Conselho de Governo.",
+     "texto_novo": "Art. 5º A execução da Política Nacional de Inteligência, fixada pelo Presidente da República, será levada a efeito pela ABIN, sob a direção do Ministro de Estado da Justiça, sem prejuízo do acompanhamento pela Câmara de Relações Exteriores e Defesa Nacional do Conselho de Governo. (“Caput” do artigo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º A elaboração e edição do regime interno da ABIN serão de responsabilidade de seu Diretor-Geral, que o submeterá à aprovação do Presidente da República.",
+     "texto_novo": "§ 2º A elaboração do regimento interno da ABIN será de responsabilidade de seu Diretor-Geral, que o submeterá à aprovação e edição pelo Ministro de Estado da Justiça. (Parágrafo com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art9-A",
+     "rotulo": "Art. 9º-A",
+     "texto_antigo": "Art. 9º-A. Quaisquer informações ou documentos sobre as atividades e assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente poderão ser fornecidos, às autoridades que tenham competência legal para solicitá-los, pelo Chefe do Gabinete de Segurança Institucional da Presidência da República, observado o respectivo grau de sigilo conferido com base na legislação em vigor, excluídos aqueles cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+     "texto_novo": "Art. 9º-A Quaisquer informações ou documentos sobre as atividades e os assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente poderão ser fornecidos, às autoridades que tenham competência legal para solicitá-los, pelo Ministro de Estado da Justiça, observado o respectivo grau de sigilo conferido com base na legislação em vigor, excluídos aqueles cujo sigilo seja imprescindível à segurança da sociedade e do Estado. (“Caput” do artigo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art9-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1º O fornecimento de documentos ou informações, não abrangidos pelas hipóteses previstas no caput deste artigo, será regulado em ato próprio do Chefe do Gabinete de Segurança Institucional da Presidência da República.",
+     "texto_novo": "§ 1º O fornecimento de documentos ou informações não abrangidos pelas hipóteses previstas no caput será regulado em ato próprio do Ministro de Estado da Justiça. (Parágrafo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art9-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º A autoridade ou qualquer outra pessoa que tiver conhecimento ou acesso aos documentos ou informações referidos no caput deste artigo obriga-se a manter o respectivo sigilo, sob pena de responsabilidade administrativa, civil e penal, e, em se tratando de procedimento judicial, fica configurado o interesse público de que trata o art. 155, inciso I, do Código de Processo Civil, devendo qualquer investigação correr, igualmente, sob sigilo. (Artigo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001)",
+     "texto_novo": "§ 2º A autoridade ou qualquer outra pessoa que tiver conhecimento ou acesso aos documentos ou informações referidos no caput deste artigo obriga-se a manter o respectivo sigilo, sob pena de responsabilidade administrativa, civil e penal, e, em se tratando de procedimento judicial, fica configurado o interesse público de que trata o art. 155, inciso I, do Código de Processo Civil, devendo qualquer investigação correr, igualmente, sob sigilo. (Parágrafo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "preambulo",
+     "rotulo": "Preâmbulo",
+     "texto_antigo": "[Detalhes da Norma] ﻿ CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 9.883, DE 7 DE DEZEMBRO DE 1999 Institui o Sistema Brasileiro de Inteligência, cria a Agência Brasileira de Inteligência - ABIN, e dá outras providências. O PRESIDENTE DA REPÚBLICA, Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:",
+     "texto_novo": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 9.883, DE 7 DE DEZEMBRO DE 1999 Institui o Sistema Brasileiro de Inteligência, cria a Agência Brasileira de Inteligência - ABIN, e dá outras providências. O PRESIDENTE DA REPÚBLICA, Faço saber que o CONGRESSO NACIONAL decreta e eu sanciono a seguinte Lei:"
+    }
+   ]
+  },
+  "mcmv": {
+   "urn": "urn:lex:br:federal:lei:2009-07-07;11977",
+   "detectado_em": "2026-12-08",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art20",
+     "rotulo": "Art. 20",
+     "texto_antigo": "Art. 20. Fica a União autorizada a participar, observada a disponibilidade orçamentária e financeira, do Fundo Garantidor da Habitação Popular – FGHab, que terá por finalidade garantir, cobrir ou assumir riscos e obrigações em operações de crédito habitacional, na forma estabelecida em ato conjunto do Ministério da Fazenda e do Ministério das Cidades, no âmbito dos programas habitacionais do Governo federal. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "Art. 20. Fica a União autorizada a participar, observadas suas disponibilidades orçamentárias e financeiras consignadas nas dotações anuais, do Fundo Garantidor da Habitação Popular (FGHab), que terá por finalidades: (Redação dada pela Lei nº 14.620, de 2023)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art21_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art24_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º A instituição financeira de que trata o caput, na forma estabelecida no estatuto do FGHab: (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "§ 2º Caberá à instituição financeira de que trata o caput deste artigo, na forma estabelecida no estatuto do Fundo:"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art24_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": "I - deliberará sobre a gestão e a alienação dos bens e dos direitos do FGHab, de modo a zelar pela manutenção de sua rentabilidade e liquidez, após autorização dos cotistas; e (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "I – deliberar sobre a gestão e a alienação dos bens e direitos do FGHab, zelando pela manutenção de sua rentabilidade e liquidez, após autorização dos cotistas;"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art24_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": "II - poderá receber comissão pecuniária, em cada operação, do agente financeiro concedente do crédito, que poderá exigi-la do mutuário, desde que o valor cobrado do mutuário, somado a outras eventuais cobranças de caráter securitário, não ultrapasse 10% (dez por cento) da prestação mensal. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "II – receber comissão pecuniária, em cada operação, podendo ser dispensada nos casos de operações de crédito para melhorias habitacionais, do agente financeiro concedente do crédito, que poderá exigi-la do mutuário, desde que o valor cobrado do mutuário, somado a outras eventuais cobranças de caráter securitário, não ultrapasse 10% (dez por cento) da prestação mensal. (Redação dada pela Lei nº 15.164, de 2025)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art27_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art27_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art27_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art27_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_par1_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_par1_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_par1_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art30_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º (Revogado pela Medida Provisória nº 1.382/2026)."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": "§ 1º No caso de não atendimento à notificação a que se refere o caput, caberá ao Ministério das Cidades a adoção dos procedimentos necessários à inscrição das instituições ou dos agentes financeiros inadimplentes na Dívida Ativa da União. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "§ 1º No caso de não atendimento à notificação a que se refere o caput deste artigo, caberá ao Ministério do Desenvolvimento Regional a adoção dos procedimentos necessários para inscrição das instituições ou agentes financeiros inadimplentes na dívida ativa da União. (Incluído pela Lei nº 14.118, de 2021)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8-A_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": "§ 3º Para cumprimento do disposto no § 2º, as instituições ou os agentes financeiros deverão declarar ao Ministério das Cidades as unidades habitacionais que tenham viabilidade de execução para conclusão e entrega. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "§ 3º Para cumprimento do disposto no § 2º deste artigo, as instituições ou agentes financeiros deverão declarar ao Ministério do Desenvolvimento Regional as unidades habitacionais que tenham viabilidade de execução para conclusão e entrega. (Incluído pela Lei nº 14.118, de 2021)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art8-A_par7",
+     "rotulo": "§ 7º",
+     "texto_antigo": "§ 7º O adimplemento do compromisso decorrente da manifestação a que se refere o inciso II do § 2º pelas instituições ou pelos agentes financeiros implica a extinção da obrigação. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
+     "texto_novo": "§ 7º O adimplemento do compromisso decorrente da manifestação a que se refere o inciso II do caput deste artigo pelas instituições ou agentes financeiros implica a extinção da obrigação. (Incluído pela Lei nº 14.118, de 2021)"
     }
    ]
   }
