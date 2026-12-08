@@ -1,5 +1,5 @@
 {
-  "versao": 23,
+  "versao": 24,
   "gerado_em": "2026-12-08",
   "total_leis": 331,
   "leis": {
@@ -543,10 +543,10 @@
       "blocos": 1796
     },
     "cpc": {
-      "versao": 3,
-      "sha256": "1a9a85bdf4dcf614c3b54db1a5d326cbeec25f402dea432a71dbb459c1921e30",
-      "sha256_arquivo": "f78bec78e93ca3a20e72e5c03c672530afab726241a0c0fb5d79c4821e2ddec9",
-      "bytes": 1480385,
+      "versao": 4,
+      "sha256": "095c945adb6221e7723a8b5aa9585886b7a546e32e99e8edbb38c60c18aefc63",
+      "sha256_arquivo": "fe0c364c5b924f7464aa4412b743565b1fa9d69b3d5ee5ac36fe20e099d1ba0e",
+      "bytes": 1480399,
       "blocos": 4185
     },
     "cpi": {
@@ -2076,10 +2076,10 @@
       "blocos": 15
     },
     "sisbin": {
-      "versao": 2,
-      "sha256": "395227c43b7c35fd4645aff27afae8e272e1e9113ac1c317d7ff18133120c5b4",
-      "sha256_arquivo": "5c62b3b4ab5053df6c6e4ae696db70090329e33245deacb9edab91f1862ceca9",
-      "bytes": 19543,
+      "versao": 3,
+      "sha256": "dfd902718b170734f3dc692e6c8767a14ae38497139012505bf724d6b764bc48",
+      "sha256_arquivo": "20137ae539857fdaecd878bc96f4f54cf1f8a28871697948f9dd82cd373e3e64",
+      "bytes": 19609,
       "blocos": 42
     },
     "snuc": {

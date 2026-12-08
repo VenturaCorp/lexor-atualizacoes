@@ -742,7 +742,7 @@
   },
   "cpc": {
    "urn": "urn:lex:br:federal:lei:2015-03-16;13105",
-   "detectado_em": "2026-09-17",
+   "detectado_em": "2026-12-08",
    "eventos": [
     {
      "evento": "texto_alterado",
@@ -833,7 +833,7 @@
      "caminho": "art1041_par2",
      "rotulo": "§ 2º",
      "texto_antigo": "§ 2º Quando ocorrer a hipótese do inciso II do caput do art. 1.040 e o recurso versar sobre outras questões, caberá ao presidente ou ao vice-presidente do tribunal recorrido, depois do reexame pelo órgão de origem e independentemente de ratificação do recurso, sendo positivo o juízo de admissibilidade, determinar a remessa do recurso ao tribunal superior para julgamento das demais questões. (Redação dada pela Lei nº 13.256, de 2016)",
-     "texto_novo": "§ 2º A petição de agravo será dirigida ao presidente ou ao vice-presidente do tribunal de origem e independe do pagamento de custas e despesas postais, aplicando-se a ela o regime de repercussão geral, de relevância da questão de direito federal infraconstitucional e de recursos repetitivos, inclusive quanto à possibilidade de sobrestamento e do juízo de retratação. (Redação dada pela Lei nº 15.484, de 2026) Vigência"
+     "texto_novo": "§ 2º Quando ocorrer a hipótese do inciso II do caput do art. 1.040 e o recurso versar sobre outras questões, caberá ao presidente ou ao vice-presidente do tribunal recorrido, depois do reexame pelo órgão de origem e independentemente de ratificação do recurso, sendo positivo o juízo de admissibilidade, determinar a remessa do recurso ao tribunal superior para julgamento das demais questões. (Redação dada pela Lei nº 13.256, de 2016)"
     },
     {
      "evento": "texto_alterado",
@@ -3976,14 +3976,14 @@
      "caminho": "art9-A",
      "rotulo": "Art. 9º-A",
      "texto_antigo": "Art. 9º-A. Quaisquer informações ou documentos sobre as atividades e assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente poderão ser fornecidos, às autoridades que tenham competência legal para solicitá-los, pelo Chefe do Gabinete de Segurança Institucional da Presidência da República, observado o respectivo grau de sigilo conferido com base na legislação em vigor, excluídos aqueles cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
-     "texto_novo": "Art. 9º-A Quaisquer informações ou documentos sobre as atividades e os assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente poderão ser fornecidos, às autoridades que tenham competência legal para solicitá-los, pelo Ministro de Estado da Justiça, observado o respectivo grau de sigilo conferido com base na legislação em vigor, excluídos aqueles cujo sigilo seja imprescindível à segurança da sociedade e do Estado. (“Caput” do artigo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+     "texto_novo": "Art. 9º-A Quaisquer informações ou documentos sobre as atividades e os assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente poderão ser fornecidos, às autoridades que tenham competência legal para solicitá-los, pelo Ministro de Estado da Justiça, observado o respectivo grau de sigilo conferido com base na legislação em vigor, excluídos aqueles cujo sigilo seja imprescindível à segurança da sociedade e do Estado. (“Caput” do artigo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026, republicada no DOU de 7/12/2026)"
     },
     {
      "evento": "texto_alterado",
      "caminho": "art9-A_par1",
      "rotulo": "§ 1º",
      "texto_antigo": "§ 1º O fornecimento de documentos ou informações, não abrangidos pelas hipóteses previstas no caput deste artigo, será regulado em ato próprio do Chefe do Gabinete de Segurança Institucional da Presidência da República.",
-     "texto_novo": "§ 1º O fornecimento de documentos ou informações não abrangidos pelas hipóteses previstas no caput será regulado em ato próprio do Ministro de Estado da Justiça. (Parágrafo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026)"
+     "texto_novo": "§ 1º O fornecimento de documentos ou informações não abrangidos pelas hipóteses previstas no caput será regulado em ato próprio do Ministro de Estado da Justiça. (Parágrafo acrescido pela Medida Provisória nº 2.216-37, de 31/8/2001, e com redação dada pela Medida Provisória nº 1.405, de 3/12/2026, republicada no DOU de 7/12/2026)"
     },
     {
      "evento": "texto_alterado",
