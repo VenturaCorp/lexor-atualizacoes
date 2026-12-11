@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10",
+ "gerado_em": "2026-12-11",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -4144,6 +4144,19 @@
      "rotulo": "§ 7º",
      "texto_antigo": "§ 7º O adimplemento do compromisso decorrente da manifestação a que se refere o inciso II do § 2º pelas instituições ou pelos agentes financeiros implica a extinção da obrigação. (Redação dada pela Medida Provisória nº 1.382, de 2026)",
      "texto_novo": "§ 7º O adimplemento do compromisso decorrente da manifestação a que se refere o inciso II do caput deste artigo pelas instituições ou agentes financeiros implica a extinção da obrigação. (Incluído pela Lei nº 14.118, de 2021)"
+    }
+   ]
+  },
+  "cc": {
+   "urn": "urn:lex:br:federal:lei:2002-01-10;10406",
+   "detectado_em": "2026-12-11",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art206_par6",
+     "rotulo": "§ 6º",
+     "texto_antigo": null,
+     "texto_novo": "§ 6º Em 20 (vinte) anos, a pretensão de reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual previstos no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), ou em legislação especial, contado o prazo prescricional a partir da data em que a vítima completar 18 (dezoito) anos. (Incluído pela Lei nº 15.579, de 2026)"
     }
    ]
   }
