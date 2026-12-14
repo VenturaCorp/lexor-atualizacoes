@@ -4,7 +4,7 @@
   "ementa": null,
   "sigla": "cf",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-04",
+  "gerado_em": "2026-12-14",
   "blocos": [
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!preambulo",
@@ -2353,6 +2353,14 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art17_par10",
+      "caminho": "art17_par10",
+      "tipo": "paragrafo",
+      "rotulo": "§ 10",
+      "texto": "§ 10. É permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!titIII",
       "caminho": "titIII",
       "tipo": "divisao",
@@ -4630,7 +4638,7 @@
       "caminho": "art37_incX",
       "tipo": "inciso",
       "rotulo": "X",
-      "texto": "X - a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices; (Redação dada pela Emenda Constitucional nº 19, de 1998) (Regulamento)",
+      "texto": "X - a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices; (Redação dada pela Emenda Constitucional nº 19, de 1998) (Regulamento) X-A – todo e qualquer valor percebido por agente público de qualquer dos Poderes, relacionado ao exercício de cargo, emprego ou função pública, independentemente da natureza jurídica da parcela, da denominação adotada, da periodicidade ou do caráter normal ou extraordinário do pagamento, deverá ser divulgado, de forma individualizada e discriminada, em portal da transparência do respectivo ente federativo e em portal nacional de remunerações, a ser gerido pela União; (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -4927,6 +4935,14 @@
       "tipo": "paragrafo",
       "rotulo": "§ 16",
       "texto": "§ 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. (Incluído pela Emenda Constitucional nº 109, de 2021)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art37_par19",
+      "caminho": "art37_par19",
+      "tipo": "paragrafo",
+      "rotulo": "§ 19",
+      "texto": "§ 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios poderão instituir, na forma da lei, centros de serviços compartilhados para a gestão unificada de atividades administrativas e de apoio operacional, admitida a cooperação interfederativa e entre Poderes, com vistas à obtenção de economia de escala e eficiência do gasto público. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -9219,6 +9235,126 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo1",
+      "caminho": "art100_par5~antigo1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-A. Ato do Poder Executivo, baseado em diretrizes fixadas pelo Conselho Nacional de Justiça, estabelecerá critérios de conformidade a partir dos quais será cabível incidente processual a ser apreciado por órgão colegiado específico no âmbito do Conselho Nacional de Justiça, garantida a participação do Poder Executivo em sua composição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo2",
+      "caminho": "art100_par5~antigo2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-B. Instaurado o incidente processual de que trata o § 5º-A até dia 31 de dezembro, fica vedada a apresentação pelo Poder Judiciário do respectivo precatório ao Poder Executivo, nos termos do § 5º deste artigo, até a conclusão do incidente: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incI",
+      "caminho": "art100_par5_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – em caso de homologação, o precatório deve ser apresentado nos termos do § 5º deste artigo; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incII",
+      "caminho": "art100_par5_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – em caso de identificação de vício de conformidade, o precatório deve ser remetido ao juízo de origem para verificação e saneamento. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo3",
+      "caminho": "art100_par5~antigo3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-C. Instaurado o incidente de que trata o § 5º-A entre o dia 31 de dezembro e o dia 1º de fevereiro, o precatório, caso apresentado, terá seu pagamento suspenso até a conclusão do incidente. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo4",
+      "caminho": "art100_par5~antigo4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-D. Antes de sua inclusão no orçamento da União, os precatórios judiciais apresentados nos termos do § 5º deste artigo e que sejam considerados de elevado valor, consoante definido em ato do Poder Executivo, serão submetidos à câmara de conciliação, no âmbito do Poder Executivo, com vistas ao pagamento por acordo direto com os credores. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo5",
+      "caminho": "art100_par5~antigo5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-E. O procedimento relativo à câmara de conciliação de que trata o § 5º-D deste artigo observará o seguinte: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incI~antigo1",
+      "caminho": "art100_par5_incI~antigo1",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – as propostas de acordo observarão condições uniformes, publicadas até 1º de março de cada exercício, com percentuais mínimos de deságio fixados por faixa de valor e natureza do crédito, vedada a concessão de condições individuais mais favoráveis, permitido o parcelamento; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incII~antigo1",
+      "caminho": "art100_par5_incII~antigo1",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – o procedimento de conciliação será concluído até 30 de junho do ano de apresentação do precatório, e aqueles sem acordo homologado até essa data serão incluídos na proposta orçamentária encaminhada no exercício seguinte para pagamento no exercício subsequente; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incIII",
+      "caminho": "art100_par5_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – homologado o acordo, a despesa correspondente será incluída no projeto de lei orçamentária do exercício seguinte e paga à conta de dotação específica, vedados a redução, a limitação de empenho e o remanejamento das dotações consignadas para essa finalidade; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incIV",
+      "caminho": "art100_par5_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – o cessionário poderá aderir nas mesmas condições do titular originário, e os honorários contratuais destacados somente serão alcançados com a adesão do respectivo titular; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incV",
+      "caminho": "art100_par5_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – serão publicados o valor de face, o deságio e o valor pago de cada precatório; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incVI",
+      "caminho": "art100_par5_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI – nenhum precatório será submetido ao procedimento de que trata este parágrafo mais de uma vez; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5_incVII",
+      "caminho": "art100_par5_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII – a composição e a forma de funcionamento da câmara de conciliação serão definidas em lei, assegurada a representação do Poder Judiciário e do Ministério Público. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par5~antigo6",
+      "caminho": "art100_par5~antigo6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º-F Os precatórios cujos titulares sejam os Estados, o Distrito Federal ou os Municípios que tenham dívidas vencidas e não pagas perante a União, os Estados, o Distrito Federal ou os Municípios, suas autarquias e fundações, inclusive as decorrentes de contratos de refinanciamento, de garantias honradas e de parcelamentos, serão submetidos a procedimento de compensação e somente serão incluídos no orçamento após o encerramento desse procedimento, observado o contraditório, nos termos da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art100_par6",
       "caminho": "art100_par6",
       "tipo": "paragrafo",
@@ -10681,7 +10817,7 @@
       "caminho": "art109_par2",
       "tipo": "paragrafo",
       "rotulo": "§ 2º",
-      "texto": "§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal.",
+      "texto": "§ 2º As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou o fato que deu origem à demanda ou onde esteja situada a coisa. (Redação dada pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -13371,6 +13507,14 @@
       "tipo": "paragrafo",
       "rotulo": "§ 4º",
       "texto": "§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art149_par5",
+      "caminho": "art149_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -16075,6 +16219,190 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B",
+      "caminho": "art164-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 164-B",
+      "texto": "Art. 164-B. Os Poderes e órgãos constitucionalmente autônomos da União, dos Estados, do Distrito Federal e dos Municípios devem conduzir a criação, a alteração, a gestão e a execução das políticas públicas de forma a preservar a sustentabilidade dos orçamentos públicos. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par1",
+      "caminho": "art164-B_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Para os fins de que trata o caput deste artigo, a proposição legislativa ou o ato normativo que crie ou aumente despesa obrigatória de caráter continuado, conceda, amplie ou prorrogue benefício fiscal ou incentivo tributário ou implique renúncia de receita deverá estar acompanhado: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par1_incI",
+      "caminho": "art164-B_par1_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos 2 (dois) exercícios subsequentes; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par1_incII",
+      "caminho": "art164-B_par1_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – de medidas de compensação, no período referido no inciso I deste parágrafo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par2",
+      "caminho": "art164-B_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º A compensação deverá ser implementada prévia ou concomitantemente à aprovação de qualquer das medidas de que trata o § 1º deste artigo e consistirá: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par2_incI",
+      "caminho": "art164-B_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – no caso de renúncia de receita, em aumento de receita, proveniente da elevação de alíquotas, ampliação da base de cálculo ou majoração ou criação de tributo ou contribuição; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par2_incII",
+      "caminho": "art164-B_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – no caso de despesa obrigatória de caráter continuado primária, em aumento permanente de receita, proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição, ou redução permanente de despesa primária. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3",
+      "caminho": "art164-B_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Não será exigida a compensação de que trata o § 2º deste artigo: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_incI",
+      "caminho": "art164-B_par3_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – para renúncia de receita estimada no projeto de lei orçamentária anual para o exercício no qual a renúncia se efetiva e que não afete as metas de resultados fiscais previstas no anexo próprio da lei de diretrizes orçamentárias; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_incII",
+      "caminho": "art164-B_par3_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – para renúncia de receita dispensada em lei complementar específica; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_incIII",
+      "caminho": "art164-B_par3_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – na hipótese de despesas sujeitas ao art. 169 desta Constituição; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_incIV",
+      "caminho": "art164-B_par3_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – para renúncia de receita ou criação ou aumento de despesa obrigatória de caráter continuado de valor irrelevante nos termos da lei de diretrizes orçamentárias; ou (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_incV",
+      "caminho": "art164-B_par3_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – caso o aumento de despesa decorra de: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_alia",
+      "caminho": "art164-B_par3_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) concessão de benefício a quem satisfaça as condições de habilitação previstas na legislação pertinente; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_alib",
+      "caminho": "art164-B_par3_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) expansão quantitativa do atendimento e dos serviços prestados; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par3_alic",
+      "caminho": "art164-B_par3_alic",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) reajustamento de valor do benefício ou serviço, a fim de preservar o seu valor real. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-B_par4",
+      "caminho": "art164-B_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º É nula a norma que não atenda ao disposto neste artigo, vedadas a programação e a execução orçamentária para atender obrigação decorrente de lei ou ato normativo editado em descumprimento ao disposto neste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C",
+      "caminho": "art164-C",
+      "tipo": "artigo",
+      "rotulo": "Art. 164-C",
+      "texto": "Art. 164-C. A União manterá programa permanente de aperfeiçoamento da gestão, abrangendo o reconhecimento inicial de direitos, a revisão periódica, a reavaliação e a qualificação cadastral, com a finalidade de prevenir e combater fraudes, irregularidades e pagamentos indevidos no âmbito dos benefícios sociais, assistenciais e previdenciários, em prol da justiça social e da sustentabilidade orçamentária. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C_par1",
+      "caminho": "art164-C_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O disposto no caput deste artigo também se aplica a benefícios e incentivos de natureza tributária previstos na legislação, inclusive em relação à previsão para pessoas jurídicas de: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C_par1_incI",
+      "caminho": "art164-C_par1_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – prévia habilitação ou autorização administrativa para fruição do benefício ou incentivo; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C_par1_incII",
+      "caminho": "art164-C_par1_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – teto quantitativo global para a concessão do benefício ou incentivo; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C_par1_incIII",
+      "caminho": "art164-C_par1_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – exigência de contrapartidas ao referido benefício ou incentivo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art164-C_par2",
+      "caminho": "art164-C_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O projeto de lei orçamentária deverá conter metas e incorporar os efeitos projetados do programa de que trata o caput deste artigo às estimativas de receitas primárias e às dotações de despesas primárias. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!titVI_capII_secII",
       "caminho": "titVI_capII_secII",
       "tipo": "divisao",
@@ -16360,6 +16688,326 @@
       "tipo": "paragrafo",
       "rotulo": "§ 22",
       "texto": "§ 22. Para o exercício financeiro de 2026, não será computado na meta de resultado primário estabelecida na lei de diretrizes orçamentárias o valor excedente ao limite de que trata o art. 107-A do Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 136, de 2025)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A",
+      "caminho": "art165-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 165-A",
+      "texto": "Art. 165-A. A União instituirá fundo de investimentos estruturantes, de natureza privada e com patrimônio próprio separado do patrimônio da União, com a finalidade de ampliar a taxa de investimento e aumentar a capacidade produtiva da economia nacional. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par1",
+      "caminho": "art165-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Os recursos do fundo de que trata este artigo serão provenientes exclusivamente de aportes do orçamento geral da União e dos rendimentos financeiros do fundo, observados a legislação fiscal e o limite de despesas primárias nela previsto, e não se aplicará o disposto no § 1º do art. 165 e no § 1º do art. 167 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2",
+      "caminho": "art165-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Os recursos do fundo serão aplicados exclusivamente em despesas de capital, ressalvado o disposto no inciso V do § 4º deste artigo, nos seguintes eixos: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2_incI",
+      "caminho": "art165-A_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – desenvolvimento industrial e tecnológico; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2_incII",
+      "caminho": "art165-A_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – infraestrutura econômica e social; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2_incIII",
+      "caminho": "art165-A_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – agricultura sustentável e digital e segurança alimentar; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2_incIV",
+      "caminho": "art165-A_par2_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – transição climática e energética e minerais; e (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par2_incV",
+      "caminho": "art165-A_par2_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – soberania digital, inteligência artificial e economia criativa. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par3",
+      "caminho": "art165-A_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Os recursos do fundo poderão ser aplicados nas seguintes modalidades: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par3_incI",
+      "caminho": "art165-A_par3_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – financiamento não reembolsável; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par3_incII",
+      "caminho": "art165-A_par3_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – garantia a operações de crédito; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par3_incIII",
+      "caminho": "art165-A_par3_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – transferência a instituições financeiras federais com o objetivo de induzir ou apoiar investimentos, nos termos da lei; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par3_incIV",
+      "caminho": "art165-A_par3_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – aporte ou pagamento de demais obrigações pecuniárias assumidas pela União, bem como por suas autarquias e fundações, relativos a contratos de concessão patrocinada ou administrativa. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4",
+      "caminho": "art165-A_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º A lei que instituir o fundo de que trata o caput deste artigo disporá, no mínimo, sobre: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4_incI",
+      "caminho": "art165-A_par4_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – a administração, a governança, a execução, a avaliação e a prestação de contas; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4_incII",
+      "caminho": "art165-A_par4_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – a avaliação dos projetos financiados; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4_incIII",
+      "caminho": "art165-A_par4_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – a publicação de relatório anual de execução física e financeira dos projetos; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4_incIV",
+      "caminho": "art165-A_par4_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – regras prudenciais de aplicação dos recursos; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par4_incV",
+      "caminho": "art165-A_par4_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – a remuneração do agente financeiro do fundo e das instituições financeiras habilitadas e as despesas com a administração do fundo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par5",
+      "caminho": "art165-A_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º O fundo de que trata este artigo sujeita-se à fiscalização do Tribunal de Contas da União, nos termos do parágrafo único do art. 70 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par6",
+      "caminho": "art165-A_par6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "texto": "§ 6º As bancadas estaduais e as comissões permanentes de ambas as Casas do Congresso Nacional encaminharão ao Poder Executivo propostas de investimentos prioritários. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-A_par7",
+      "caminho": "art165-A_par7",
+      "tipo": "paragrafo",
+      "rotulo": "§ 7º",
+      "texto": "§ 7º A execução dos investimentos custeados pelo fundo de que trata este artigo obrigatoriamente observará os indicadores de atividade econômica. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B",
+      "caminho": "art165-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 165-B",
+      "texto": "Art. 165-B. Fica criado o Conselho Federal de Governança Fiscal, com o objetivo precípuo de zelar pelo equilíbrio fiscal do País, composto pelos seguintes membros: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incI",
+      "caminho": "art165-B_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – Presidente da República; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incII",
+      "caminho": "art165-B_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – Presidente da Câmara dos Deputados; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incIII",
+      "caminho": "art165-B_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – Presidente do Senado Federal; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incIV",
+      "caminho": "art165-B_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – Presidente do Supremo Tribunal Federal; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incV",
+      "caminho": "art165-B_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – Presidente do Tribunal de Contas da União; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incVI",
+      "caminho": "art165-B_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI – Ministro de Estado da Fazenda; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incVII",
+      "caminho": "art165-B_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII – Ministro de Estado do Planejamento e Orçamento; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incVIII",
+      "caminho": "art165-B_incVIII",
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "texto": "VIII – Advogado-Geral da União; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incIX",
+      "caminho": "art165-B_incIX",
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "texto": "IX – Procurador-Geral da República; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_incX",
+      "caminho": "art165-B_incX",
+      "tipo": "inciso",
+      "rotulo": "X",
+      "texto": "X – Defensor Público-Geral federal. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par1",
+      "caminho": "art165-B_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Compete ao Conselho Federal de Governança Fiscal: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par1_incI",
+      "caminho": "art165-B_par1_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – acompanhar e avaliar os resultados da política fiscal; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par1_incII",
+      "caminho": "art165-B_par1_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – estabelecer diretrizes de distribuição equânime de esforços e medidas de eficiência fiscal; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par1_incIII",
+      "caminho": "art165-B_par1_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – promover a harmonização e a coordenação de ações entre os Poderes e órgãos representados por seus integrantes, no que se refere à gestão fiscal; e (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par1_incIV",
+      "caminho": "art165-B_par1_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – propor alterações normativas que resultem em maior eficiência e equidade na alocação e execução do gasto público, na arrecadação de receitas, no controle do endividamento e na transparência da gestão fiscal. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par2",
+      "caminho": "art165-B_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Nas atividades de acompanhamento e avaliação dos resultados da gestão fiscal, o Conselho Federal de Governança Fiscal terá o assessoramento técnico dos responsáveis pelos órgãos centrais de orçamento e finanças de cada Poder e órgão referidos no caput deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art165-B_par3",
+      "caminho": "art165-B_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Ato do Conselho disporá sobre a sua composição e forma de funcionamento. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -16653,6 +17301,94 @@
       "tipo": "paragrafo",
       "rotulo": "§ 20",
       "texto": "§ 20. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a conclusão da obra ou do empreendimento. (Incluído pela Emenda Constitucional nº 100, de 2019) (Produção de efeito)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21",
+      "caminho": "art166_par21",
+      "tipo": "paragrafo",
+      "rotulo": "§ 21",
+      "texto": "§ 21. Na hipótese de apuração, pelo Banco Central do Brasil, de crescimento interanual da dívida bruta do governo geral em percentual do Produto Interno Bruto (PIB) em relação ao exercício anterior ao da elaboração do projeto de lei orçamentária anual, o referido projeto e a respectiva lei, inclusive seus créditos adicionais, observarão os seguintes limites: (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incI",
+      "caminho": "art166_par21_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I – 70% (setenta por cento) do valor global, para despesas de custeio administrativo, conforme a lei de diretrizes orçamentárias; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incII",
+      "caminho": "art166_par21_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II – 90% (noventa por cento) do valor global, para as despesas de que tratam os §§ 9º e 12 deste artigo e demais emendas não impositivas, excetuadas, dentre as não impositivas, as que se enquadrem nas hipóteses previstas no inciso III do § 3º deste artigo; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incIII",
+      "caminho": "art166_par21_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III – 80% (oitenta por cento) do valor total previsto em demonstrativo de gastos tributários, nos termos de ato do Poder Executivo, excetuadas as hipóteses previstas nesta Constituição; (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incIV",
+      "caminho": "art166_par21_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV – 70% (setenta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, de que trata o art. 16-C da Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições); (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incV",
+      "caminho": "art166_par21_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V – vedação de compensação de débitos de tributos de que trata o art. 195 desta Constituição, com créditos relativos a outros tributos administrados pela Secretaria Especial da Receita Federal do Brasil; e (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par21_incVI",
+      "caminho": "art166_par21_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI – correção pela variação do IPCA do exercício anterior, para o montante da despesa de pessoal e de encargos com pessoal de cada um dos Poderes ou órgãos autônomos, excluídos os montantes relativos à reposição do quadro de pessoal para manutenção do quantitativo vigente, os montantes concedidos por força de sentença judicial e os montantes devidos em virtude de determinação legal anterior à vigência deste dispositivo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par22",
+      "caminho": "art166_par22",
+      "tipo": "paragrafo",
+      "rotulo": "§ 22",
+      "texto": "§ 22. O limite de que trata o inciso I do § 21 deste artigo será considerado relativamente à dotação do exercício de 2026, corrigida pelo IPCA, e não se aplica às ações e serviços públicos de saúde de que trata o art. 198 nem às despesas com manutenção e desenvolvimento do ensino a que se refere o art. 212 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par23",
+      "caminho": "art166_par23",
+      "tipo": "paragrafo",
+      "rotulo": "§ 23",
+      "texto": "§ 23. O disposto no § 21 deste artigo produzirá efeito a partir da lei orçamentária anual de 2027. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par24",
+      "caminho": "art166_par24",
+      "tipo": "paragrafo",
+      "rotulo": "§ 24",
+      "texto": "§ 24. A redução decorrente da aplicação do limite previsto no inciso II do § 21 deste artigo produz efeitos exclusivamente no exercício a que se refere o limite e será desconsiderada na apuração do valor global das emendas parlamentares nos exercícios subsequentes. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par25",
+      "caminho": "art166_par25",
+      "tipo": "paragrafo",
+      "rotulo": "§ 25",
+      "texto": "§ 25. A vedação a que se refere o inciso V do § 21 deste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep), de que trata o art. 239, e da Contribuição para Financiamento da Seguridade Social (Cofins), de que tratam a alínea “b” do inciso I e o IV do caput do art. 195 desta Constituição, com débitos da Contribuição Social sobre Bens e Serviços (CBS), prevista no inciso V do caput do art. 195 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -17726,6 +18462,54 @@
       "tipo": "inciso",
       "rotulo": "IV",
       "texto": "IV - a obrigação de manter serviço adequado.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A",
+      "caminho": "art175-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 175-A",
+      "texto": "Art. 175-A. As obrigações pecuniárias assumidas pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, bem como por suas autarquias e fundações, em contratos de concessão comum, patrocinada ou administrativa, serão pagas na forma e nos prazos estabelecidos no contrato, não se lhes aplicando o disposto no art. 100 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A_par1",
+      "caminho": "art175-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O disposto no caput deste artigo abrange as contraprestações, os aportes de recursos, os valores devidos a título de recomposição do equilíbrio econômico-financeiro e as indenizações decorrentes da extinção do contrato. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A_par2",
+      "caminho": "art175-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º É obrigatória a inclusão, no orçamento de cada exercício, da dotação necessária ao pagamento das obrigações nele exigíveis tratadas neste artigo e, no orçamento do exercício seguinte, da dotação necessária ao pagamento integral das obrigações vencidas e não pagas, com os acréscimos previstos no contrato. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A_par3",
+      "caminho": "art175-A_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Não consignada a dotação de que trata o § 2º deste artigo ou não efetuado o pagamento no exercício a que ela se refere, o juízo competente determinará, a requerimento do credor, o prazo para que a agência reguladora ou, na sua ausência, o órgão ou entidade gestora do contrato defina e implemente a forma de recomposição e, esgotado o prazo sem a efetiva recomposição, ocorrerá o sequestro da quantia necessária à satisfação do débito. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A_par4",
+      "caminho": "art175-A_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º Os Estados, o Distrito Federal e os Municípios poderão vincular as receitas a que se refere o § 4º do art. 167 desta Constituição ao pagamento das obrigações de que trata este artigo e à prestação de garantia desse pagamento. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art175-A_par5",
+      "caminho": "art175-A_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º As obrigações decorrentes de contraprestações, os aportes de recursos, os valores devidos a título de recomposição do equilíbrio econômico-financeiro e as indenizações decorrentes da extinção do contrato ficam ressalvadas de qualquer restrição a sua execução orçamentária e financeira prevista em legislação infraconstitucional. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -18806,27 +19590,59 @@
       "status": "vigente"
     },
     {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par17",
-      "caminho": "art195_par17",
-      "tipo": "paragrafo",
-      "rotulo": "§ 17",
-      "texto": "§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)",
-      "status": "vigente"
-    },
-    {
-      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par18",
-      "caminho": "art195_par18",
-      "tipo": "paragrafo",
-      "rotulo": "§ 18",
-      "texto": "§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)",
-      "status": "vigente"
-    },
-    {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par19",
       "caminho": "art195_par19",
       "tipo": "paragrafo",
       "rotulo": "§ 19",
       "texto": "§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par20",
+      "caminho": "art195_par20",
+      "tipo": "paragrafo",
+      "rotulo": "§ 20",
+      "texto": "§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par21",
+      "caminho": "art195_par21",
+      "tipo": "paragrafo",
+      "rotulo": "§ 21",
+      "texto": "§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par22",
+      "caminho": "art195_par22",
+      "tipo": "paragrafo",
+      "rotulo": "§ 22",
+      "texto": "§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par23",
+      "caminho": "art195_par23",
+      "tipo": "paragrafo",
+      "rotulo": "§ 23",
+      "texto": "§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par24",
+      "caminho": "art195_par24",
+      "tipo": "paragrafo",
+      "rotulo": "§ 24",
+      "texto": "§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias. (Incluído pela Emenda Constitucional nº 143, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!art195_par25",
+      "caminho": "art195_par25",
+      "tipo": "paragrafo",
+      "rotulo": "§ 25",
+      "texto": "§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
@@ -20227,7 +21043,7 @@
       "caminho": "art212-A_incXV",
       "tipo": "inciso",
       "rotulo": "XV",
-      "texto": "XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I docaputdeste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação. (Incluído pela Emenda Constitucional nº 135, de 2024)",
+      "texto": "XV – a partir do exercício de 2027, no mínimo 8% (oito por cento) dos recursos dos fundos referidos no inciso I do caput deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação. (Redação dada pela Emenda Constitucional nº 143, de 2026)",
       "status": "vigente"
     },
     {
