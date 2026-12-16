@@ -4,7 +4,7 @@
   "ementa": null,
   "sigla": "cf",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-15",
+  "gerado_em": "2026-12-16",
   "blocos": [
     {
       "id": "urn:lex:br:federal:constituicao:1988-10-05;1988!preambulo",
@@ -1339,7 +1339,7 @@
       "caminho": "art7_incXV",
       "tipo": "inciso",
       "rotulo": "XV",
-      "texto": "XV - repouso semanal remunerado, preferencialmente aos domingos;",
+      "texto": "XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos; (Redação dada pela Emenda Constitucional nº 141, de 2026)",
       "status": "vigente"
     },
     {

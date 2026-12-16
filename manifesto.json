@@ -1,5 +1,5 @@
 {
-  "versao": 27,
+  "versao": 28,
   "gerado_em": "2026-12-16",
   "total_leis": 331,
   "leis": {
@@ -111,7 +111,7 @@
     "aliquotas_pis_cofins": {
       "versao": 1,
       "sha256": "1b95fe9188624f362fe278b248f3e571717ab9344f7d7f91c581feb4c4d63ed6",
-      "sha256_arquivo": "103d19a72d9c2caff03d7607327a299a467d64540bbc0c7beea82db51a9d3c71",
+      "sha256_arquivo": "e170777c621aef209356fedfa46a551c578d82f5d570f3180c206033d96dcbba",
       "bytes": 261473,
       "blocos": 634
     },
@@ -340,10 +340,10 @@
       "blocos": 6
     },
     "cf": {
-      "versao": 4,
-      "sha256": "661757e46ce4b106d7b8118f31e7ad65aa784c70a81824ff1b7c83264ef58925",
-      "sha256_arquivo": "0336ee649238f2820ed176a8aa418915fecfa0f887c7efb9900c40708730258b",
-      "bytes": 1170628,
+      "versao": 5,
+      "sha256": "70cd7caf10a8b56f920748c1f31b2831e875c72b16d4ea4936475d3f237ec1e2",
+      "sha256_arquivo": "e76e468a158f8ec00a076f445d820a51e07d45a4bcd67995452d7af12f928948",
+      "bytes": 1170719,
       "blocos": 2848
     },
     "cheque": {
@@ -571,11 +571,11 @@
       "blocos": 138
     },
     "crimes_ambientais": {
-      "versao": 1,
-      "sha256": "9416f2f1872cdd1ad4c2892d9b3c26a5f2159b158b2232e354142fb348407176",
-      "sha256_arquivo": "60e46e130c4e2bd9c16da7e02c3adac00a423f4c465de12908fb989b3820567d",
-      "bytes": 117032,
-      "blocos": 349
+      "versao": 2,
+      "sha256": "717059cebe39608a1f911d31dd23a1925dc570a48b34f8cdac1c09b3d2f3024f",
+      "sha256_arquivo": "810dff399df85837513b783e0fe792937bb3aa54fa4d31f17cb4fadd5fad423d",
+      "bytes": 125493,
+      "blocos": 371
     },
     "crimes_estado_democratico": {
       "versao": 1,

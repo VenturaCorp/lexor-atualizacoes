@@ -2688,7 +2688,7 @@
   },
   "cf": {
    "urn": "urn:lex:br:federal:constituicao:1988-10-05;1988",
-   "detectado_em": "2026-12-15",
+   "detectado_em": "2026-12-16",
    "eventos": [
     {
      "evento": "bloco_novo",
@@ -3930,6 +3930,13 @@
      "texto_novo": "XIII - duração do trabalho normal não superior a 8 (oito) horas diárias e 40 (quarenta) horas semanais, facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho; (Redação dada pela Emenda Constitucional nº 141, de 2026)"
     },
     {
+     "evento": "texto_alterado",
+     "caminho": "art7_incXV",
+     "rotulo": "XV",
+     "texto_antigo": "XV - repouso semanal remunerado, preferencialmente aos domingos;",
+     "texto_novo": "XV - repouso semanal remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos; (Redação dada pela Emenda Constitucional nº 141, de 2026)"
+    },
+    {
      "evento": "bloco_novo",
      "caminho": "art7_par1",
      "rotulo": "§ 1º",
@@ -4863,6 +4870,199 @@
      "rotulo": "Preâmbulo",
      "texto_antigo": "L10.741compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI nº 10.741, DE 1º DE OUTUBRO DE 2003. Mensagem de veto Vigência Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. (Redação dada pela Lei nº 14.423, de 2022) O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
      "texto_novo": "L10.741compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI nº 10.741, DE 1º DE OUTUBRO DE 2003. Mensagem de veto Vigência Vigência Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. (Redação dada pela Lei nº 14.423, de 2022) O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:"
+    }
+   ]
+  },
+  "aliquotas_pis_cofins": {
+   "urn": "urn:lex:br:federal:lei:2015-01-19;13097",
+   "detectado_em": "2026-12-16",
+   "eventos": []
+  },
+  "crimes_ambientais": {
+   "urn": "urn:lex:br:federal:lei:1998-02-12;9605",
+   "detectado_em": "2026-12-16",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A",
+     "rotulo": "Art. 29-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 29-A. Vender, expor ou anunciar à venda, oferecer, permutar, exportar, importar ou introduzir no País, adquirir, receber, trazer consigo, guardar, ter em cativeiro ou em depósito, utilizar, fornecer, remeter ou transportar, ainda que gratuitamente, ovos, larvas ou espécimes da fauna exótica ou silvestre, inclusive aquática, nativa ou em rota migratória, bem como produtos e objetos dela oriundos, sem a devida permissão, licença ou autorização da autoridade competente ou em desacordo com aquela obtida:"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º Incorre nas mesmas penas quem vender, expor ou anunciar à venda, oferecer, permutar, exportar, importar ou introduzir no País, adquirir, receber, trazer consigo, guardar, ter em depósito, utilizar, fornecer, remeter ou transportar, ainda que gratuitamente, substância, princípio ativo ou patrimônio genético derivados da fauna silvestre, inclusive aquática, nativa, exótica ou em rota migratória, em desacordo com as normas vigentes."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Se o crime previsto no caput ou no § 1º deste artigo é praticado:"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I - contra espécie rara, endêmica de bioma brasileiro ou considerada ameaçada de extinção, ainda que somente no local da infração, ou contra animais oriundos de unidades de conservação;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II - com o agente prevalecendo-se de função pública ou no desempenho de atividade de guarda, vigilância, proteção ou criação de animais;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III - com violência ou grave ameaça à pessoa ou com emprego de arma de fogo;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incIV",
+     "rotulo": "IV",
+     "texto_antigo": null,
+     "texto_novo": "IV - com o uso de gaiola, mala, caixa, saco ou recipiente similar que submeta o animal a maus-tratos, bem como com armazenamento ou transporte do animal em condição que o submeta a essa mesma situação;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incIX",
+     "rotulo": "IX",
+     "texto_antigo": null,
+     "texto_novo": "IX - com o resultado morte do animal;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incV",
+     "rotulo": "V",
+     "texto_antigo": null,
+     "texto_novo": "V - com a modificação física do animal por meio de processos como depenagem, pintura, tatuagem, mutilação ou qualquer outro que implique alteração das características originais ou típicas do animal;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incVI",
+     "rotulo": "VI",
+     "texto_antigo": null,
+     "texto_novo": "VI - com o fim de extrair pele, penas, dentes, patas ou outras partes do animal para a confecção de produtos de vestuário ou de decoração, remédios populares, artefatos artísticos ou similares, ressalvado o disposto no § 1º do art. 215 da Constituição Federal;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incVII",
+     "rotulo": "VII",
+     "texto_antigo": null,
+     "texto_novo": "VII - entre Estados da Federação ou entre estes e o Distrito Federal;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incVIII",
+     "rotulo": "VIII",
+     "texto_antigo": null,
+     "texto_novo": "VIII - para obtenção de lucro ou de vantagem pecuniária;"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incX",
+     "rotulo": "X",
+     "texto_antigo": null,
+     "texto_novo": "X - com evidências de transnacionalidade do delito, em razão de sua natureza, da procedência do animal apreendido e das circunstâncias do fato."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par2_incX_pena",
+     "rotulo": "Pena",
+     "texto_antigo": null,
+     "texto_novo": "Pena - reclusão de 3 (três) a 8 (oito) anos, e multa."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º As disposições deste artigo não se aplicam ao manejo e ao controle da fauna exótica invasora nociva realizados conforme legislação vigente."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º O disposto neste artigo não se aplica às práticas culturalmente referenciadas. (Artigo acrescido pela Lei nº 15.587, de 15/12/2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29-A_pena",
+     "rotulo": "Pena",
+     "texto_antigo": null,
+     "texto_novo": "Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art29_par1_incIII",
+     "rotulo": "III",
+     "texto_antigo": "III - quem vende, expõe à venda, exporta ou adquire, guarda, tem em cativeiro ou depósito, utiliza ou transporta ovos, larvas ou espécimes da fauna silvestre, nativa ou em rota migratória, bem como produtos e objetos dela oriundos, provenientes de criadouros não autorizados ou sem a devida permissão, licença ou autorização da autoridade competente.",
+     "texto_novo": "III (Revogado)."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art29_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": "§ 2º No caso de guarda doméstica de espécie silvestre não considerada ameaçada de extinção, pode o juiz, considerando as circunstâncias, deixar de aplicar a pena.",
+     "texto_novo": "§ 2º (Revogado)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art29_par7",
+     "rotulo": "§ 7º",
+     "texto_antigo": null,
+     "texto_novo": "§ 7º As disposições deste artigo não se aplicam ao manejo e ao controle da fauna exótica invasora nociva realizados conforme legislação vigente. (Parágrafo acrescido pela Lei nº 15.587, de 15/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art29_pena",
+     "rotulo": "Pena",
+     "texto_antigo": "Pena - detenção de seis meses a um ano, e multa.",
+     "texto_novo": "Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa. (Pena com redação dada pela Lei nº 15.587, de 15/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art30_pena",
+     "rotulo": "Pena",
+     "texto_antigo": "Pena - reclusão, de um a três anos, e multa.",
+     "texto_novo": "Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa. (Pena com redação dada pela Lei nº 15.587, de 15/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art31",
+     "rotulo": "Art. 31",
+     "texto_antigo": "Art. 31. Introduzir espécime animal no País, sem parecer técnico oficial favorável e licença expedida por autoridade competente:",
+     "texto_novo": "Art. 31 (Revogado pela Lei nº 15.587/2026)."
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art31_pena",
+     "rotulo": "Pena",
+     "texto_antigo": "Pena - detenção, de três meses a um ano, e multa.",
+     "texto_novo": "Pena (Revogado pela Lei nº 15.587/2026)."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art32_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º As condutas necessárias ao manejo e ao controle da fauna exótica invasora nociva não configuram o crime previsto no caput deste artigo, nos termos do art. 37 desta Lei, vedados os maus-tratos. (Parágrafo acrescido pela Lei nº 15.587, de 15/12/2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art32_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º (VETADO na Lei nº 15.587, de 15/12/2026)"
     }
    ]
   }
