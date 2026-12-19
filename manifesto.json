@@ -1,6 +1,6 @@
 {
-  "versao": 28,
-  "gerado_em": "2026-12-16",
+  "versao": 29,
+  "gerado_em": "2026-12-19",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -109,11 +109,11 @@
       "blocos": 15
     },
     "aliquotas_pis_cofins": {
-      "versao": 1,
-      "sha256": "1b95fe9188624f362fe278b248f3e571717ab9344f7d7f91c581feb4c4d63ed6",
-      "sha256_arquivo": "e170777c621aef209356fedfa46a551c578d82f5d570f3180c206033d96dcbba",
-      "bytes": 261473,
-      "blocos": 634
+      "versao": 2,
+      "sha256": "cb3f3981c8210811fc7357ca27323843bf60a1a3c364aa6b9aabffc401f640a4",
+      "sha256_arquivo": "2a6c2e34bcc334bbfa34d8a133480e35c115c564a53e72ad0af0474a6f3058d3",
+      "bytes": 262356,
+      "blocos": 636
     },
     "altera_custeio_beneficios": {
       "versao": 1,
@@ -571,10 +571,10 @@
       "blocos": 138
     },
     "crimes_ambientais": {
-      "versao": 2,
-      "sha256": "717059cebe39608a1f911d31dd23a1925dc570a48b34f8cdac1c09b3d2f3024f",
-      "sha256_arquivo": "810dff399df85837513b783e0fe792937bb3aa54fa4d31f17cb4fadd5fad423d",
-      "bytes": 125493,
+      "versao": 3,
+      "sha256": "6d3022a88e7f35fef0923703517e18146ad56f35d606e31e653abb58e5877b45",
+      "sha256_arquivo": "38765f7ec9e62b5cf23971772b064e1c13bf5bc273c0d65e892478ec636deec7",
+      "bytes": 125516,
       "blocos": 371
     },
     "crimes_estado_democratico": {
@@ -1873,10 +1873,10 @@
       "blocos": 34
     },
     "reforma_tributaria": {
-      "versao": 2,
-      "sha256": "c16a0dd53f6e93afe5d99f8b1204b4f7a13583384946d0b9e4198603e1cd8c85",
-      "sha256_arquivo": "868a85c2fc9d1e5411b4e36e68232804d9b3dad61dcfedb3f505d35add0d36e8",
-      "bytes": 1791797,
+      "versao": 3,
+      "sha256": "e8090fd1efb647ad7aeac0d056304405511fdd9ab6319f4d31824a54a4ed0766",
+      "sha256_arquivo": "c61a4ef15ccd14269d53dddfeb2a9d352b9974f61600801340060bc35c18c72c",
+      "bytes": 1791807,
       "blocos": 4482
     },
     "registros_fronteira": {

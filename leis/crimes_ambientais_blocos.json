@@ -4,7 +4,7 @@
   "ementa": null,
   "sigla": "crimes_ambientais",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-16",
+  "gerado_em": "2026-12-19",
   "blocos": [
     {
       "id": "urn:lex:br:federal:lei:1998-02-12;9605!preambulo",
@@ -1061,8 +1061,8 @@
       "caminho": "art29-A_par4",
       "tipo": "paragrafo",
       "rotulo": "§ 4º",
-      "texto": "§ 4º O disposto neste artigo não se aplica às práticas culturalmente referenciadas. (Artigo acrescido pela Lei nº 15.587, de 15/12/2026)",
-      "status": "vigente"
+      "texto": "§ 4º (VETADO). (Vetado na Lei nº 15.587, de 15/12/2026, republicada na Edição Extra A do DOU de 16/12/2026) (Artigo acrescido pela Lei nº 15.587, de 15/12/2026)",
+      "status": "vetado"
     },
     {
       "id": "urn:lex:br:federal:lei:1998-02-12;9605!art30",
