@@ -1,6 +1,6 @@
 {
-  "versao": 29,
-  "gerado_em": "2026-12-19",
+  "versao": 30,
+  "gerado_em": "2026-12-23",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -1957,10 +1957,10 @@
       "blocos": 7
     },
     "rps": {
-      "versao": 1,
-      "sha256": "5dda38aecf49734e1a1a2d187c0493a2b8c22afa6fa74658aaae8ae54f0639c9",
-      "sha256_arquivo": "7ef5283c22ab05e1f24569fd1e394a692834adecfe7fe95b09c2a6031af4919c",
-      "bytes": 1526933,
+      "versao": 2,
+      "sha256": "08f373b41a345975b18cc4f0667d5ffb1ed39e6bacdad331ca824774e57f4de1",
+      "sha256_arquivo": "da7e41a0b51f3ddc2fc065d213e8c2b7b3848a358dfea58d1b7cda70c8e79403",
+      "bytes": 1526943,
       "blocos": 3174
     },
     "rurais_empregados": {

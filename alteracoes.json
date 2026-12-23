@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19",
+ "gerado_em": "2026-12-23",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -5092,6 +5092,19 @@
      "rotulo": "§ 4º",
      "texto_antigo": null,
      "texto_novo": "§ 4º (VETADO na Lei nº 15.587, de 15/12/2026)"
+    }
+   ]
+  },
+  "rps": {
+   "urn": "urn:lex:br:federal:decreto:1999-05-06;3048",
+   "detectado_em": "2026-12-23",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "preambulo",
+     "rotulo": "Preâmbulo",
+     "texto_antigo": "D3048compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos DECRETO nº 3.048, DE 6 DE MAIO DE 1999. Vide Decreto nº 8.302, de 2014 Aprova o Regulamento da Previdência Social, e dá outras providências. O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição Federal, e de acordo com a Emenda Constitucional nº 20, de 1998, as Leis Complementares nos 70, de 30 de dezembro de 1991, e 84, de 18 de janeiro de 1996, e as Leis nos 8.138, de 28 de dezembro de 1990, 8.212, de 24 de julho de 1991, 8.213, de 24 de julho de 1991, 8.218, de 29 de agosto de 1991, 8.383, de 30 de dezembro de 1991, 8.398, de 7 de janeiro de 1992, 8.436, de 25 de junho de 1992, 8.444, de 20 de julho de 1992, 8.540, de 22 de dezembro de 1992, 8.542, de 23 de dezembro de 1992, 8.619, de 5 de janeiro de 1993, 8.620, de 5 de janeiro de 1993, 8.630 de 25 de fevereiro de 1993, 8.647, de 13 de abril de 1993, 8.742, de 7 de dezembro de 1993, 8.745, de 9 de dezembro de 1993, 8.861, de 25 de março de 1994, 8.864, de 28 de março de 1994, 8.870, de 15 de abril de 1994, 8.880, de 27 de maio de 1994, 8.935, de 18 de novembro de 1994, 8.981, de 20 de janeiro de 1995, 9.032, de 28 de abril de 1995, 9.063, de 14 de junho de 1995, 9.065, de 20 de junho de 1995, 9.069, de 29 de junho de 1995, 9.129, de 20 de novembro de 1995, 9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.317, de 5 de dezembro de 1996, 9.429, de 26 de dezembro de 1996, 9.476, de 23 de julho de 1997, 9.506, de 30 de outubro de 1997, 9.528, de 10 de dezembro de 1997, 9.601, de 21 de janeiro de 1998, 9.615, de 24 de março de 1998, 9.639, de 25 de maio de 1998, 9.649, de 27 de maio de 1998, 9.676, de 30 de junho de 1998, 9.703, de 17 de novembro de 1998, 9.711, de 21 de novembro de 1998, 9.717, de 27 de novembro de 1998, 9.718, de 27 de novembro de 1998, 9.719, de 27 de novembro de 1998, 9.720, de 30 de novembro de 1998, e 9.732, de 11 de dezembro de 1998. DECRETA: FERNANDO HENRIQUE CARDOSO Waldeck Ornélas REGULAMENTO DA PREVIDÊNCIA SOCIAL",
+     "texto_novo": "D3048compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos DECRETO nº 3.048, DE 6 DE MAIO DE 1999. Vide Decreto nº 8.302, de 2014 Vigência Aprova o Regulamento da Previdência Social, e dá outras providências. O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição Federal, e de acordo com a Emenda Constitucional nº 20, de 1998, as Leis Complementares nos 70, de 30 de dezembro de 1991, e 84, de 18 de janeiro de 1996, e as Leis nos 8.138, de 28 de dezembro de 1990, 8.212, de 24 de julho de 1991, 8.213, de 24 de julho de 1991, 8.218, de 29 de agosto de 1991, 8.383, de 30 de dezembro de 1991, 8.398, de 7 de janeiro de 1992, 8.436, de 25 de junho de 1992, 8.444, de 20 de julho de 1992, 8.540, de 22 de dezembro de 1992, 8.542, de 23 de dezembro de 1992, 8.619, de 5 de janeiro de 1993, 8.620, de 5 de janeiro de 1993, 8.630 de 25 de fevereiro de 1993, 8.647, de 13 de abril de 1993, 8.742, de 7 de dezembro de 1993, 8.745, de 9 de dezembro de 1993, 8.861, de 25 de março de 1994, 8.864, de 28 de março de 1994, 8.870, de 15 de abril de 1994, 8.880, de 27 de maio de 1994, 8.935, de 18 de novembro de 1994, 8.981, de 20 de janeiro de 1995, 9.032, de 28 de abril de 1995, 9.063, de 14 de junho de 1995, 9.065, de 20 de junho de 1995, 9.069, de 29 de junho de 1995, 9.129, de 20 de novembro de 1995, 9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.317, de 5 de dezembro de 1996, 9.429, de 26 de dezembro de 1996, 9.476, de 23 de julho de 1997, 9.506, de 30 de outubro de 1997, 9.528, de 10 de dezembro de 1997, 9.601, de 21 de janeiro de 1998, 9.615, de 24 de março de 1998, 9.639, de 25 de maio de 1998, 9.649, de 27 de maio de 1998, 9.676, de 30 de junho de 1998, 9.703, de 17 de novembro de 1998, 9.711, de 21 de novembro de 1998, 9.717, de 27 de novembro de 1998, 9.718, de 27 de novembro de 1998, 9.719, de 27 de novembro de 1998, 9.720, de 30 de novembro de 1998, e 9.732, de 11 de dezembro de 1998. DECRETA: FERNANDO HENRIQUE CARDOSO Waldeck Ornélas REGULAMENTO DA PREVIDÊNCIA SOCIAL"
     }
    ]
   }
