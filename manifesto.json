@@ -1,5 +1,5 @@
 {
-  "versao": 30,
+  "versao": 31,
   "gerado_em": "2026-12-24",
   "total_leis": 331,
   "leis": {
@@ -1404,11 +1404,11 @@
       "blocos": 83
     },
     "lrf": {
-      "versao": 1,
-      "sha256": "23a826a7715a7fd02b3bb5e6c0cd0f7eb13ae9eb12afeabd7fbead0ba89e980c",
-      "sha256_arquivo": "fd14426a9afe8832b7d196a2e3c250ce87f563c89e47bcd071630ea172321ff0",
-      "bytes": 227772,
-      "blocos": 582
+      "versao": 2,
+      "sha256": "3a979aa0ad13187cb9ef890f74130b2682a265342efd54fa055e47c86c4f450d",
+      "sha256_arquivo": "fb493a796307d5226177b97923f8705a675d2054b1137d5365cd60f6111bc2f9",
+      "bytes": 228217,
+      "blocos": 583
     },
     "mandado_injuncao": {
       "versao": 1,

@@ -4029,8 +4029,16 @@
   },
   "lrf": {
    "urn": "urn:lex:br:federal:lei.complementar:2000-05-04;101",
-   "detectado_em": "2026-11-24",
-   "eventos": []
+   "detectado_em": "2026-12-24",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art25_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º As exigências previstas na alínea “a” do inciso IV do § 1º deste artigo ficam dispensadas para os Municípios com até 65.000 (sessenta e cinco mil) habitantes. (Incluído pela Lei Complementar nº 237, de 2026)"
+    }
+   ]
   },
   "custas_justica_federal": {
    "urn": "urn:lex:br:federal:lei:1996-07-04;9289",
