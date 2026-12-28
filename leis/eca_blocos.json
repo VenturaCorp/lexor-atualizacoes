@@ -4,7 +4,7 @@
   "ementa": "Dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências.",
   "sigla": "eca",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-28",
   "blocos": [
     {
       "id": "urn:lex:br:federal:lei:1990-07-13;8069!preambulo",
@@ -708,6 +708,14 @@
       "tipo": "paragrafo",
       "rotulo": "§ 5º",
       "texto": "§ 5 º É obrigatória a aplicação a todas as crianças, nos seus primeiros dezoito meses de vida, de protocolo ou outro instrumento construído com a finalidade de facilitar a detecção, em consulta pediátrica de acompanhamento da criança, de risco para o seu desenvolvimento psíquico. (Incluído pela Lei nº 13.438, de 2017)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-07-13;8069!art14_par6",
+      "caminho": "art14_par6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "texto": "§ 6º A prevenção do uso indiscriminado, desnecessário ou excessivo de psicofármacos em crianças e adolescentes inclui-se entre os temas a serem tratados nas campanhas de educação sanitária previstas no caput deste artigo. (Incluído pela Lei nº 15.450, de 2026) Vigência",
       "status": "vigente"
     },
     {
