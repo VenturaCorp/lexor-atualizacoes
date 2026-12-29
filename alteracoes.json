@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28",
+ "gerado_em": "2026-12-29",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -646,7 +646,7 @@
   },
   "cpp": {
    "urn": "urn:lex:br:federal:decreto.lei:1941-10-03;3689",
-   "detectado_em": "2026-08-20",
+   "detectado_em": "2026-12-29",
    "eventos": [
     {
      "evento": "texto_alterado",
@@ -654,6 +654,34 @@
      "rotulo": "§ 1º",
      "texto_antigo": "§ 1º O preso em flagrante ou por força de mandado de prisão provisória será encaminhado à presença do juiz de garantias no prazo de 24 (vinte e quatro) horas, momento em que se realizará audiência com a presença do Ministério Público e da Defensoria Pública ou de advogado constituído, vedado o emprego de videoconferência. (Incluído pela Lei nº 13.964, de 2019)",
      "texto_novo": "§ 1º O preso em flagrante ou por força de mandado de prisão provisória será encaminhado à presença do juiz competente para celebração da audiência de custódia no prazo de 24 (vinte e quatro) horas, momento em que se realizará, por videoconferência, audiência com a presença do Ministério Público e da Defensoria Pública ou de advogado constituído, na forma estabelecida no art. 310 deste Código. (Redação dada pela Lei nº 15.358, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art664_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º Se o impetrante o requerer na impetração, será intimado da data do julgamento do habeas corpus, no qual ser-lhe-á assegurada a sustentação oral. (Incluído pela Lei nº 15.605, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art664_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Caberá sustentação oral no agravo interno interposto contra decisão monocrática que extinguir o habeas corpus ou lhe negar seguimento, ainda que tenha sido analisada a hipótese do § 2º do art. 654 deste Código. (Incluído pela Lei nº 15.605, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art664_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º Aplicar-se-á ao julgamento do habeas corpus e do agravo interno interposto contra decisão monocrática que o extinguir ou lhe negar seguimento o previsto no art. 937 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil). (Incluído pela Lei nº 15.605, de 2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art664_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": "Parágrafo único. A decisão será tomada por maioria de votos. Havendo empate, se o presidente não tiver tomado parte na votação, proferirá voto de desempate; no caso contrário, prevalecerá a decisão mais favorável ao paciente.",
+     "texto_novo": "Parágrafo único (Revogado)."
     }
    ]
   },
@@ -4008,13 +4036,295 @@
   },
   "clt": {
    "urn": "urn:lex:br:federal:decreto.lei:1943-05-01;5452",
-   "detectado_em": "2026-12-10",
-   "eventos": []
+   "detectado_em": "2026-12-29",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A",
+     "rotulo": "Art. 441-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-A. Poderá ser contratada por meio do contrato de primeiro emprego pessoa com idade entre 18 (dezoito) e 29 (vinte e nove) anos que não tenha vínculo formal de emprego anterior e: (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I – esteja regularmente matriculada em curso de educação superior, de educação profissional e tecnológica ou de educação de jovens e adultos; (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II – tenha concluído o ensino superior ou a educação profissional e tecnológica; ou (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III – não tenha concluído o ensino superior ou a educação profissional e tecnológica e esteja fora da sala de aula. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º Na hipótese prevista no inciso III do caput deste artigo, após obter o primeiro emprego, o trabalhador terá o prazo de 2 (dois) meses para apresentar a matrícula escolar e retornar efetivamente à escola, sob pena de a empresa perder os benefícios de que trata este Capítulo. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Para fins de caracterização do vínculo formal de emprego, não serão considerados os vínculos laborais estabelecidos nos casos de: (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_par2_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I – contrato de experiência; (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_par2_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II – trabalho intermitente; e (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-A_par2_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III – trabalho avulso. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-B",
+     "rotulo": "Art. 441-B",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-B. A contratação de trabalhadores na modalidade de contrato de primeiro emprego deverá ser realizada exclusivamente para novos postos de trabalho e ter como referência a média de empregados registrados na folha de pagamento entre os meses de janeiro e dezembro do ano imediatamente anterior ao da contratação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-B_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º A média prevista no caput deste artigo não considerará o número de empregados contratados nos termos deste Capítulo. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-B_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º A média de empregados encontrada na forma prevista no caput deste artigo deverá ser mantida durante o ano civil seguinte ao da base de cálculo. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-C",
+     "rotulo": "Art. 441-C",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-C. A contratação total de trabalhadores na modalidade de primeiro emprego fica limitada a 10% (dez por cento) do total de empregados da empresa, considerada a média do total de empregados registrados na folha de pagamento entre os meses de janeiro e dezembro do ano imediatamente anterior ao da contratação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-C_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º As empresas com até 10 (dez) empregados ficam autorizadas a contratar até 1 (um) empregado na modalidade de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-C_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º As empresas com 11 (onze) a 20 (vinte) empregados ficam autorizadas a contratar até 2 (dois) empregados na modalidade de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-C_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º Para verificação do limite de contratações na modalidade de primeiro emprego previsto no caput deste artigo, deve ser computada como unidade a fração igual ou superior a 0,5 (cinco décimos) e desprezada a fração inferior a esse valor. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-D",
+     "rotulo": "Art. 441-D",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-D. O contrato de primeiro emprego é contrato por prazo determinado, com vigência mínima de 6 (seis) meses e máxima de até 24 (vinte e quatro) meses. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-D_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º O contrato de primeiro emprego poderá ser renovado até 3 (três) vezes, observado o limite máximo de vigência previsto no caput deste artigo para a soma das contratações. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-D_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Ao final do prazo previsto no caput deste artigo, ou a qualquer momento durante a vigência do contrato, o empregador poderá, após o mútuo consentimento do empregado, converter o contrato de primeiro emprego em contrato por prazo indeterminado. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-D_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º A conversão em contrato por prazo indeterminado prevista no § 2º deste artigo não ensejará qualquer devolução dos valores referentes aos benefícios previstos neste Capítulo. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-E",
+     "rotulo": "Art. 441-E",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-E. A duração da jornada de trabalho para os contratos previstos neste Capítulo será de, no máximo, 8 (oito) horas diárias e 44 (quarenta e quatro) horas semanais, admitida a redução em acordo individual ou coletivo de trabalho ou em razão de legislação especial. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-E_par1",
+     "rotulo": "§ 1º",
+     "texto_antigo": null,
+     "texto_novo": "§ 1º A jornada de trabalho prevista no caput deste artigo poderá ser acrescida de horas extras, não superiores a 2 (duas) horas diárias, desde que estabelecido por acordo individual, convenção coletiva ou acordo coletivo de trabalho. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-E_par2",
+     "rotulo": "§ 2º",
+     "texto_antigo": null,
+     "texto_novo": "§ 2º Poderá ser adotado o regime de compensação de jornada por convenção coletiva ou acordo coletivo de trabalho, conforme disposto no inciso XIII do caput do art. 7º da Constituição Federal. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-E_par3",
+     "rotulo": "§ 3º",
+     "texto_antigo": null,
+     "texto_novo": "§ 3º A compensação no regime de banco de horas deverá ocorrer no período máximo de 6 (seis) meses. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-F",
+     "rotulo": "Art. 441-F",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-F. A alíquota do depósito do Fundo de Garantia do Tempo de Serviço (FGTS) para o contrato de primeiro emprego será de: (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-F_incI",
+     "rotulo": "I",
+     "texto_antigo": null,
+     "texto_novo": "I – 2% (dois por cento), para microempresa; (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-F_incII",
+     "rotulo": "II",
+     "texto_antigo": null,
+     "texto_novo": "II – 4% (quatro por cento), para empresa de pequeno porte, entidade sem fins lucrativos, entidade filantrópica, associação ou sindicato; e (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-F_incIII",
+     "rotulo": "III",
+     "texto_antigo": null,
+     "texto_novo": "III – 6% (seis por cento), para as demais empresas. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-G",
+     "rotulo": "Art. 441-G",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-G. A contribuição social a cargo da empresa destinada à seguridade social será diferenciada para o empregador do contrato de primeiro emprego, conforme disposto no § 9º do art. 195 da Constituição Federal, e deverá ser equivalente a 10% (dez por cento), nos termos do art. 23-A da Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social). (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-G_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. Os microempreendedores individuais e as empresas optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) não estarão sujeitos à redução de alíquota da contribuição social prevista no caput deste artigo. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-H",
+     "rotulo": "Art. 441-H",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-H. Na hipótese de extinção do contrato de primeiro emprego, serão devidas a indenização sobre o saldo do FGTS e demais verbas trabalhistas, calculadas na forma da legislação aplicável. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-H_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. Não se aplicará aos contratos de primeiro emprego a indenização prevista no art. 479, hipótese em que se aplicará a cláusula assecuratória do direito recíproco de rescisão prevista no art. 481 desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-I",
+     "rotulo": "Art. 441-I",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-I. O contrato de primeiro emprego não deverá ser rescindido caso a interrupção do curso seja seguida de imediata matrícula em outro curso em até 2 (dois) meses, observada a duração máxima do contrato, nos termos do art. 441-D desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-J",
+     "rotulo": "Art. 441-J",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-J. Ato do Poder Executivo disciplinará outras hipóteses de rescisão do contrato de primeiro emprego por desempenho insuficiente, falta disciplinar grave e ausência injustificada aos cursos de que trata o caput do art. 441-A desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-K",
+     "rotulo": "Art. 441-K",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-K. O contrato de primeiro emprego não poderá ser acordado para a prestação de trabalho intermitente previsto nos arts. 443 e 452-A desta Consolidação. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-L",
+     "rotulo": "Art. 441-L",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-L. Os trabalhadores de que trata o art. 7º desta Consolidação não poderão ser contratados por meio do contrato de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art441-M",
+     "rotulo": "Art. 441-M",
+     "texto_antigo": null,
+     "texto_novo": "Art. 441-M. Compete ao Ministério do Trabalho e Emprego coordenar, executar, monitorar, fiscalizar, avaliar e editar normas complementares relativas ao contrato de primeiro emprego. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "dispFINAI_capV",
+     "rotulo": "CAPÍTULO V",
+     "texto_antigo": null,
+     "texto_novo": "CAPÍTULO V (Incluído pela Lei nº 15.601, de 2026)"
+    }
+   ]
   },
   "custeio_seguridade": {
    "urn": "urn:lex:br:federal:lei:1991-07-24;8212",
-   "detectado_em": "2026-11-19",
-   "eventos": []
+   "detectado_em": "2026-12-29",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art23-A",
+     "rotulo": "Art. 23-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 23-A. A contribuição a cargo da empresa, em substituição à prevista no inciso I do caput do art. 22 desta Lei, corresponderá a 10% (dez por cento) para o contrato de primeiro emprego, previsto no Capítulo V do Título III da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943. (Incluído pela Lei nº 15.601, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art23-A_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. A contribuição de que trata este artigo será calculada sobre o total das remunerações pagas, devidas ou creditadas a qualquer título, durante o mês, aos segurados empregados na modalidade contratual referida neste artigo. (Incluído pela Lei nº 15.601, de 2026)"
+    }
+   ]
   },
   "susp": {
    "urn": "urn:lex:br:federal:lei:2018-06-11;13675",
@@ -5120,6 +5430,19 @@
      "rotulo": "Preâmbulo",
      "texto_antigo": "D3048compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos DECRETO nº 3.048, DE 6 DE MAIO DE 1999. Vide Decreto nº 8.302, de 2014 Aprova o Regulamento da Previdência Social, e dá outras providências. O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição Federal, e de acordo com a Emenda Constitucional nº 20, de 1998, as Leis Complementares nos 70, de 30 de dezembro de 1991, e 84, de 18 de janeiro de 1996, e as Leis nos 8.138, de 28 de dezembro de 1990, 8.212, de 24 de julho de 1991, 8.213, de 24 de julho de 1991, 8.218, de 29 de agosto de 1991, 8.383, de 30 de dezembro de 1991, 8.398, de 7 de janeiro de 1992, 8.436, de 25 de junho de 1992, 8.444, de 20 de julho de 1992, 8.540, de 22 de dezembro de 1992, 8.542, de 23 de dezembro de 1992, 8.619, de 5 de janeiro de 1993, 8.620, de 5 de janeiro de 1993, 8.630 de 25 de fevereiro de 1993, 8.647, de 13 de abril de 1993, 8.742, de 7 de dezembro de 1993, 8.745, de 9 de dezembro de 1993, 8.861, de 25 de março de 1994, 8.864, de 28 de março de 1994, 8.870, de 15 de abril de 1994, 8.880, de 27 de maio de 1994, 8.935, de 18 de novembro de 1994, 8.981, de 20 de janeiro de 1995, 9.032, de 28 de abril de 1995, 9.063, de 14 de junho de 1995, 9.065, de 20 de junho de 1995, 9.069, de 29 de junho de 1995, 9.129, de 20 de novembro de 1995, 9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.317, de 5 de dezembro de 1996, 9.429, de 26 de dezembro de 1996, 9.476, de 23 de julho de 1997, 9.506, de 30 de outubro de 1997, 9.528, de 10 de dezembro de 1997, 9.601, de 21 de janeiro de 1998, 9.615, de 24 de março de 1998, 9.639, de 25 de maio de 1998, 9.649, de 27 de maio de 1998, 9.676, de 30 de junho de 1998, 9.703, de 17 de novembro de 1998, 9.711, de 21 de novembro de 1998, 9.717, de 27 de novembro de 1998, 9.718, de 27 de novembro de 1998, 9.719, de 27 de novembro de 1998, 9.720, de 30 de novembro de 1998, e 9.732, de 11 de dezembro de 1998. DECRETA: FERNANDO HENRIQUE CARDOSO Waldeck Ornélas REGULAMENTO DA PREVIDÊNCIA SOCIAL",
      "texto_novo": "D3048compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos DECRETO nº 3.048, DE 6 DE MAIO DE 1999. Vide Decreto nº 8.302, de 2014 Vigência Aprova o Regulamento da Previdência Social, e dá outras providências. O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição Federal, e de acordo com a Emenda Constitucional nº 20, de 1998, as Leis Complementares nos 70, de 30 de dezembro de 1991, e 84, de 18 de janeiro de 1996, e as Leis nos 8.138, de 28 de dezembro de 1990, 8.212, de 24 de julho de 1991, 8.213, de 24 de julho de 1991, 8.218, de 29 de agosto de 1991, 8.383, de 30 de dezembro de 1991, 8.398, de 7 de janeiro de 1992, 8.436, de 25 de junho de 1992, 8.444, de 20 de julho de 1992, 8.540, de 22 de dezembro de 1992, 8.542, de 23 de dezembro de 1992, 8.619, de 5 de janeiro de 1993, 8.620, de 5 de janeiro de 1993, 8.630 de 25 de fevereiro de 1993, 8.647, de 13 de abril de 1993, 8.742, de 7 de dezembro de 1993, 8.745, de 9 de dezembro de 1993, 8.861, de 25 de março de 1994, 8.864, de 28 de março de 1994, 8.870, de 15 de abril de 1994, 8.880, de 27 de maio de 1994, 8.935, de 18 de novembro de 1994, 8.981, de 20 de janeiro de 1995, 9.032, de 28 de abril de 1995, 9.063, de 14 de junho de 1995, 9.065, de 20 de junho de 1995, 9.069, de 29 de junho de 1995, 9.129, de 20 de novembro de 1995, 9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.317, de 5 de dezembro de 1996, 9.429, de 26 de dezembro de 1996, 9.476, de 23 de julho de 1997, 9.506, de 30 de outubro de 1997, 9.528, de 10 de dezembro de 1997, 9.601, de 21 de janeiro de 1998, 9.615, de 24 de março de 1998, 9.639, de 25 de maio de 1998, 9.649, de 27 de maio de 1998, 9.676, de 30 de junho de 1998, 9.703, de 17 de novembro de 1998, 9.711, de 21 de novembro de 1998, 9.717, de 27 de novembro de 1998, 9.718, de 27 de novembro de 1998, 9.719, de 27 de novembro de 1998, 9.720, de 30 de novembro de 1998, e 9.732, de 11 de dezembro de 1998. DECRETA: FERNANDO HENRIQUE CARDOSO Waldeck Ornélas REGULAMENTO DA PREVIDÊNCIA SOCIAL"
+    }
+   ]
+  },
+  "ldb": {
+   "urn": "urn:lex:br:federal:lei:1996-12-20;9394",
+   "detectado_em": "2026-12-29",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art26_par12",
+     "rotulo": "§ 12",
+     "texto_antigo": null,
+     "texto_novo": "§ 12. A educação financeira será componente curricular do ensino fundamental e do ensino médio como tema transversal e integrador. (Incluído pela Lei nº 15.607, de 2026)"
     }
    ]
   }

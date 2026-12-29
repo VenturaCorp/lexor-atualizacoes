@@ -1,6 +1,6 @@
 {
-  "versao": 32,
-  "gerado_em": "2026-12-28",
+  "versao": 33,
+  "gerado_em": "2026-12-29",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -361,11 +361,11 @@
       "blocos": 15
     },
     "clt": {
-      "versao": 1,
-      "sha256": "fdea953d70a54131e6ac0c2c3928af56c5500b9d982af8a2e7f2c07e660eaf25",
-      "sha256_arquivo": "611abb16569ec64341ee588b113694f05cda110870d1f4c4bdfc46924961c00c",
-      "bytes": 1328046,
-      "blocos": 3164
+      "versao": 2,
+      "sha256": "a20011bf6393b5f14206efca6b3d017221d6624693804bc6e30d75c1796c2994",
+      "sha256_arquivo": "307b1bb044136339a70fbb445b0835d9f3d11ca6f3e796f574256461f92a583c",
+      "bytes": 1344657,
+      "blocos": 3202
     },
     "codigo_etica_magistratura": {
       "versao": 1,
@@ -557,11 +557,11 @@
       "blocos": 19
     },
     "cpp": {
-      "versao": 1,
-      "sha256": "4609dcbd72e065308253bfa1eebbe6ad1e897df22c310ac97dd47e030ad45dd7",
-      "sha256_arquivo": "e5c14dc2d3ad08b2aef8cad08eed1ae3d04a488631569058098cdd3bd848e48b",
-      "bytes": 874857,
-      "blocos": 2255
+      "versao": 2,
+      "sha256": "ec32816b51c2d6478353916e52b8451667e823b731f0609a10a1584b50e16812",
+      "sha256_arquivo": "726a74a1c3202aa4ab90c861397c485d79e5f59d9479852935ba83aef24bdcba",
+      "bytes": 876157,
+      "blocos": 2258
     },
     "credito_consignado": {
       "versao": 2,
@@ -662,11 +662,11 @@
       "blocos": 23
     },
     "custeio_seguridade": {
-      "versao": 1,
-      "sha256": "360cb635ba3af252174d188d57f831f9c7e00587113f20853ac7db9dcea27f92",
-      "sha256_arquivo": "e9f90e6de061c551564ce7309c4452b0a3529925750678f494acb7d7956dccfd",
-      "bytes": 289734,
-      "blocos": 690
+      "versao": 2,
+      "sha256": "b268b9b259b26746043bda3463b88abb3d0a361501fe7bc34cdbeafbecd244e3",
+      "sha256_arquivo": "9e7df12ed309576255ac01a85db33d84e2b0d43ee3b3f934d1f59a385bf86c3a",
+      "bytes": 290828,
+      "blocos": 692
     },
     "cvm": {
       "versao": 2,
@@ -1257,11 +1257,11 @@
       "blocos": 36
     },
     "ldb": {
-      "versao": 1,
-      "sha256": "ec0e86503ace52e0d556a0130327e798173070c476b3f0e24c05a91b62ff86c6",
-      "sha256_arquivo": "a5556e235f9298665200e625c493a3e8fbe07427c0b3d5d01b395f129fbcfb1d",
-      "bytes": 261935,
-      "blocos": 668
+      "versao": 2,
+      "sha256": "fafc465b0bfb3814b0800d49cf2703d4e3c1651d262b1e701c8583d48317f7b1",
+      "sha256_arquivo": "87cc8181fb38da89b2d599c30ec6fa0da2f3cd723f845d974ad7971606ee629b",
+      "bytes": 262319,
+      "blocos": 669
     },
     "leasing": {
       "versao": 1,
