@@ -4,7 +4,7 @@
   "ementa": "Dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências. (Redação dada pela Lei nº 14.423, de 2022)",
   "sigla": "estatuto_idoso",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-16",
+  "gerado_em": "2026-12-30",
   "blocos": [
     {
       "id": "urn:lex:br:federal:lei:2003-10-01;10741!preambulo",
@@ -1212,6 +1212,22 @@
       "tipo": "artigo",
       "rotulo": "Art. 46",
       "texto": "Art. 46. A política de atendimento à pessoa idosa far-se-á por meio do conjunto articulado de ações governamentais e não governamentais da União, dos Estados, do Distrito Federal e dos Municípios. (Redação dada pela Lei nº 14.423, de 2022)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2003-10-01;10741!art46-A",
+      "caminho": "art46-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 46-A",
+      "texto": "Art. 46-A. A investigação do desaparecimento de pessoa idosa será realizada imediatamente após notificação aos órgãos competentes, que deverão comunicar o fato aos portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais, fornecendo-lhes todos os dados necessários à identificação da pessoa idosa desaparecida. (Incluído pela Lei nº 15.619, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2003-10-01;10741!art46-A_parunico",
+      "caminho": "art46-A_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. A notificação de que trata o caput deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)",
       "status": "vigente"
     },
     {

@@ -591,6 +591,22 @@
       "status": "vigente"
     },
     {
+      "id": "urn:lex:br:federal:lei:2015-07-06;13146!art10-A",
+      "caminho": "art10-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 10-A",
+      "texto": "Art. 10-A. A investigação do desaparecimento da pessoa com deficiência será realizada imediatamente após notificação aos órgãos competentes, que deverão comunicar o fato aos portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais, fornecendo-lhes todos os dados necessários à identificação da pessoa com deficiência.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2015-07-06;13146!art10-A_parunico",
+      "caminho": "art10-A_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. A notificação de que trata o caput deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Artigo acrescido pela Lei nº 15.619, de 29/12/2026)",
+      "status": "vigente"
+    },
+    {
       "id": "urn:lex:br:federal:lei:2015-07-06;13146!art11",
       "caminho": "art11",
       "tipo": "artigo",

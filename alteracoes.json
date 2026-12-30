@@ -2365,7 +2365,7 @@
   },
   "eca": {
    "urn": "urn:lex:br:federal:lei:1990-07-13;8069",
-   "detectado_em": "2026-12-28",
+   "detectado_em": "2026-12-30",
    "eventos": [
     {
      "evento": "bloco_novo",
@@ -2373,6 +2373,13 @@
      "rotulo": "§ 6º",
      "texto_antigo": null,
      "texto_novo": "§ 6º A prevenção do uso indiscriminado, desnecessário ou excessivo de psicofármacos em crianças e adolescentes inclui-se entre os temas a serem tratados nas campanhas de educação sanitária previstas no caput deste artigo. (Incluído pela Lei nº 15.450, de 2026) Vigência"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art208_par4",
+     "rotulo": "§ 4º",
+     "texto_antigo": null,
+     "texto_novo": "§ 4º A notificação de que trata o § 2º deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)"
     },
     {
      "evento": "texto_alterado",
@@ -5194,8 +5201,22 @@
   },
   "estatuto_idoso": {
    "urn": "urn:lex:br:federal:lei:2003-10-01;10741",
-   "detectado_em": "2026-12-16",
+   "detectado_em": "2026-12-30",
    "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art46-A",
+     "rotulo": "Art. 46-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 46-A. A investigação do desaparecimento de pessoa idosa será realizada imediatamente após notificação aos órgãos competentes, que deverão comunicar o fato aos portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais, fornecendo-lhes todos os dados necessários à identificação da pessoa idosa desaparecida. (Incluído pela Lei nº 15.619, de 2026)"
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art46-A_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. A notificação de que trata o caput deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)"
+    },
     {
      "evento": "texto_alterado",
      "caminho": "preambulo",
@@ -5450,6 +5471,20 @@
    "urn": "urn:lex:br:federal:lei:2015-07-06;13146",
    "detectado_em": "2026-12-30",
    "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art10-A",
+     "rotulo": "Art. 10-A",
+     "texto_antigo": null,
+     "texto_novo": "Art. 10-A. A investigação do desaparecimento da pessoa com deficiência será realizada imediatamente após notificação aos órgãos competentes, que deverão comunicar o fato aos portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais, fornecendo-lhes todos os dados necessários à identificação da pessoa com deficiência."
+    },
+    {
+     "evento": "bloco_novo",
+     "caminho": "art10-A_parunico",
+     "rotulo": "Parágrafo único",
+     "texto_antigo": null,
+     "texto_novo": "Parágrafo único. A notificação de que trata o caput deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Artigo acrescido pela Lei nº 15.619, de 29/12/2026)"
+    },
     {
      "evento": "texto_alterado",
      "caminho": "art18_par4_incV",

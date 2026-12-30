@@ -4,7 +4,7 @@
   "ementa": "Dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências.",
   "sigla": "eca",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-12-28",
+  "gerado_em": "2026-12-30",
   "blocos": [
     {
       "id": "urn:lex:br:federal:lei:1990-07-13;8069!preambulo",
@@ -8677,6 +8677,14 @@
       "tipo": "paragrafo",
       "rotulo": "§ 3º",
       "texto": "§ 3º A notificação a que se refere o § 2º deste artigo será imediatamente comunicada ao Cadastro Nacional de Pessoas Desaparecidas e ao Cadastro Nacional de Crianças e Adolescentes Desaparecidos, que deverão ser prontamente atualizados a cada nova informação. (Incluído pela Lei nº 14.548, de 2023)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-07-13;8069!art208_par4",
+      "caminho": "art208_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º A notificação de que trata o § 2º deste artigo deverá ser repassada também às empresas de telefonia móvel, que enviarão alerta imediato e gratuito aos usuários da região do desaparecimento, nos termos da Lei nº 13.812, de 16 de março de 2019. (Incluído pela Lei nº 15.619, de 2026)",
       "status": "vigente"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "versao": 34,
+  "versao": 35,
   "gerado_em": "2026-12-30",
   "total_leis": 331,
   "leis": {
@@ -781,11 +781,11 @@
       "blocos": 96
     },
     "eca": {
-      "versao": 5,
-      "sha256": "f50ad234fa5637ca6ac2c9bcbcb2002a7602bd41a0d23f12a648da823c78ee22",
-      "sha256_arquivo": "3cb7127a1f387abc64f808cbb125557840a237e0e507cbbc8d49023bee55b9a1",
-      "bytes": 541680,
-      "blocos": 1368
+      "versao": 6,
+      "sha256": "85a8abfa5013592f791fbb7734d6c5fb6d1316993e7c98824567c89209ac1503",
+      "sha256_arquivo": "b537168a3b776de9357eefe5404c05198e552c39b8f7fe0e708cc69b52700033",
+      "bytes": 542192,
+      "blocos": 1369
     },
     "economia_popular": {
       "versao": 1,
@@ -858,11 +858,11 @@
       "blocos": 181
     },
     "estatuto_idoso": {
-      "versao": 2,
-      "sha256": "1ea670a0859e6b29182222a0d404c0c02c8246775d812ce5783f912fb3fadf61",
-      "sha256_arquivo": "6f2d522c492d7b41fd172c9aa8edd0addb879d2520b869b6a7cfff643b38a153",
-      "bytes": 144504,
-      "blocos": 382
+      "versao": 3,
+      "sha256": "ea2698e57d76f22e225e374525e1c50386647fac5fd020dc08c0058c837bdd96",
+      "sha256_arquivo": "c1d197ce11875043072f836ccac8b09caad30b9bd8fde21517622364b0bbe4ba",
+      "bytes": 145658,
+      "blocos": 384
     },
     "estatuto_indio": {
       "versao": 1,
@@ -1194,11 +1194,11 @@
       "blocos": 172
     },
     "lbi": {
-      "versao": 2,
-      "sha256": "16227b4c56fdff00d8f6ef4d3e5f058f64f8e9ce04fb5c7185e371cc020ebac9",
-      "sha256_arquivo": "8712e0288fa85d27f31a6d838892e77dea5fd5608c75382779a330bd405bd29d",
-      "bytes": 239726,
-      "blocos": 584
+      "versao": 3,
+      "sha256": "16e73e64b0e9bdc3c397d5e284a27e90634abd1e5f219081a973f7aa7804b494",
+      "sha256_arquivo": "4724c4d107533fffa2766cf2970ec00f04aa2a1312d24ec08cbe1e5da786ee99",
+      "bytes": 240861,
+      "blocos": 586
     },
     "lc118_ctn": {
       "versao": 1,
