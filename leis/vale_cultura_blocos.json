@@ -1,0 +1,507 @@
+{
+  "urn": "urn:lex:br:federal:lei:2012-12-27;12761",
+  "nome": "Vale-Cultura",
+  "ementa": "Institui o Programa de Cultura do Trabalhador; cria o vale-cultura; altera as Leis nºs 8.212, de 24 de julho de 1991, e 7.713, de 22 de dezembro de 1988, e a Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dá outras providências.",
+  "sigla": "vale_cultura",
+  "fonte": "planalto.gov.br",
+  "gerado_em": "2026-12-30",
+  "blocos": [
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!preambulo",
+      "caminho": "preambulo",
+      "tipo": "preambulo",
+      "rotulo": "Preâmbulo",
+      "texto": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 12.761, DE 27 DE DEZEMBRO DE 2012 Institui o Programa de Cultura do Trabalhador; cria o vale-cultura; altera as Leis nºs 8.212, de 24 de julho de 1991, e 7.713, de 22 de dezembro de 1988, e a Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dá outras providências. A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art1",
+      "caminho": "art1",
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "texto": "Art. 1º Fica instituído, sob a gestão do Ministério da Cultura, o Programa de Cultura do Trabalhador, destinado a fornecer aos trabalhadores meios para o exercício dos direitos culturais e acesso às fontes da cultura.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2",
+      "caminho": "art2",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "texto": "Art. 2º O Programa de Cultura do Trabalhador tem os seguintes objetivos:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_incI",
+      "caminho": "art2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - possibilitar o acesso e a fruição dos produtos e serviços culturais;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_incII",
+      "caminho": "art2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - estimular a visitação a estabelecimentos culturais e artísticos; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_incIII",
+      "caminho": "art2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - incentivar o acesso a eventos e espetáculos culturais e artísticos.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par1",
+      "caminho": "art2_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Para os fins deste Programa, são definidos os serviços e produtos culturais da seguinte forma:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par1_incI",
+      "caminho": "art2_par1_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - serviços culturais: atividades de cunho artístico e cultural fornecidas por pessoas jurídicas, cujas características se enquadrem nas áreas culturais previstas no § 2º; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par1_incII",
+      "caminho": "art2_par1_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - produtos culturais: materiais de cunho artístico, cultural e informativo, produzidos em qualquer formato ou mídia por pessoas físicas ou jurídicas, cujas características se enquadrem nas áreas culturais previstas no § 2º.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2",
+      "caminho": "art2_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Consideram-se áreas culturais para fins do disposto nos incisos I e II do § 1º:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incI",
+      "caminho": "art2_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - artes visuais;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incII",
+      "caminho": "art2_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - artes cênicas;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incIII",
+      "caminho": "art2_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - audiovisual;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incIV",
+      "caminho": "art2_par2_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - literatura, humanidades e informação;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incV",
+      "caminho": "art2_par2_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - música; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incVI",
+      "caminho": "art2_par2_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - patrimônio cultural.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par2_incVII",
+      "caminho": "art2_par2_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII - eventos esportivos. (Inciso acrescido pela Lei nº 15.596, de 23/12/2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art2_par3",
+      "caminho": "art2_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º O Poder Executivo poderá ampliar as áreas culturais previstas no § 2º.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art3",
+      "caminho": "art3",
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "texto": "Art. 3º Fica criado o vale-cultura, de caráter pessoal e intransferível, válido em todo o território nacional, para acesso e fruição de produtos e serviços culturais, no âmbito do Programa de Cultura do Trabalhador.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art4",
+      "caminho": "art4",
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "texto": "Art. 4º O vale-cultura será confeccionado e comercializado por empresas operadoras e disponibilizado aos usuários pelas empresas beneficiárias para ser utilizado nas empresas recebedoras.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art5",
+      "caminho": "art5",
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "texto": "Art. 5º Para os efeitos desta Lei entende-se por:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art5_incI",
+      "caminho": "art5_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - empresa operadora: pessoa jurídica cadastrada no Ministério da Cultura, possuidora do Certificado de Inscrição no Programa de Cultura do Trabalhador e autorizada a produzir e comercializar o vale-cultura;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art5_incII",
+      "caminho": "art5_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - empresa beneficiária: pessoa jurídica optante pelo Programa de Cultura do Trabalhador e autorizada a distribuir o valecultura a seus trabalhadores com vínculo empregatício; (Inciso com redação dada pela Medida Provisória nº 620, de 12/6/2013, convertida na Lei nº 12.868, de 15/10/2013)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art5_incIII",
+      "caminho": "art5_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - usuário: trabalhador com vínculo empregatício com a empresa beneficiária;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art5_incIV",
+      "caminho": "art5_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - empresa recebedora: pessoa jurídica habilitada pela empresa operadora para receber o vale-cultura como forma de pagamento de serviço ou produto cultural.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art6",
+      "caminho": "art6",
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "texto": "Art. 6º O vale-cultura será fornecido aos usuários pelas empresas beneficiárias e disponibilizado preferencialmente por meio magnético, com o seu valor expresso em moeda corrente, na forma do regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art6_parunico",
+      "caminho": "art6_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. Somente será admitido o fornecimento do vale-cultura impresso quando comprovadamente inviável a adoção do meio magnético.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art7",
+      "caminho": "art7",
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "texto": "Art. 7º O vale-cultura deverá ser fornecido ao trabalhador que perceba até 5 (cinco) salários mínimos mensais.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art7_parunico",
+      "caminho": "art7_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. Os trabalhadores com renda superior a 5 (cinco) salários mínimos poderão receber o vale-cultura, desde que garantido o atendimento à totalidade dos empregados com a remuneração prevista no caput, na forma que dispuser o regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art8",
+      "caminho": "art8",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "texto": "Art. 8º O valor mensal do vale-cultura, por usuário, será de R$ 50,00 (cinquenta reais).",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art8_par1",
+      "caminho": "art8_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O trabalhador de que trata o caput do art. 7º poderá ter descontado de sua remuneração o percentual máximo de 10% (dez por cento) do valor do vale-cultura, na forma definida em regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art8_par2",
+      "caminho": "art8_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Os trabalhadores que percebem mais de 5 (cinco) salários mínimos poderão ter descontados de sua remuneração, em percentuais entre 20% (vinte por cento) e 90% (noventa por cento) do valor do vale-cultura, de acordo com a respectiva faixa salarial, obedecido o disposto no parágrafo único do art. 7º e na forma que dispuser o regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art8_par3",
+      "caminho": "art8_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º É vedada, em qualquer hipótese, a reversão do valor do vale-cultura em pecúnia.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art8_par4",
+      "caminho": "art8_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º O trabalhador de que trata o art. 7º poderá optar pelo não recebimento do vale-cultura, mediante procedimento a ser definido em regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art9",
+      "caminho": "art9",
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "texto": "Art. 9º Os prazos de validade e condições de utilização do vale-cultura serão definidos em regulamento.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10",
+      "caminho": "art10",
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "texto": "Art. 10. Até o exercício de 2017, ano-calendário de 2016, o valor despendido a título de aquisição do vale-cultura poderá ser deduzido do imposto sobre a renda devido pela pessoa jurídica beneficiária tributada com base no lucro real.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10_par1",
+      "caminho": "art10_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º A dedução de que trata o caput fica limitada a 1% (um por cento) do imposto sobre a renda devido, observado o disposto no § 4º do art. 3º da Lei nº 9.249, de 26 de dezembro de 1995.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10_par2",
+      "caminho": "art10_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º A pessoa jurídica inscrita no Programa de Cultura do Trabalhador como beneficiária, de que trata o inciso II do art. 5º, poderá deduzir o valor despendido a título de aquisição do vale-cultura como despesa operacional para fins de apuração do imposto sobre a renda, desde que tributada com base no lucro real.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10_par3",
+      "caminho": "art10_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º A pessoa jurídica deverá adicionar o valor deduzido como despesa operacional, de que trata o § 2º, para fins de apuração da base de cálculo da Contribuição Social sobre o Lucro Líquido - CSLL.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10_par4",
+      "caminho": "art10_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º As deduções de que tratam os §§ 1º e 2º somente se aplicam em relação ao valor do vale-cultura distribuído ao usuário.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art10_par5",
+      "caminho": "art10_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º (Revogado pela Medida Provisória nº 618/2013, convertida na Lei nº 12.872/2013).",
+      "status": "revogado",
+      "texto_integral": "§ 5º (Revogado pela Medida Provisória nº 618, de 5/6/2013, convertida na Lei nº 12.872, de 24/10/2013)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art11",
+      "caminho": "art11",
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "texto": "Art. 11. A parcela do valor do vale-cultura cujo ônus seja da empresa beneficiária:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art11_incI",
+      "caminho": "art11_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - não tem natureza salarial nem se incorpora à remuneração para quaisquer efeitos;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art11_incII",
+      "caminho": "art11_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - não constitui base de incidência de contribuição previdenciária ou do Fundo de Garantia do Tempo de Serviço - FGTS; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art11_incIII",
+      "caminho": "art11_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - não se configura como rendimento tributável do trabalhador.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12",
+      "caminho": "art12",
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "texto": "Art. 12. A execução inadequada do Programa de Cultura do Trabalhador ou qualquer ação que acarrete desvio de suas finalidades pela empresa operadora ou pela empresa beneficiária acarretará cumulativamente:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incI",
+      "caminho": "art12_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - cancelamento do Certificado de Inscrição no Programa de Cultura do Trabalhador;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incII",
+      "caminho": "art12_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - pagamento do valor que deixou de ser recolhido relativo ao imposto sobre a renda, à contribuição previdenciária e ao depósito para o FGTS;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incIII",
+      "caminho": "art12_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - aplicação de multa correspondente a 2 (duas) vezes o valor da vantagem recebida indevidamente no caso de dolo, fraude ou simulação;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incIV",
+      "caminho": "art12_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - perda ou suspensão de participação em linhas de financiamento em estabelecimentos oficiais de crédito pelo período de 2 (dois) anos;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incV",
+      "caminho": "art12_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - proibição de contratar com a administração pública pelo período de até 2 (dois) anos; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art12_incVI",
+      "caminho": "art12_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - suspensão ou proibição de usufruir de benefícios fiscais pelo período de até 2 (dois) anos.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art13",
+      "caminho": "art13",
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "texto": "Art. 13. O § 9º do art. 28 da Lei nº 8.212, de 24 de julho de 1991, passa a vigorar acrescido da seguinte alínea y: \"Art. 28. .................................................................................. .................................................................................................",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art13_par9",
+      "caminho": "art13_par9",
+      "tipo": "paragrafo",
+      "rotulo": "§ 9º",
+      "texto": "§ 9º ...................................................................................... ..............................................................................................",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art13_par9_aliy",
+      "caminho": "art13_par9_aliy",
+      "tipo": "alinea",
+      "rotulo": "y)",
+      "texto": "y) o valor correspondente ao vale-cultura. ............................................................................................. \" (NR)\"",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art14",
+      "caminho": "art14",
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "texto": "Art. 14. O § 2º do art. 458 da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, passa a vigorar acrescido do seguinte inciso VIII: \"Art. 458. ................................................................................ ................................................................................................",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art14_par2",
+      "caminho": "art14_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º ......................................................................................... .................................................................................................",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art14_par2_incVIII",
+      "caminho": "art14_par2_incVIII",
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "texto": "VIII - o valor correspondente ao vale-cultura. ..............................................................................................\" (NR)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art15",
+      "caminho": "art15",
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "texto": "Art. 15. O art. 6º da Lei nº 7.713, de 22 de dezembro de 1988, passa a vigorar acrescido do seguinte inciso XXIII: \"Art. 6º ................................................................................... ...................................................................................................",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art15_incXXIII",
+      "caminho": "art15_incXXIII",
+      "tipo": "inciso",
+      "rotulo": "XXIII",
+      "texto": "XXIII - o valor recebido a título de vale-cultura. ..............................................................................................\" (NR)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art16",
+      "caminho": "art16",
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "texto": "Art. 16. O Poder Executivo regulamentará esta Lei no prazo de 60 (sessenta) dias, contados da data de sua publicação.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2012-12-27;12761!art17",
+      "caminho": "art17",
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "texto": "Art. 17. Esta Lei entra em vigor na data de sua publicação.",
+      "status": "vigente"
+    }
+  ]
+}

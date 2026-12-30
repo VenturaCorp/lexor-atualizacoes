@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29",
+ "gerado_em": "2026-12-30",
  "leis": {
   "regulamento_marco_civil": {
    "urn": "urn:lex:br:federal:decreto:2016-05-11;8771",
@@ -5443,6 +5443,64 @@
      "rotulo": "§ 12",
      "texto_antigo": null,
      "texto_novo": "§ 12. A educação financeira será componente curricular do ensino fundamental e do ensino médio como tema transversal e integrador. (Incluído pela Lei nº 15.607, de 2026)"
+    }
+   ]
+  },
+  "lbi": {
+   "urn": "urn:lex:br:federal:lei:2015-07-06;13146",
+   "detectado_em": "2026-12-30",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art18_par4_incV",
+     "rotulo": "V",
+     "texto_antigo": "V - atendimento psicológico, inclusive para seus familiares e atendentes pessoais;",
+     "texto_novo": "V - atendimento psicológico, inclusive para seus familiares e atendentes pessoais, especialmente em caso de vitimização em crime contra a dignidade sexual; (Inciso com redação dada pela Lei nº 15.280, de 5/12/2025)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "art18_par4_incXI",
+     "rotulo": "XI",
+     "texto_antigo": "XI - oferta de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos e fórmulas nutricionais, conforme as normas vigentes do Ministério da Saúde.",
+     "texto_novo": "XI - oferta de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos, fórmulas nutricionais e cordão de fita com desenhos de girassóis para a identificação de pessoas com deficiências ocultas, conforme as normas vigentes do Ministério da Saúde. (Inciso com redação dada pela Lei nº 15.602, de 28/12/2026)"
+    }
+   ]
+  },
+  "super_receita": {
+   "urn": "urn:lex:br:federal:lei:2007-03-16;11457",
+   "detectado_em": "2026-12-30",
+   "eventos": []
+  },
+  "tabela_irpf": {
+   "urn": "urn:lex:br:federal:lei:2007-05-31;11482",
+   "detectado_em": "2026-12-30",
+   "eventos": [
+    {
+     "evento": "texto_alterado",
+     "caminho": "art11",
+     "rotulo": "Art. 11",
+     "texto_antigo": "Art. 11. O prazo previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, fica prorrogado até 8 de janeiro de 2022, nas navegações de cabotagem, interior fluvial e lacustre. (Artigo com redação dada pela Lei nº 13.458, de 26/6/2017)",
+     "texto_novo": "Art. 11. O prazo previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, fica prorrogado até 8 de janeiro de 2027 nas navegações de cabotagem, interior fluvial, longo curso e lacustre, desde que a origem ou o destino final seja porto localizado na Região Norte ou Nordeste do País. (Artigo com redação dada pela Lei nº 15.599, de 28/12/2026)"
+    }
+   ]
+  },
+  "vale_cultura": {
+   "urn": "urn:lex:br:federal:lei:2012-12-27;12761",
+   "detectado_em": "2026-12-30",
+   "eventos": [
+    {
+     "evento": "bloco_novo",
+     "caminho": "art2_par2_incVII",
+     "rotulo": "VII",
+     "texto_antigo": null,
+     "texto_novo": "VII - eventos esportivos. (Inciso acrescido pela Lei nº 15.596, de 23/12/2026)"
+    },
+    {
+     "evento": "texto_alterado",
+     "caminho": "preambulo",
+     "rotulo": "Preâmbulo",
+     "texto_antigo": "[Detalhes da Norma] ﻿ CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 12.761, DE 27 DE DEZEMBRO DE 2012 Institui o Programa de Cultura do Trabalhador; cria o vale-cultura; altera as Leis nºs 8.212, de 24 de julho de 1991, e 7.713, de 22 de dezembro de 1988, e a Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dá outras providências. A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+     "texto_novo": "[Detalhes da Norma] CÂMARA DOS DEPUTADOS Centro de Documentação e Informação LEI Nº 12.761, DE 27 DE DEZEMBRO DE 2012 Institui o Programa de Cultura do Trabalhador; cria o vale-cultura; altera as Leis nºs 8.212, de 24 de julho de 1991, e 7.713, de 22 de dezembro de 1988, e a Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dá outras providências. A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:"
     }
    ]
   }

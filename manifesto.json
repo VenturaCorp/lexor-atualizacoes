@@ -1,6 +1,6 @@
 {
-  "versao": 33,
-  "gerado_em": "2026-12-29",
+  "versao": 34,
+  "gerado_em": "2026-12-30",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -1194,10 +1194,10 @@
       "blocos": 172
     },
     "lbi": {
-      "versao": 1,
-      "sha256": "7500a6087a1b8d22a1e105604fb7c30d292cc01991dbf44dda838ac4a9042f9b",
-      "sha256_arquivo": "9537a44d85f0d3b88d26a7ceff7e158613df07c0476945a4469d48b5131ce7d7",
-      "bytes": 239422,
+      "versao": 2,
+      "sha256": "16227b4c56fdff00d8f6ef4d3e5f058f64f8e9ce04fb5c7185e371cc020ebac9",
+      "sha256_arquivo": "8712e0288fa85d27f31a6d838892e77dea5fd5608c75382779a330bd405bd29d",
+      "bytes": 239726,
       "blocos": 584
     },
     "lc118_ctn": {
@@ -2139,11 +2139,11 @@
       "blocos": 63
     },
     "super_receita": {
-      "versao": 1,
-      "sha256": "3e83eb7fef1519054a53022e9180f1a17bdb83a9cbfb674dd9be606906efd494",
-      "sha256_arquivo": "8f027fff99ae79066d0d1b3ad50282f6813894934cebe3a00e4ba9dff712464f",
-      "bytes": 105835,
-      "blocos": 239
+      "versao": 2,
+      "sha256": "1ac5d474c77f353e6e5586d3e6327c2ff3b34f5179a85089ffc645d57ce0a650",
+      "sha256_arquivo": "2ca9c6552238e15a2ebc4c180d81e16e2c1f9921c2cbc690bcf60a3a34793b03",
+      "bytes": 106065,
+      "blocos": 240
     },
     "susp": {
       "versao": 2,
@@ -2153,10 +2153,10 @@
       "blocos": 435
     },
     "tabela_irpf": {
-      "versao": 1,
-      "sha256": "45275c23cb6d3e0c569263019e20429ba201b0ebbbaf93bc3a1e33d1c3ae169c",
-      "sha256_arquivo": "b6829922276e5c38c338eae655e49b9889c4ce7b7bf0ff6844f50a472ee909ac",
-      "bytes": 46829,
+      "versao": 2,
+      "sha256": "1adf04ffa08992901f8d1817f4783af75cba532f41c6f7dfa27c5bc93bdfd935",
+      "sha256_arquivo": "d579567fbb60f6059ea91275f5c24d3b0d34f0035f5b68bee934ee8e3a2658f6",
+      "bytes": 46941,
       "blocos": 98
     },
     "terrorismo": {
@@ -2300,11 +2300,11 @@
       "blocos": 29
     },
     "vale_cultura": {
-      "versao": 1,
-      "sha256": "7490e2752588119181a3102fa4a03bda3bd14334767ac6aa9f80fba5da97bf76",
-      "sha256_arquivo": "e654a042d797fd3f74ae95619d53fe3e8157040e939c9ff0b7eb197d03bb1875",
-      "bytes": 22368,
-      "blocos": 61
+      "versao": 2,
+      "sha256": "6e7011da578c6d3fb6438b27e03b333d3c82b619500343991c3f3fca0c6eec24",
+      "sha256_arquivo": "02da8cb2a0e7fc94d40899460ba5fd836ae1080365927a8068708b3b972e1526",
+      "bytes": 22657,
+      "blocos": 62
     },
     "vale_transporte": {
       "versao": 1,
