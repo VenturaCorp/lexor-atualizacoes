@@ -1,6 +1,6 @@
 {
-  "versao": 35,
-  "gerado_em": "2026-12-30",
+  "versao": 36,
+  "gerado_em": "2027-01-02",
   "total_leis": 331,
   "leis": {
     "abuso": {
@@ -340,11 +340,11 @@
       "blocos": 6
     },
     "cf": {
-      "versao": 5,
-      "sha256": "70cd7caf10a8b56f920748c1f31b2831e875c72b16d4ea4936475d3f237ec1e2",
-      "sha256_arquivo": "e76e468a158f8ec00a076f445d820a51e07d45a4bcd67995452d7af12f928948",
-      "bytes": 1170719,
-      "blocos": 2848
+      "versao": 6,
+      "sha256": "d2ba81d6e0ce9778c3ba9387b32ae514b7764da6f957b9db926f3edeb1e12a46",
+      "sha256_arquivo": "a9fc01bb7596432edf292f33f672bad35bf070f22c4f54ed7dd73071a87adc54",
+      "bytes": 1172417,
+      "blocos": 2853
     },
     "cheque": {
       "versao": 1,
@@ -655,11 +655,11 @@
       "blocos": 84
     },
     "custas_stj": {
-      "versao": 3,
-      "sha256": "eda874f3f10da0322f63b4be13e522aa30c279383010c1ae581f727b7f33dc80",
-      "sha256_arquivo": "47c341b32f0344d8fcae111ae45c8063b627ef9f67d7236a70e4beecd6ded108",
-      "bytes": 9466,
-      "blocos": 23
+      "versao": 4,
+      "sha256": "798de60d805696b43a0c09fc4fd2d8cecbd7a8c40c094d695bb24a800d0b33ea",
+      "sha256_arquivo": "b5b1f367ca977f5a3384bc28def30d0fa96caba37288ba092296ffd4e9fc8200",
+      "bytes": 10106,
+      "blocos": 24
     },
     "custeio_seguridade": {
       "versao": 2,
@@ -1873,11 +1873,11 @@
       "blocos": 34
     },
     "reforma_tributaria": {
-      "versao": 3,
-      "sha256": "e8090fd1efb647ad7aeac0d056304405511fdd9ab6319f4d31824a54a4ed0766",
-      "sha256_arquivo": "c61a4ef15ccd14269d53dddfeb2a9d352b9974f61600801340060bc35c18c72c",
-      "bytes": 1791807,
-      "blocos": 4482
+      "versao": 4,
+      "sha256": "cdd0fedb1f729172d6ad0557ac152700d70ad38fdc57d61fff2c38c8ec02d4c2",
+      "sha256_arquivo": "fd79d7f55f7227da7c2ff9db4bcc637394af831b8ee308187003322d623d9dc6",
+      "bytes": 1806793,
+      "blocos": 4510
     },
     "registros_fronteira": {
       "versao": 1,
@@ -1985,11 +1985,11 @@
       "blocos": 34
     },
     "seguro_desemprego": {
-      "versao": 1,
-      "sha256": "9c7343675658cd3f6eaa73e3177c1c42b8368836a04e8cf4439932bffb58d35e",
-      "sha256_arquivo": "5f6aa0e7aec73105b5b3799f79980f88c4068211088c7659c2d38ac62e8c2b39",
-      "bytes": 61111,
-      "blocos": 152
+      "versao": 2,
+      "sha256": "9c977517ef6f3ec2aa5b054f316d9664de19cbb63a9f3e4511c61e5fd52722f2",
+      "sha256_arquivo": "420178568825b7de36d4248481c54e647379310c87e52b14302ea08fd5a8cb99",
+      "bytes": 61749,
+      "blocos": 154
     },
     "seguro_emprego": {
       "versao": 1,

@@ -4,7 +4,7 @@
   "ementa": "Dispõe sobre as custas judiciais devidas no âmbito do Superior Tribunal de Justiça.",
   "sigla": "custas_stj",
   "fonte": "planalto.gov.br",
-  "gerado_em": "2026-09-05",
+  "gerado_em": "2027-01-02",
   "blocos": [
     {
       "id": "urn:lex:br:federal:lei:2007-12-28;11636!preambulo",
@@ -27,7 +27,15 @@
       "caminho": "art2",
       "tipo": "artigo",
       "rotulo": "Art. 2º",
-      "texto": "Art. 2º Os valores e as hipóteses de incidência das custas são os constantes do Anexo desta Lei. Vigência",
+      "texto": "Art. 2º Os valores e as hipóteses de incidência das custas são os constantes do Anexo desta Lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:2007-12-28;11636!art2~antigo1",
+      "caminho": "art2~antigo1",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "texto": "Art. 2º Observadas as disposições legais sobre gratuidade judiciária, os valores, as hipóteses de incidência, as quantias mínimas e máximas das custas e a forma de atualizá-las serão fixados em ato da Corte Especial do Superior Tribunal de Justiça, observado, como regra geral, o percentual de 2% (dois por cento) a 4% (quatro por cento) sobre o valor atualizado da causa. (Redação dada pela Lei nº 15.498, de 2026) Vigência",
       "status": "vigente"
     },
     {

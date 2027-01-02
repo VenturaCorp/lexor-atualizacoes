@@ -1,0 +1,1258 @@
+{
+  "urn": "urn:lex:br:federal:lei:1990-01-11;7998",
+  "nome": "Seguro-Desemprego e FAT",
+  "ementa": "Regula o Programa do Seguro-Desemprego, o Abono Salarial, institui o Fundo de Amparo ao Trabalhador (FAT), e dá outras providências.",
+  "sigla": "seguro_desemprego",
+  "fonte": "planalto.gov.br",
+  "gerado_em": "2027-01-02",
+  "blocos": [
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!preambulo",
+      "caminho": "preambulo",
+      "tipo": "preambulo",
+      "rotulo": "Preâmbulo",
+      "texto": "L7998compilado Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI Nº 7.998, DE 11 DE JANEIRO DE 1990. Mensagem de veto Regula o Programa do Seguro-Desemprego, o Abono Salarial, institui o Fundo de Amparo ao Trabalhador (FAT), e dá outras providências. O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art1",
+      "caminho": "art1",
+      "tipo": "artigo",
+      "rotulo": "Art. 1º",
+      "texto": "Art. 1º Esta Lei regula o Programa do Seguro-Desemprego e o abono de que tratam o inciso II do art. 7º, o inciso IV do art. 201 e o art. 239, da Constituição Federal, bem como institui o Fundo de Amparo ao Trabalhador (FAT)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2",
+      "caminho": "art2",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º",
+      "texto": "Art. 2º O programa do seguro-desemprego tem por finalidade: (Redação dada pela Lei nº 8.900, de 30.06.94)",
+      "status": "vigente",
+      "rubrica": "Do Programa de Seguro-Desemprego"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2_incI",
+      "caminho": "art2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - prover assistência financeira temporária ao trabalhador desempregado em virtude de dispensa sem justa causa, inclusive a indireta, e ao trabalhador comprovadamente resgatado de regime de trabalho forçado ou da condição análoga à de escravo; (Redação dada pela Lei nº 10.608, de 20.12.2002)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2_incII",
+      "caminho": "art2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - auxiliar os trabalhadores na busca ou preservação do emprego, promovendo, para tanto, ações integradas de orientação, recolocação e qualificação profissional. (Redação dada pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2-A",
+      "caminho": "art2-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º-A",
+      "texto": "Art. 2o-A. Para efeito do disposto no inciso II do art. 2º, fica instituída a bolsa de qualificação profissional, a ser custeada pelo Fundo de Amparo ao Trabalhador - FAT, à qual fará jus o trabalhador que estiver com o contrato de trabalho suspenso em virtude de participação em curso ou programa de qualificação profissional oferecido pelo empregador, em conformidade com o disposto em convenção ou acordo coletivo celebrado para este fim. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2-B",
+      "caminho": "art2-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º-B",
+      "texto": "Art. 2º-B (Revogado pela Lei nº 13.134/2015).",
+      "status": "revogado",
+      "texto_integral": "Art. 2o-B. (Revogado pela Lei nº 13.134, de 2015)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2-C",
+      "caminho": "art2-C",
+      "tipo": "artigo",
+      "rotulo": "Art. 2º-C",
+      "texto": "Art. 2º-C. O trabalhador que vier a ser identificado como submetido a regime de trabalho forçado ou reduzido a condição análoga à de escravo, em decorrência de ação de fiscalização do Ministério do Trabalho e Emprego, será dessa situação resgatado e terá direito à percepção de 6 (seis) parcelas de seguro-desemprego no valor de 1 (um) salário mínimo cada, conforme o disposto no § 2º deste artigo. (Redação dada pela Lei nº 15.455, de 2026)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2-C_par1",
+      "caminho": "art2-C_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O trabalhador resgatado nos termos do caput deste artigo será encaminhado, pelo Ministério do Trabalho e Emprego, para qualificação profissional e recolocação no mercado de trabalho, por meio do Sistema Nacional de Emprego - SINE, na forma estabelecida pelo Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFAT. (Incluído pela Lei nº 10.608, de 20.12.2002)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art2-C_par2",
+      "caminho": "art2-C_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Caberá ao CODEFAT, por proposta do Ministro de Estado do Trabalho e Emprego, estabelecer os procedimentos necessários ao recebimento do benefício previsto no caput deste artigo, observados os respectivos limites de comprometimento dos recursos do FAT, ficando vedado ao mesmo trabalhador o recebimento do benefício, em circunstâncias similares, nos doze meses seguintes à percepção da última parcela. (Incluído pela Lei nº 10.608, de 20.12.2002)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3",
+      "caminho": "art3",
+      "tipo": "artigo",
+      "rotulo": "Art. 3º",
+      "texto": "Art. 3º Terá direito à percepção do seguro-desemprego o trabalhador dispensado sem justa causa que comprove:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incI",
+      "caminho": "art3_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - ter recebido salários de pessoa jurídica ou de pessoa física a ela equiparada, relativos a: (Redação dada pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_alia",
+      "caminho": "art3_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) pelo menos 12 (doze) meses nos últimos 18 (dezoito) meses imediatamente anteriores à data de dispensa, quando da primeira solicitação; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_alib",
+      "caminho": "art3_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) pelo menos 9 (nove) meses nos últimos 12 (doze) meses imediatamente anteriores à data de dispensa, quando da segunda solicitação; e (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_alic",
+      "caminho": "art3_alic",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) cada um dos 6 (seis) meses imediatamente anteriores à data de dispensa, quando das demais solicitações; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incII",
+      "caminho": "art3_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II (Revogado).",
+      "status": "revogado",
+      "texto_integral": "II - (Revogado); (Redação dada pela Lei nº 13.134, de 2015)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incIII",
+      "caminho": "art3_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - não estar em gozo de qualquer benefício previdenciário de prestação continuada, previsto no Regulamento dos Benefícios da Previdência Social, excetuado o auxílio-acidente e o auxílio suplementar previstos na Lei nº 6.367, de 19 de outubro de 1976, bem como o abono de permanência em serviço previsto na Lei nº 5.890, de 8 de junho de 1973;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incIV",
+      "caminho": "art3_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - não estar em gozo do auxílio-desemprego; e",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incV",
+      "caminho": "art3_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - não possuir renda própria de qualquer natureza suficiente à sua manutenção e de sua família.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_incVI",
+      "caminho": "art3_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - matrícula e frequência, quando aplicável, nos termos do regulamento, em curso de formação inicial e continuada ou de qualificação profissional habilitado pelo Ministério da Educação, nos termos do art. 18 da Lei nº 12.513, de 26 de outubro de 2011, ofertado por meio da Bolsa-Formação Trabalhador concedida no âmbito do Programa Nacional de Acesso ao Ensino Técnico e Emprego (Pronatec), instituído pela Lei nº 12.513, de 26 de outubro de 2011, ou de vagas gratuitas na rede de educação profissional e tecnológica. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_par1",
+      "caminho": "art3_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º A União poderá condicionar o recebimento da assistência financeira do Programa de Seguro-Desemprego à comprovação da matrícula e da frequência do trabalhador segurado em curso de formação inicial e continuada ou qualificação profissional, com carga horária mínima de 160 (cento e sessenta) horas. (Incluído pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_par2",
+      "caminho": "art3_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O Poder Executivo regulamentará os critérios e requisitos para a concessão da assistência financeira do Programa de Seguro-Desemprego nos casos previstos no § 1º, considerando a disponibilidade de bolsas-formação no âmbito do Pronatec ou de vagas gratuitas na rede de educação profissional e tecnológica para o cumprimento da condicionalidade pelos respectivos beneficiários. (Incluído pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_par3",
+      "caminho": "art3_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º A oferta de bolsa para formação dos trabalhadores de que trata este artigo considerará, entre outros critérios, a capacidade de oferta, a reincidência no recebimento do benefício, o nível de escolaridade e a faixa etária do trabalhador. (Incluído pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3_par4",
+      "caminho": "art3_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º O registro como Microempreendedor Individual - MEI, de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, não comprovará renda própria suficiente à manutenção da família, exceto se demonstrado na declaração anual simplificada da microempresa individual. (Incluído pela Lei Complementar nº 155, de 2016) Produção de efeito",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art3-A",
+      "caminho": "art3-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 3º-A",
+      "texto": "Art. 3o-A. A periodicidade, os valores, o cálculo do número de parcelas e os demais procedimentos operacionais de pagamento da bolsa de qualificação profissional, nos termos do art. 2o-A desta Lei, bem como os pré-requisitos para habilitação serão os mesmos adotados em relação ao benefício do Seguro-Desemprego, exceto quanto à dispensa sem justa causa. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4",
+      "caminho": "art4",
+      "tipo": "artigo",
+      "rotulo": "Art. 4º",
+      "texto": "Art. 4º O benefício do seguro-desemprego será concedido ao trabalhador desempregado, por período máximo variável de 3 (três) a 5 (cinco) meses, de forma contínua ou alternada, a cada período aquisitivo, contados da data de dispensa que deu origem à última habilitação, cuja duração será definida pelo Conselho Deliberativo do Fundo de Amparo ao Trabalhador (Codefat). (Redação dada pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par1",
+      "caminho": "art4_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O benefício do seguro-desemprego poderá ser retomado a cada novo período aquisitivo, satisfeitas as condições arroladas nos incisos I, III, IV e V do caput do art. 3º. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2",
+      "caminho": "art4_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º A determinação do período máximo mencionado no caput observará a seguinte relação entre o número de parcelas mensais do benefício do seguro-desemprego e o tempo de serviço do trabalhador nos 36 (trinta e seis) meses que antecederem a data de dispensa que originou o requerimento do seguro-desemprego, vedado o cômputo de vínculos empregatícios utilizados em períodos aquisitivos anteriores: (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_incI",
+      "caminho": "art4_par2_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - para a primeira solicitação: (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alia",
+      "caminho": "art4_par2_alia",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) 4 (quatro) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 12 (doze) meses e, no máximo, 23 (vinte e três) meses, no período de referência; ou (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alib",
+      "caminho": "art4_par2_alib",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) 5 (cinco) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 24 (vinte e quatro) meses, no período de referência; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_incII",
+      "caminho": "art4_par2_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - para a segunda solicitação: (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alia~antigo1",
+      "caminho": "art4_par2_alia~antigo1",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) 3 (três) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 9 (nove) meses e, no máximo, 11 (onze) meses, no período de referência; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alib~antigo1",
+      "caminho": "art4_par2_alib~antigo1",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) 4 (quatro) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 12 (doze) meses e, no máximo, 23 (vinte e três) meses, no período de referência; ou (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alic",
+      "caminho": "art4_par2_alic",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) 5 (cinco) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 24 (vinte e quatro) meses, no período de referência; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_incIII",
+      "caminho": "art4_par2_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - a partir da terceira solicitação: (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alia~antigo2",
+      "caminho": "art4_par2_alia~antigo2",
+      "tipo": "alinea",
+      "rotulo": "a)",
+      "texto": "a) 3 (três) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 6 (seis) meses e, no máximo, 11 (onze) meses, no período de referência; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alib~antigo2",
+      "caminho": "art4_par2_alib~antigo2",
+      "tipo": "alinea",
+      "rotulo": "b)",
+      "texto": "b) 4 (quatro) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 12 (doze) meses e, no máximo, 23 (vinte e três) meses, no período de referência; ou (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par2_alic~antigo1",
+      "caminho": "art4_par2_alic~antigo1",
+      "tipo": "alinea",
+      "rotulo": "c)",
+      "texto": "c) 5 (cinco) parcelas, se o trabalhador comprovar vínculo empregatício com pessoa jurídica ou pessoa física a ela equiparada de, no mínimo, 24 (vinte e quatro) meses, no período de referência. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par3",
+      "caminho": "art4_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º A fração igual ou superior a 15 (quinze) dias de trabalho será havida como mês integral para os efeitos do § 2º. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par4",
+      "caminho": "art4_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º Nos casos em que o cálculo da parcela do seguro-desemprego resultar em valores decimais, o valor a ser pago deverá ser arredondado para a unidade inteira imediatamente superior. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par5",
+      "caminho": "art4_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º O período máximo de que trata o caput poderá ser excepcionalmente prolongado por até 2 (dois) meses, para grupos específicos de segurados, a critério do Codefat, desde que o gasto adicional representado por esse prolongamento não ultrapasse, em cada semestre, 10% (dez por cento) do montante da reserva mínima de liquidez de que trata o § 2º do art. 9º da Lei nº 8.019, de 11 de abril de 1990. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par6",
+      "caminho": "art4_par6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "texto": "§ 6º Na hipótese de prolongamento do período máximo de percepção do benefício do seguro-desemprego, o Codefat observará, entre outras variáveis, a evolução geográfica e setorial das taxas de desemprego no País e o tempo médio de desemprego de grupos específicos de trabalhadores. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4_par7",
+      "caminho": "art4_par7",
+      "tipo": "paragrafo",
+      "rotulo": "§ 7º",
+      "texto": "§ 7º O Codefat observará as estatísticas do mercado de trabalho, inclusive o tempo médio de permanência no emprego, por setor, e recomendará ao Ministro de Estado do Trabalho e Emprego a adoção de políticas públicas que julgar adequadas à mitigação da alta rotatividade no emprego. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4-A",
+      "caminho": "art4-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 4º-A",
+      "texto": "Art. 4o-A. (VETADO). (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art4-B",
+      "caminho": "art4-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 4º-B",
+      "texto": "Art. 4º-B (Revogada pela Medida Provisória nº 955/2020).",
+      "status": "revogado",
+      "texto_integral": "Art. 4-B. Sobre os valores pagos ao beneficiário do seguro-desemprego será descontada a respectiva contribuição previdenciária e o período será computado para efeito de concessão de benefícios previdenciários. (Incluído pela Medida Provisória nº 905, de 2019) Vigência (Revogada pela Medida Provisória nº 955, de 2020) Vigência encerrada"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5",
+      "caminho": "art5",
+      "tipo": "artigo",
+      "rotulo": "Art. 5º",
+      "texto": "Art. 5º O valor do benefício será fixado em Bônus do Tesouro Nacional (BTN), devendo ser calculado segundo 3 (três) faixas salariais, observados os seguintes critérios:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_incI",
+      "caminho": "art5_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - até 300 (trezentos) BTN, multiplicar-se-á o salário médio dos últimos 3 (três) meses pelo fator 0,8 (oito décimos);",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_incII",
+      "caminho": "art5_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - de 300 (trezentos) a 500 (quinhentos) BTN aplicar-se-á, até o limite do inciso anterior, a regra nele contida e, no que exceder, o fator 0,5 (cinco décimos);",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_incIII",
+      "caminho": "art5_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - acima de 500 (quinhentos) BTN, o valor do benefício será igual a 340 (trezentos e quarenta) BTN.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_par1",
+      "caminho": "art5_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Para fins de apuração do benefício, será considerada a média dos salários dos últimos 3 (três) meses anteriores à dispensa, devidamente convertidos em BTN pelo valor vigente nos respectivos meses trabalhados.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_par2",
+      "caminho": "art5_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O valor do benefício não poderá ser inferior ao valor do salário mínimo.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_par3",
+      "caminho": "art5_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º No pagamento dos benefícios, considerar-se-á:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_par3_incI",
+      "caminho": "art5_par3_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - o valor do BTN ou do salário mínimo do mês imediatamente anterior, para benefícios colocados à disposição do beneficiário até o dia 10 (dez) do mês;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art5_par3_incII",
+      "caminho": "art5_par3_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - o valor do BTN ou do salário mínimo do próprio mês, para benefícios colocados à disposição do beneficiário após o dia 10 (dez) do mês.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art6",
+      "caminho": "art6",
+      "tipo": "artigo",
+      "rotulo": "Art. 6º",
+      "texto": "Art. 6º O seguro-desemprego é direito pessoal e intransferível do trabalhador, podendo ser requerido a partir do sétimo dia subseqüente à rescisão do contrato de trabalho.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7",
+      "caminho": "art7",
+      "tipo": "artigo",
+      "rotulo": "Art. 7º",
+      "texto": "Art. 7º O pagamento do benefício do seguro-desemprego será suspenso nas seguintes situações:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7_incI",
+      "caminho": "art7_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - admissão do trabalhador em novo emprego;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7_incII",
+      "caminho": "art7_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - início de percepção de benefício de prestação continuada da Previdência Social, exceto o auxílio-acidente, o auxílio suplementar e o abono de permanência em serviço;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7_incIII",
+      "caminho": "art7_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - início de percepção de auxílio-desemprego.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7_incIV",
+      "caminho": "art7_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - recusa injustificada por parte do trabalhador desempregado em participar de ações de recolocação de emprego, conforme regulamentação do Codefat. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art7-A",
+      "caminho": "art7-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 7º-A",
+      "texto": "Art. 7o-A. O pagamento da bolsa de qualificação profissional será suspenso se ocorrer a rescisão do contrato de trabalho. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8",
+      "caminho": "art8",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º",
+      "texto": "Art. 8º O benefício do seguro-desemprego será cancelado: (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_incI",
+      "caminho": "art8_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - pela recusa por parte do trabalhador desempregado de outro emprego condizente com sua qualificação registrada ou declarada e com sua remuneração anterior; (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_incII",
+      "caminho": "art8_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - por comprovação de falsidade na prestação das informações necessárias à habilitação; (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_incIII",
+      "caminho": "art8_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - por comprovação de fraude visando à percepção indevida do benefício do seguro-desemprego; ou (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_incIV",
+      "caminho": "art8_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - por morte do segurado. (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_par1",
+      "caminho": "art8_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Nos casos previstos nos incisos I a III deste artigo, será suspenso por um período de 2 (dois) anos, ressalvado o prazo de carência, o direito do trabalhador à percepção do seguro-desemprego, dobrando-se este período em caso de reincidência. (Incluído pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8_par2",
+      "caminho": "art8_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O benefício poderá ser cancelado na hipótese de o beneficiário deixar de cumprir a condicionalidade de que trata o § 1º do art. 3º desta Lei, na forma do regulamento. (Incluído pela Lei nº 12.513, de 2011)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-A",
+      "caminho": "art8-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º-A",
+      "texto": "Art. 8o-A. O benefício da bolsa de qualificação profissional será cancelado nas seguintes situações: (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-A_incI",
+      "caminho": "art8-A_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - fim da suspensão contratual e retorno ao trabalho; (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-A_incII",
+      "caminho": "art8-A_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - por comprovação de falsidade na prestação das informações necessárias à habilitação; (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-A_incIII",
+      "caminho": "art8-A_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - por comprovação de fraude visando à percepção indevida da bolsa de qualificação profissional; (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-A_incIV",
+      "caminho": "art8-A_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - por morte do beneficiário. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-B",
+      "caminho": "art8-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º-B",
+      "texto": "Art. 8o-B. Na hipótese prevista no § 5º do art. 476-A da Consolidação das Leis do Trabalho - CLT, as parcelas da bolsa de qualificação profissional que o empregado tiver recebido serão descontadas das parcelas do benefício do Seguro-Desemprego a que fizer jus, sendo-lhe garantido, no mínimo, o recebimento de uma parcela do Seguro-Desemprego. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art8-C",
+      "caminho": "art8-C",
+      "tipo": "artigo",
+      "rotulo": "Art. 8º-C",
+      "texto": "Art. 8o-C. Para efeito de habilitação ao Seguro-Desemprego, desconsiderar-se-á o período de suspensão contratual de que trata o art. 476-A da CLT, para o cálculo dos períodos de que tratam os incisos I e II do art. 3º desta Lei. (Incluído pela Medida Provisória nº 2.164-41, de 2001)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9",
+      "caminho": "art9",
+      "tipo": "artigo",
+      "rotulo": "Art. 9º",
+      "texto": "Art. 9º É assegurado o recebimento de abono salarial anual, no valor máximo de 1 (um) salário-mínimo vigente na data do respectivo pagamento, aos empregados que: (Redação dada pela Lei nº 13.134, de 2015) (Produção de efeitos)",
+      "status": "vigente",
+      "rubrica": "Do Abono Salarial"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_incI",
+      "caminho": "art9_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - tenham percebido, de empregadores que contribuem para o Programa de Integração Social (PIS) ou para o Programa de Formação do Patrimônio do Servidor Público (Pasep), até 2 (dois) salários mínimos médios de remuneração mensal no período trabalhado e que tenham exercido atividade remunerada pelo menos durante 30 (trinta) dias no ano-base;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_incII",
+      "caminho": "art9_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - estejam cadastrados há pelo menos 5 (cinco) anos no Fundo de Participação PIS-Pasep ou no Cadastro Nacional do Trabalhador.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_parunico",
+      "caminho": "art9_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único (Revogado pela Medida Provisória nº 665/2014).",
+      "status": "revogado",
+      "texto_integral": "Parágrafo único. (Revogado pela Medida Provisória nº 665, de 2014)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_par1",
+      "caminho": "art9_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º No caso de beneficiários integrantes do Fundo de Participação PIS-Pasep, serão computados no valor do abono salarial os rendimentos proporcionados pelas respectivas contas individuais. (Incluído pela Medida Provisória nº 665, de 2014)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_par2",
+      "caminho": "art9_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º O valor do abono salarial anual de que trata o caput será calculado na proporção de 1/12 (um doze avos) do valor do salário-mínimo vigente na data do respectivo pagamento, multiplicado pelo número de meses trabalhados no ano correspondente. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_par3",
+      "caminho": "art9_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º A fração igual ou superior a 15 (quinze) dias de trabalho será contada como mês integral para os efeitos do § 2º deste artigo. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9_par4",
+      "caminho": "art9_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º O valor do abono salarial será emitido em unidades inteiras de moeda corrente, com a suplementação das partes decimais até a unidade inteira imediatamente superior. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A",
+      "caminho": "art9-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 9º-A",
+      "texto": "Art. 9o-A. O abono será pago pelo Banco do Brasil S.A. e pela Caixa Econômica Federal mediante: (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A_incI",
+      "caminho": "art9-A_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - depósito em nome do trabalhador; (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A_incII",
+      "caminho": "art9-A_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - saque em espécie; ou (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A_incIII",
+      "caminho": "art9-A_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - folha de salários. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A_par1",
+      "caminho": "art9-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Ao Banco do Brasil S.A. caberá o pagamento aos servidores e empregados dos contribuintes mencionados no art. 14 do Decreto-Lei nº 2.052, de 3 de agosto de 1983, e à Caixa Econômica Federal, aos empregados dos contribuintes a que se refere o art. 15 desse Decreto-Lei. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art9-A_par2",
+      "caminho": "art9-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º As instituições financeiras pagadoras manterão em seu poder, à disposição das autoridades fazendárias, por processo que possibilite sua imediata recuperação, os comprovantes de pagamentos efetuados. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art10",
+      "caminho": "art10",
+      "tipo": "artigo",
+      "rotulo": "Art. 10",
+      "texto": "Art. 10. É instituído o Fundo de Amparo ao Trabalhador (FAT), vinculado ao Ministério do Trabalho e Emprego, destinado ao custeio do Programa de Seguro-Desemprego, ao pagamento do abono salarial e ao financiamento de programas de educação profissional e tecnológica e de desenvolvimento econômico. (Redação dada pela Lei nº 12.513, de 2011)",
+      "status": "vigente",
+      "rubrica": "Do Fundo de Amparo ao Trabalhador"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art10_parunico",
+      "caminho": "art10_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. O FAT é um fundo contábil, de natureza financeira, subordinando-se, no que couber, à legislação vigente.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11",
+      "caminho": "art11",
+      "tipo": "artigo",
+      "rotulo": "Art. 11",
+      "texto": "Art. 11. Constituem recursos do FAT:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incI",
+      "caminho": "art11_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - o produto da arrecadação das contribuições devidas ao PIS e ao Pasep;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incII",
+      "caminho": "art11_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - o produto dos encargos devidos pelos contribuintes, em decorrência da inobservância de suas obrigações;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incIII",
+      "caminho": "art11_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - a correção monetária e os juros devidos pelo agente aplicador dos recursos do fundo, bem como pelos agentes pagadores, incidentes sobre o saldo dos repasses recebidos;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incIV",
+      "caminho": "art11_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - o produto da arrecadação da contribuição adicional pelo índice de rotatividade, de que trata o § 4º do art. 239 da Constituição Federal.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incV",
+      "caminho": "art11_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - 18% (dezoito por cento) da Contribuição Social sobre Bens e Serviços - CBS; e (Redação dada pela Lei Complementar nº 214, de 2025)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art11_incVI",
+      "caminho": "art11_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - outros recursos que lhe sejam destinados. (Incluído pela Lei Complementar nº 214, de 2025)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art12",
+      "caminho": "art12",
+      "tipo": "artigo",
+      "rotulo": "Art. 12",
+      "texto": "Art. 12. (Vetado).",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art13",
+      "caminho": "art13",
+      "tipo": "artigo",
+      "rotulo": "Art. 13",
+      "texto": "Art. 13. (Vetado).",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art14",
+      "caminho": "art14",
+      "tipo": "artigo",
+      "rotulo": "Art. 14",
+      "texto": "Art. 14. (Vetado).",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art15",
+      "caminho": "art15",
+      "tipo": "artigo",
+      "rotulo": "Art. 15",
+      "texto": "Art. 15. Compete aos Bancos Oficiais Federais o pagamento das despesas relativas ao Programa do Seguro-Desemprego e ao abono salarial conforme normas a serem definidas pelos gestores do FAT.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art15_parunico",
+      "caminho": "art15_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. Sobre o saldo de recursos não desembolsados, os agentes pagadores remunerarão o FAT, no mínimo com correção monetária.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art16",
+      "caminho": "art16",
+      "tipo": "artigo",
+      "rotulo": "Art. 16",
+      "texto": "Art. 16 (Revogado pela Lei nº 8.019/1990).",
+      "status": "revogado",
+      "texto_integral": "Art. 16. (Revogado pela Lei nº 8.019, de 11/04/90)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art17",
+      "caminho": "art17",
+      "tipo": "artigo",
+      "rotulo": "Art. 17",
+      "texto": "Art. 17 (Revogado pela Lei nº 8.019/1990).",
+      "status": "revogado",
+      "texto_integral": "Art. 17. (Revogado pela Lei nº 8.019, de 11/04/90)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18",
+      "caminho": "art18",
+      "tipo": "artigo",
+      "rotulo": "Art. 18",
+      "texto": "Art. 18. É instituído o Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFAT, composto por representação de trabalhadores, empregadores e órgãos e entidades governamentais, na forma estabelecida pelo Poder Executivo. (Redação dada pela Medida Provisória nº 2.216-37, de 2001)",
+      "status": "vigente",
+      "rubrica": "Gestão"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par1",
+      "caminho": "art18_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º (Revogado pela Medida Provisória nº 2.216-37/2001).",
+      "status": "revogado",
+      "texto_integral": "§ 1º (Revogado pela Medida Provisória nº 2.216-37, de 2001)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par2",
+      "caminho": "art18_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º (Revogado pela Medida Provisória nº 2.216-37/2001).",
+      "status": "revogado",
+      "texto_integral": "§ 2º (Revogado pela Medida Provisória nº 2.216-37, de 2001)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par3",
+      "caminho": "art18_par3",
+      "tipo": "paragrafo",
+      "rotulo": "§ 3º",
+      "texto": "§ 3º Os representantes dos trabalhadores serão indicados pelas centrais sindicais e confederações de trabalhadores; e os representantes dos empregadores, pelas respectivas confederações.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par4",
+      "caminho": "art18_par4",
+      "tipo": "paragrafo",
+      "rotulo": "§ 4º",
+      "texto": "§ 4º Compete ao Ministro do Trabalho a nomeação dos membros do Codefat.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par5",
+      "caminho": "art18_par5",
+      "tipo": "paragrafo",
+      "rotulo": "§ 5º",
+      "texto": "§ 5º (Revogado pela Medida Provisória nº 2.216-37/2001).",
+      "status": "revogado",
+      "texto_integral": "§ 5º (Revogado pela Medida Provisória nº 2.216-37, de 2001)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art18_par6",
+      "caminho": "art18_par6",
+      "tipo": "paragrafo",
+      "rotulo": "§ 6º",
+      "texto": "§ 6º Pela atividade exercida no Codefat seus membros não serão remunerados.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19",
+      "caminho": "art19",
+      "tipo": "artigo",
+      "rotulo": "Art. 19",
+      "texto": "Art. 19. Compete ao Codefat gerir o FAT e deliberar sobre as seguintes matérias:",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incI",
+      "caminho": "art19_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - (Vetado).",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incII",
+      "caminho": "art19_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - aprovar e acompanhar a execução do Plano de Trabalho Anual do Programa do Seguro-Desemprego e do abono salarial e os respectivos orçamentos;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incIII",
+      "caminho": "art19_incIII",
+      "tipo": "inciso",
+      "rotulo": "III",
+      "texto": "III - deliberar sobre a prestação de conta e os relatórios de execução orçamentária e financeira do FAT;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incIV",
+      "caminho": "art19_incIV",
+      "tipo": "inciso",
+      "rotulo": "IV",
+      "texto": "IV - elaborar a proposta orçamentária do FAT, bem como suas alterações;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incV",
+      "caminho": "art19_incV",
+      "tipo": "inciso",
+      "rotulo": "V",
+      "texto": "V - propor o aperfeiçoamento da legislação relativa ao seguro-desemprego e ao abono salarial e regulamentar os dispositivos desta Lei no âmbito de sua competência;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incVI",
+      "caminho": "art19_incVI",
+      "tipo": "inciso",
+      "rotulo": "VI",
+      "texto": "VI - decidir sobre sua própria organização, elaborando seu regimento interno;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incVII",
+      "caminho": "art19_incVII",
+      "tipo": "inciso",
+      "rotulo": "VII",
+      "texto": "VII - analisar relatórios do agente aplicador quanto à forma, prazo e natureza dos investimentos realizados;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incVIII",
+      "caminho": "art19_incVIII",
+      "tipo": "inciso",
+      "rotulo": "VIII",
+      "texto": "VIII - fiscalizar a administração do fundo, podendo solicitar informações sobre contratos celebrados ou em vias de celebração e quaisquer outros atos;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incIX",
+      "caminho": "art19_incIX",
+      "tipo": "inciso",
+      "rotulo": "IX",
+      "texto": "IX - definir indexadores sucedâneos no caso de extinção ou alteração daqueles referidos nesta Lei;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incX",
+      "caminho": "art19_incX",
+      "tipo": "inciso",
+      "rotulo": "X",
+      "texto": "X - baixar instruções necessárias à devolução de parcelas do benefício do seguro-desemprego, indevidamente recebidas;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXI",
+      "caminho": "art19_incXI",
+      "tipo": "inciso",
+      "rotulo": "XI",
+      "texto": "XI - propor alteração das alíquotas referentes às contribuições a que alude o art. 239 da Constituição Federal, com vistas a assegurar a viabilidade econômico-financeira do FAT;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXII",
+      "caminho": "art19_incXII",
+      "tipo": "inciso",
+      "rotulo": "XII",
+      "texto": "XII - (Vetado);",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXIII",
+      "caminho": "art19_incXIII",
+      "tipo": "inciso",
+      "rotulo": "XIII",
+      "texto": "XIII - (Vetado);",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXIV",
+      "caminho": "art19_incXIV",
+      "tipo": "inciso",
+      "rotulo": "XIV",
+      "texto": "XIV - fixar prazos para processamento e envio ao trabalhador da requisição do benefício do seguro-desemprego, em função das possibilidades técnicas existentes, estabelecendo-se como objetivo o prazo de 30 (trinta) dias;",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXV",
+      "caminho": "art19_incXV",
+      "tipo": "inciso",
+      "rotulo": "XV",
+      "texto": "XV - (Vetado);",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXIV~antigo1",
+      "caminho": "art19_incXIV~antigo1",
+      "tipo": "inciso",
+      "rotulo": "XIV",
+      "texto": "XIV - (Vetado);",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19_incXVII",
+      "caminho": "art19_incXVII",
+      "tipo": "inciso",
+      "rotulo": "XVII",
+      "texto": "XVII - deliberar sobre outros assuntos de interesses do FAT.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19-A",
+      "caminho": "art19-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 19-A",
+      "texto": "Art. 19-A. O Codefat poderá priorizar projetos das entidades integrantes do Sistema Nacional de Atendimento Socioeducativo (Sinase) desde que: (Incluído pela Lei nº 12.594, de 2012)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19-A_incI",
+      "caminho": "art19-A_incI",
+      "tipo": "inciso",
+      "rotulo": "I",
+      "texto": "I - o ente federado de vinculação da entidade que solicita o recurso possua o respectivo Plano de Atendimento Socioeducativo aprovado; (Incluído pela Lei nº 12.594, de 2012)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19-A_incII",
+      "caminho": "art19-A_incII",
+      "tipo": "inciso",
+      "rotulo": "II",
+      "texto": "II - as entidades governamentais e não governamentais integrantes do Sinase que solicitem recursos tenham se submetido à avaliação nacional do atendimento socioeducativo. (Incluído pela Lei nº 12.594, de 2012)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art19-B",
+      "caminho": "art19-B",
+      "tipo": "artigo",
+      "rotulo": "Art. 19-B",
+      "texto": "Art. 19-B. O Codefat poderá priorizar projetos de preservação da memória e de promoção da igualdade racial aprovados pelo órgão de proteção do patrimônio histórico e cultural da União como meio de reparação à população afrodescendente em razão do processo de escravização. (Incluído pela Lei nº 15.203, de 2025)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art20",
+      "caminho": "art20",
+      "tipo": "artigo",
+      "rotulo": "Art. 20",
+      "texto": "Art. 20. A Secretaria-Executiva do Conselho Deliberativo será exercida pelo Ministério do Trabalho, e a ela caberão as tarefas técnico-administrativas relativas ao seguro-desemprego e abono salarial.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art21",
+      "caminho": "art21",
+      "tipo": "artigo",
+      "rotulo": "Art. 21",
+      "texto": "Art. 21. As despesas com a implantação, administração e operação do Programa do Seguro-Desemprego e do abono salarial, exceto as de pessoal, correrão por conta do FAT.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art22",
+      "caminho": "art22",
+      "tipo": "artigo",
+      "rotulo": "Art. 22",
+      "texto": "Art. 22. Os recursos do FAT integrarão o orçamento da seguridade social na forma da legislação pertinente.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art23",
+      "caminho": "art23",
+      "tipo": "artigo",
+      "rotulo": "Art. 23",
+      "texto": "Art. 23. Compete ao Ministério do Trabalho e Previdência a fiscalização do cumprimento do Programa de Seguro-Desemprego e do abono salarial, bem como do pagamento, pelas empresas, da bolsa de qualificação profissional de que trata o art. 2º-A desta Lei, ou de benefícios de programas instituídos para promover a manutenção de empregos ou a qualificação de trabalhadores, custeados com recursos do FAT. (Redação dada pela Lei nº 10.261, de 2021)",
+      "status": "vigente",
+      "rubrica": "Da Fiscalização e Penalidades"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art24",
+      "caminho": "art24",
+      "tipo": "artigo",
+      "rotulo": "Art. 24",
+      "texto": "Art. 24. Os trabalhadores, os empregadores e os serviços nacionais de aprendizagem ou entidades qualificadas em formação técnico profissional, bem como os trabalhadores de programas instituídos para promover a manutenção de empregos ou a qualificação de trabalhadores, prestarão as informações necessárias, bem como atenderão às exigências para a concessão do seguro-desemprego e o pagamento do abono salarial e da bolsa de qualificação profissional de que trata o art. 2º-A desta Lei, ou de benefícios de programas instituídos para promover a manutenção de empregos ou a qualificação de trabalhadores, nos termos e nos prazos fixados pelo Ministério do Trabalho e Previdência. (Redação dada pela Lei nº 10.261, de 2021)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25",
+      "caminho": "art25",
+      "tipo": "artigo",
+      "rotulo": "Art. 25",
+      "texto": "Art. 25. O empregador que infringir os dispositivos desta Lei estará sujeito a multas de 400 (quatrocentos) a 40.000 (quarenta mil) BTN, segundo a natureza da infração, sua extensão e intenção do infrator, a serem aplicadas em dobro, no caso de reincidência, oposição à fiscalização ou desacato à autoridade.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25_par1",
+      "caminho": "art25_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º Serão competentes para impor as penalidades as Delegacias Regionais do Trabalho, nos termos do Título VII da Consolidação das Leis do Trabalho (CLT).",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25_par2",
+      "caminho": "art25_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º Além das penalidades administrativas já referidas, os responsáveis por meios fraudulentos na habilitação ou na percepção do seguro-desemprego serão punidos civil e criminalmente, nos termos desta Lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25-A",
+      "caminho": "art25-A",
+      "tipo": "artigo",
+      "rotulo": "Art. 25-A",
+      "texto": "Art. 25-A. O trabalhador que infringir o disposto nesta Lei e houver percebido indevidamente parcela de seguro-desemprego sujeitar-se-á à compensação automática do débito com o novo benefício, na forma e no percentual definidos por resolução do Codefat. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25-A_par1",
+      "caminho": "art25-A_par1",
+      "tipo": "paragrafo",
+      "rotulo": "§ 1º",
+      "texto": "§ 1º O ato administrativo de compensação automática poderá ser objeto de impugnação, no prazo de 10 (dez) dias, pelo trabalhador, por meio de requerimento de revisão simples, o qual seguirá o rito prescrito pela Lei nº 9.784, de 29 de janeiro de 1999. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art25-A_par2",
+      "caminho": "art25-A_par2",
+      "tipo": "paragrafo",
+      "rotulo": "§ 2º",
+      "texto": "§ 2º A restituição de valor devido pelo trabalhador de que trata o caput deste artigo será realizada mediante compensação do saldo de valores nas datas de liberação de cada parcela ou pagamento com Guia de Recolhimento da União (GRU), conforme regulamentação do Codefat. (Incluído pela Lei nº 13.134, de 2015)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art26",
+      "caminho": "art26",
+      "tipo": "artigo",
+      "rotulo": "Art. 26",
+      "texto": "Art. 26. (Vetado).",
+      "status": "vetado",
+      "rubrica": "Das Disposições Finais e Transitórias"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art27",
+      "caminho": "art27",
+      "tipo": "artigo",
+      "rotulo": "Art. 27",
+      "texto": "Art. 27. A primeira investidura do Codefat dar-se-á no prazo de 30 (trinta) dias da publicação desta Lei.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art28",
+      "caminho": "art28",
+      "tipo": "artigo",
+      "rotulo": "Art. 28",
+      "texto": "Art. 28. No prazo de trinta dias as contribuições ao PIS e ao Pasep, arrecadadas a partir de 5 de outubro de 1988 e não utilizadas nas finalidades previstas no art. 239 da Constituição Federal, serão recolhidas como receita do FAT. (Redação dada pela Lei nº 8.019, de 11/04/90)",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art28_parunico",
+      "caminho": "art28_parunico",
+      "tipo": "paragrafo",
+      "rotulo": "Parágrafo único",
+      "texto": "Parágrafo único. (Vetado).",
+      "status": "vetado"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art29",
+      "caminho": "art29",
+      "tipo": "artigo",
+      "rotulo": "Art. 29",
+      "texto": "Art. 29 (Revogado pela Lei nº 8.019/1990).",
+      "status": "revogado",
+      "texto_integral": "Art. 29. (Revogado pela Lei nº 8.019, de 11/04/90)"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art30",
+      "caminho": "art30",
+      "tipo": "artigo",
+      "rotulo": "Art. 30",
+      "texto": "Art. 30. O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias e apresentará projeto lei regulamentando a contribuição adicional pelo índice de rotatividade, de que trata o § 4º do art. 239 da Constituição Federal, no prazo de 180 (cento e oitenta) dias.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art31",
+      "caminho": "art31",
+      "tipo": "artigo",
+      "rotulo": "Art. 31",
+      "texto": "Art. 31. Esta Lei entra em vigor na data de sua publicação.",
+      "status": "vigente"
+    },
+    {
+      "id": "urn:lex:br:federal:lei:1990-01-11;7998!art32",
+      "caminho": "art32",
+      "tipo": "artigo",
+      "rotulo": "Art. 32",
+      "texto": "Art. 32. Revogam-se as disposições em contrário.",
+      "status": "vigente"
+    }
+  ]
+}
